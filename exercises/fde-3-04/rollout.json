@@ -1,0 +1,137 @@
+{
+ "customer": "Northline Logistics (fictional)",
+ "system": "shipment exception triage assistant",
+ "thresholds": {
+  "error_delta_kill_points": 2.0,
+  "override_hold_pct": 30,
+  "p95_hold_ms": 2500
+ },
+ "days": [
+  {
+   "day": 1,
+   "stage": "shadow",
+   "canary_error_pct": 4.1,
+   "control_error_pct": 4.0,
+   "override_pct": 18,
+   "p95_latency_ms": 1500,
+   "tickets": 210
+  },
+  {
+   "day": 2,
+   "stage": "shadow",
+   "canary_error_pct": 4.3,
+   "control_error_pct": 4.1,
+   "override_pct": 19,
+   "p95_latency_ms": 1550,
+   "tickets": 225
+  },
+  {
+   "day": 3,
+   "stage": "shadow",
+   "canary_error_pct": 3.9,
+   "control_error_pct": 4.2,
+   "override_pct": 17,
+   "p95_latency_ms": 1480,
+   "tickets": 198
+  },
+  {
+   "day": 4,
+   "stage": "shadow",
+   "canary_error_pct": 4.0,
+   "control_error_pct": 3.9,
+   "override_pct": 20,
+   "p95_latency_ms": 1600,
+   "tickets": 230
+  },
+  {
+   "day": 5,
+   "stage": "canary",
+   "canary_error_pct": 4.2,
+   "control_error_pct": 4.0,
+   "override_pct": 21,
+   "p95_latency_ms": 1620,
+   "tickets": 240
+  },
+  {
+   "day": 6,
+   "stage": "canary",
+   "canary_error_pct": 4.4,
+   "control_error_pct": 4.1,
+   "override_pct": 23,
+   "p95_latency_ms": 1700,
+   "tickets": 255
+  },
+  {
+   "day": 7,
+   "stage": "canary",
+   "canary_error_pct": 4.5,
+   "control_error_pct": 4.2,
+   "override_pct": 34,
+   "p95_latency_ms": 1750,
+   "tickets": 248
+  },
+  {
+   "day": 8,
+   "stage": "canary",
+   "canary_error_pct": 4.3,
+   "control_error_pct": 4.0,
+   "override_pct": 24,
+   "p95_latency_ms": 1680,
+   "tickets": 260
+  },
+  {
+   "day": 9,
+   "stage": "canary",
+   "canary_error_pct": 6.8,
+   "control_error_pct": 4.2,
+   "override_pct": 26,
+   "p95_latency_ms": 1800,
+   "tickets": 252
+  },
+  {
+   "day": 10,
+   "stage": "canary",
+   "canary_error_pct": 4.6,
+   "control_error_pct": 4.3,
+   "override_pct": 25,
+   "p95_latency_ms": 1720,
+   "tickets": 266
+  },
+  {
+   "day": 11,
+   "stage": "canary",
+   "canary_error_pct": 7.4,
+   "control_error_pct": 4.3,
+   "override_pct": 28,
+   "p95_latency_ms": 1850,
+   "tickets": 258
+  },
+  {
+   "day": 12,
+   "stage": "canary",
+   "canary_error_pct": 4.5,
+   "control_error_pct": 4.2,
+   "override_pct": 27,
+   "p95_latency_ms": 2700,
+   "tickets": 249
+  },
+  {
+   "day": 13,
+   "stage": "canary",
+   "canary_error_pct": 4.4,
+   "control_error_pct": 4.1,
+   "override_pct": 24,
+   "p95_latency_ms": 1690,
+   "tickets": 257
+  },
+  {
+   "day": 14,
+   "stage": "canary",
+   "canary_error_pct": 4.2,
+   "control_error_pct": 4.0,
+   "override_pct": 22,
+   "p95_latency_ms": 1650,
+   "tickets": 263
+  }
+ ]
+}
