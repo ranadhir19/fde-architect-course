@@ -1,0 +1,13 @@
+month,category,item,amount_usd
+2026-07,platform,Assistant platform licence (monthly),3200
+2026-07,usage,Per-document processing fee,1815
+2026-07,build,Build cost amortisation (monthly share),3667
+2026-07,run,Support and on-call allocation,1150
+2026-08,platform,Assistant platform licence (monthly),3200
+2026-08,usage,Per-document processing fee,1731
+2026-08,build,Build cost amortisation (monthly share),3667
+2026-08,run,Support and on-call allocation,1150
+2026-09,platform,Assistant platform licence (monthly),3200
+2026-09,usage,Per-document processing fee,1974
+2026-09,build,Build cost amortisation (monthly share),3667
+2026-09,run,Support and on-call allocation,1150
