@@ -1,0 +1,108 @@
+{
+ "agreed": {
+  "absorb_min_customers": 3,
+  "absorb_min_eval_pct": 75,
+  "retire_max_customers": 1,
+  "retire_min_maintenance_hours": 100
+ },
+ "candidates": [
+  {
+   "customer_specific": false,
+   "customers_using": 5,
+   "eval_pass_pct": 88,
+   "layer": "integration",
+   "maintenance_hours_annual": 40,
+   "name": "SFTP drop reconciler with manifest check"
+  },
+  {
+   "customer_specific": false,
+   "customers_using": 4,
+   "eval_pass_pct": 81,
+   "layer": "data",
+   "maintenance_hours_annual": 30,
+   "name": "Customer policy-document chunker"
+  },
+  {
+   "customer_specific": true,
+   "customers_using": 1,
+   "eval_pass_pct": 92,
+   "layer": "data",
+   "maintenance_hours_annual": 25,
+   "name": "Cedarbrook returns-policy rule pack"
+  },
+  {
+   "customer_specific": false,
+   "customers_using": 6,
+   "eval_pass_pct": 90,
+   "layer": "evaluation",
+   "maintenance_hours_annual": 55,
+   "name": "Eval gate for release candidates"
+  },
+  {
+   "customer_specific": false,
+   "customers_using": 4,
+   "eval_pass_pct": 84,
+   "layer": "integration",
+   "maintenance_hours_annual": 35,
+   "name": "Legacy identifier scrubber for logs"
+  },
+  {
+   "customer_specific": true,
+   "customers_using": 1,
+   "eval_pass_pct": 77,
+   "layer": "integration",
+   "maintenance_hours_annual": 140,
+   "name": "Single-customer rota import (night shift)"
+  },
+  {
+   "customer_specific": false,
+   "customers_using": 3,
+   "eval_pass_pct": 79,
+   "layer": "evaluation",
+   "maintenance_hours_annual": 45,
+   "name": "Shadow-mode comparison harness"
+  },
+  {
+   "customer_specific": true,
+   "customers_using": 2,
+   "eval_pass_pct": 68,
+   "layer": "adoption",
+   "maintenance_hours_annual": 30,
+   "name": "Bespoke sponsor dashboard skin"
+  },
+  {
+   "customer_specific": false,
+   "customers_using": 4,
+   "eval_pass_pct": 86,
+   "layer": "integration",
+   "maintenance_hours_annual": 50,
+   "name": "Kill-switch and rollback drill kit"
+  },
+  {
+   "customer_specific": false,
+   "customers_using": 1,
+   "eval_pass_pct": 61,
+   "layer": "data",
+   "maintenance_hours_annual": 160,
+   "name": "One-off spreadsheet macro bridge"
+  },
+  {
+   "customer_specific": false,
+   "customers_using": 3,
+   "eval_pass_pct": 76,
+   "layer": "adoption",
+   "maintenance_hours_annual": 20,
+   "name": "Walkthrough evidence pack generator"
+  },
+  {
+   "customer_specific": true,
+   "customers_using": 2,
+   "eval_pass_pct": 83,
+   "layer": "prompt",
+   "maintenance_hours_annual": 15,
+   "name": "Customer-named tone template"
+  }
+ ],
+ "customer": "Cedarbrook Home Goods (fictional)",
+ "engagement": "support triage deployment, month 6 generalisation review"
+}

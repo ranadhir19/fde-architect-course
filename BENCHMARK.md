@@ -31,7 +31,7 @@ phase publishes. Scores are published here, including the misses.**
 |---|---|---|---|
 | Phase 1 | Pre-score 2026-11-24: 79/90 scorable points (87.8%); dimension 4 unscored pre-publish | Not yet at full marks — see pre-scoring notes | Pre-scored before the first Phase 1 lesson publishes, per the rule above; final scoring at phase completion |
 | Phase 2 | Pre-score 2026-11-27: 78/90 scorable points (86.7%); dimension 4 unscored pre-publish | Not yet at full marks — see pre-scoring notes | Pre-scored before the first Phase 2 lesson publishes, per the rule above; final scoring at phase completion |
-| Phase 3 | — pending production — | — | |
+| Phase 3 | Pre-score 2026-11-30: 78/90 scorable points (86.7%); dimension 4 unscored pre-publish | Not yet at full marks — see pre-scoring notes | Pre-scored before the first Phase 3 lesson publishes, per the rule above; final scoring at phase completion |
 
 ## Phase 1 pre-scoring (2026-11-24, fresh-eyes, provisional)
 
@@ -96,3 +96,42 @@ lesson certification (dimensions 1 and 10), demonstrated
 capstone assessment (8), and engagement data (4). This is a
 pre-score, published with its misses as the scorecard promises;
 it is not a pass, and no Phase 2 lesson may cite it as one.
+
+## Phase 3 pre-scoring (2026-11-30, fresh-eyes, provisional)
+
+Scored against the Phase 3 artefacts that exist: all nine
+exercise packs (FDE 3.01–3.09) with rubrics and reference
+solutions — the 3.09 pack was completed in the same run
+that recorded this score, its grader verified 7/7 against
+a reference built to the starter's specification — nine
+worked examples, and the Capstone 3, 4 and 5 briefs with
+their input packs (Capstone 3's pre/post deployment
+measurement files and vendor cost ledger; Capstone 4's
+24-week production record, 36 complaints and 120-question
+inherited eval; Capstone 5's 1,200-claim timed take-home
+simulation). No Phase 3 lesson has published yet — Phase 1
+lessons are still publishing in curriculum order — and
+that fact caps several scores below.
+
+| # | Dimension | Pre-score | Evidence and the gap that remains |
+|---|---|---|---|
+| 1 | Quality / Accuracy *(Essential)* | 8/10 | Phase 3 reference solutions reproduce their SOLUTION.md counts (3.09 verified 7/7 in this run; 3.01–3.08 verified at their pushes). Lesson accuracy cannot be scored until Phase 3 lessons certify — full marks are not claimable yet. |
+| 2 | Depth | 9/10 | Layers 6–8 taught at advanced level across 3.01–3.09 (deployment topologies, regulated controls, security review, rollout, incidents, adoption, value proof, rescue, generalisation). Depth of treatment in the lesson videos is still to be proven. |
+| 3 | Explanation | 9/10 | A worked example exists in the repo for every Phase 3 topic, each on a different fictional customer from its exercise. Whiteboard derivations will be specified in the Phase 3 lesson packs; delivery unscored until lessons publish. |
+| 4 | Engagement | — unscored | No Phase 3 lesson has published, so no retention or completion data exists. Scored at phase completion against the channel baseline, per the scorecard's own definition. |
+| 5 | First-principles fundamentality | 10/10 | Every Phase 3 topic maps to exactly one taxonomy layer in CURRICULUM.md (6, 6, 6, 7, 7, 7, 7, 8, 8) and is derived from the role's primitives, not from tools. |
+| 6 | Problem complexity | 9/10 | Exercises carry a manifest-style evidence audit (3.02), kill-day rollout records (3.04), a PHI exposure timeline (3.05), an honest negative value case in the worked material (3.07), and sealed injections in all three Phase 3 capstones (a second depot, a leadership failure, a mid-simulation constraint withdrawal). |
+| 7 | Ease of learning | 9/10 | Dependency order is strict and stated: the 3.04 rollout record feeds the 3.05 incident, the 3.07 value proof prices the 3.04 canary, Capstone 4's audit memo reuses the 3.08 exercise in miniature, and Capstone 5 consumes the whole course. Every exercise README states its prerequisites in sequence. |
+| 8 | Practice & Assessment *(Essential)* | 9/10 | An exercise with a published 24-point rubric for every topic; automated graders for every artefact that is code; Capstones 3–5 graded on their briefs' rubrics with full input packs. Not full marks: no Phase 3 capstone's assessment is yet demonstrated end to end. |
+| 9 | Transfer to the job *(Essential)* | 9/10 | Phase 3 capstone deliverables are the real artefacts: deployment designs in three topologies, a control-evidence pack, a rollout plan with a simulated rollback, an ROI one-pager including the honest negative case, a rescue audit memo, and Capstone 5's timed walkthrough. Not full marks: the walkthrough artefact is specified but not yet demonstrated by a published capstone series. |
+| 10 | Production & packaging | 6/10 | The channel pipeline is proven on Phases 1–2 material (trailer, introduction and Phase 1 lessons certified at 95 or better), but no Phase 3 lesson has yet passed certification; this score rises only as Phase 3 lessons certify. |
+
+**Pre-score verdict:** 78 of 90 scorable points (86.7%) —
+above the 85% line on what can be scored today, with the
+Essentials not yet at the full marks the bar requires.
+The named gaps are lesson certification (dimensions 1
+and 10), demonstrated capstone assessment (8),
+demonstrated walkthrough transfer (9), and engagement
+data (4). This is a pre-score, published with its misses
+as the scorecard promises; it is not a pass, and no
+Phase 3 lesson may cite it as one.
