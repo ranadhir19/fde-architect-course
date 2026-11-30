@@ -1,0 +1,1201 @@
+claim_id,received_date,channel,claim_type_raw,branch_ref,description,amount_claimed,email_priority_flag
+HF-1584,2026-08-24,email,FD - Fire,BR-0584,Small electrical fire in the garage; smoke damage through the ground floor.,450,N
+HF-1843,2026-03-03,email,theft_loss,BR-0843,Shed forced overnight; bikes and power tools stolen.,450,N
+HF-1426,2026-06-06,email,Storm Damage,BR-0426,Storm brought down a fence and lifted roof tiles on the north side.,450,N
+HF-1598,10/10/2026,email,Vehicle Collision,BR-0598,Rear-end collision at a junction; bumper and light cluster damaged.,7600,Y
+HF-2057,2026-01-21,web,water_damage,BR-1057,Slow leak under the bath has lifted tiles and stained the ceiling below.,27500,
+HF-2082,2026-02-18,email,Fire Damage,BR-1082,Small electrical fire in the garage; smoke damage through the ground floor.,18900,Y
+HF-1187,2026-07-19,phone,WD - Water,BR-0187,Washing machine hose split and flooded the utility room.,3800,
+HF-1176,2026-08-08,web,fire_damage,BR-0176,Chimney fire damaged the flue and the roof timbers around it.,450,
+HF-1250,26/10/2026,phone,vehicle_collision,BR-0250,Reversed into a gatepost; rear door and sensor array damaged.,3800,
+HF-3021,13/09/2026,email,Theft,BR-0321,Catalytic converter taken from the car on the drive.,18900,Y
+HF-1138,2026-06-26,walk-in,storm_damage,BR-0138,Storm brought down a fence and lifted roof tiles on the north side.,900,
+HF-1037,2026-01-09,email,,BR-0037,Slow leak under the bath has lifted tiles and stained the ceiling below.,7600,N
+HF-1671,27/11/2026,email,LB - Liability,BR-0671,A delivery driver slipped on an icy path at the property.,3800,Y
+HF-1175,2026-07-07,web,Water Damage,BR-0175,Slow leak under the bath has lifted tiles and stained the ceiling below.,3800,
+HF-1866,2026-02-26,phone,Fire Damage,BR-0866,Small electrical fire in the garage; smoke damage through the ground floor.,7600,
+HF-1290,2026-02-10,email,FD - Fire,BR-0290,Small electrical fire in the garage; smoke damage through the ground floor.,7600,Y
+HF-1368,2026-08-04,phone,FD - Fire,BR-0368,Cooker fire in the kitchen; units and extractor destroyed.,27500,
+HF-1393,01/09/2026,web,theft_loss,BR-0393,Shed forced overnight; bikes and power tools stolen.,1250,
+HF-1561,01/09/2026,web,TH - Theft,BR-0561,Shed forced overnight; bikes and power tools stolen.,27500,
+HF-1161,2026-05-21,web,liability_claim,BR-0161,A fallen branch from the insured tree damaged a neighbour fence.,27500,
+HF-1442,22/10/2026,walk-in,vehicle_collision,BR-0442,Rear-end collision at a junction; bumper and light cluster damaged.,450,
+HF-1723,2026-03-23,email,theft_loss,BR-0723,Break-in through a rear window; tools and electronics taken from the house.,18900,N
+HF-1077,2026-05-21,web,liability_claim,BR-0077,A delivery driver slipped on an icy path at the property.,3800,
+HF-1383,19/11/2026,phone,LB - Liability,BR-0383,A fallen branch from the insured tree damaged a neighbour fence.,18900,
+HF-1321,13/09/2026,email,Theft,BR-0321,Catalytic converter taken from the car on the drive.,18900,Y
+HF-1064,2026-04-08,phone,VC - Collision,BR-0064,Rear-end collision at a junction; bumper and light cluster damaged.,1250,
+HF-2008,28/12/2026,walk-in,storm_damage,BR-1008,Storm brought down a fence and lifted roof tiles on the north side.,450,
+HF-1316,2026-04-08,phone,vehicle_collision,BR-0316,Side impact in a car park; two doors and the sill damaged.,18900,
+HF-1865,2026-01-25,email,water_damage,BR-0865,Slow leak under the bath has lifted tiles and stained the ceiling below.,1250,Y
+HF-1715,2026-07-15,email,WD - Water,BR-0715,Washing machine hose split and flooded the utility room.,18900,Y
+HF-1105,21/09/2026,email,TH - Theft,BR-0105,,1250,Y
+HF-1110,2026-02-26,web,fire_damage,BR-0110,,3800,
+HF-1160,2026-04-20,walk-in,Vehicle Collision,BR-0160,Reversed into a gatepost; rear door and sensor array damaged.,27500,
+HF-2077,13/09/2026,email,Theft,BR-1077,Break-in through a rear window; tools and electronics taken from the house.,12400,N
+HF-1339,2026-03-03,web,Theft,BR-0339,Shed forced overnight; bikes and power tools stolen.,12400,
+HF-1320,2026-08-12,email,fire_damage,BR-0320,Chimney fire damaged the flue and the roof timbers around it.,900,N
+HF-1750,2026-06-22,walk-in,Storm Damage,BR-0750,High winds tore felt from the flat roof; water entered the bedroom.,7600,
+HF-1900,04/12/2026,phone,Storm Damage,BR-0900,Storm brought down a fence and lifted roof tiles on the north side.,900,
+HF-1927,2026-03-03,email,theft_loss,BR-0927,Break-in through a rear window; tools and electronics taken from the house.,12400,Y
+HF-1200,2026-08-04,web,Fire Damage,BR-0200,Small electrical fire in the garage; smoke damage through the ground floor.,27500,
+HF-1910,14/10/2026,web,vehicle_collision,BR-0910,Side impact in a car park; two doors and the sill damaged.,450,
+HF-1873,05/09/2026,web,Theft,BR-0873,Break-in through a rear window; tools and electronics taken from the house.,1250,
+HF-1585,25/09/2026,web,TH - Theft,BR-0585,Catalytic converter taken from the car on the drive.,7600,
+HF-1398,2026-02-06,phone,FD - Fire,BR-0398,Small electrical fire in the garage; smoke damage through the ground floor.,5200,
+HF-1170,2026-02-02,phone,fire_damage,BR-0170,Small electrical fire in the garage; smoke damage through the ground floor.,1250,
+HF-1719,19/11/2026,walk-in,Liability,BR-0719,A fallen branch from the insured tree damaged a neighbour fence.,18900,
+HF-1961,2026-01-09,phone,WD - Water,BR-0961,Washing machine hose split and flooded the utility room.,3800,
+HF-1053,2026-05-25,email,LB - Liability,BR-0053,A visitor tripped on a broken step at the property and was injured.,900,Y
+HF-1950,2026-02-26,email,fire_damage,BR-0950,Small electrical fire in the garage; smoke damage through the ground floor.,450,N
+HF-1615,2026-03-27,web,theft_loss,BR-0615,Break-in through a rear window; tools and electronics taken from the house.,18900,
+HF-1788,2026-08-04,web,FD - Fire,BR-0788,Small electrical fire in the garage; smoke damage through the ground floor.,18900,
+HF-1206,2026-02-10,email,FD - Fire,BR-0206,Small electrical fire in the garage; smoke damage through the ground floor.,0,Y
+HF-1085,2026-01-01,email,Water Damage,BR-0085,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,900,N
+HF-1090,2026-06-06,email,Storm Damage,BR-0090,High winds tore felt from the flat roof; water entered the bedroom.,1250,N
+HF-2062,2026-06-26,email,SD - Storm,BR-1062,Storm brought down a fence and lifted roof tiles on the north side.,7600,Y
+HF-2104,12/12/2026,phone,storm_damage,BR-1104,High winds tore felt from the flat roof; water entered the bedroom.,5200,
+HF-2023,2026-03-15,email,theft_loss,BR-1023,Shed forced overnight; bikes and power tools stolen.,7600,N
+HF-1833,2026-05-21,web,liability_claim,BR-0833,A delivery driver slipped on an icy path at the property.,900,
+HF-1681,09/09/2026,web,Theft,BR-0681,Catalytic converter taken from the car on the drive.,450,
+HF-1412,2026-04-20,walk-in,vehicle_collision,BR-0412,Side impact in a car park; two doors and the sill damaged.,7600,
+HF-2019,11/11/2026,phone,LB - Liability,BR-1019,A delivery driver slipped on an icy path at the property.,7600,
+HF-1087,2026-03-03,phone,TH - Theft,BR-0087,Break-in through a rear window; tools and electronics taken from the house.,12400,
+HF-1597,09/09/2026,email,Theft,BR-0597,Break-in through a rear window; tools and electronics taken from the house.,450,N
+HF-2054,18/10/2026,phone,VC - Collision,BR-1054,Side impact in a car park; two doors and the sill damaged.,18900,
+HF-1231,2026-03-07,walk-in,Theft,BR-0231,Break-in through a rear window; tools and electronics taken from the house.,450,
+HF-1548,2026-08-16,web,FD - Fire,BR-0548,Cooker fire in the kitchen; units and extractor destroyed.,3800,
+HF-1275,23/11/2026,email,Liability,BR-0275,A visitor tripped on a broken step at the property and was injured.,27500,N
+HF-1554,2026-02-22,email,fire_damage,BR-0554,Small electrical fire in the garage; smoke damage through the ground floor.,1250,N
+HF-1655,2026-07-11,web,water_damage,BR-0655,Washing machine hose split and flooded the utility room.,3800,
+HF-1907,2026-07-11,phone,WD - Water,BR-0907,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,18900,
+HF-1778,22/10/2026,email,Vehicle Collision,BR-0778,Rear-end collision at a junction; bumper and light cluster damaged.,5200,Y
+HF-1460,2026-04-12,web,vehicle_collision,BR-0460,Rear-end collision at a junction; bumper and light cluster damaged.,5200,
+HF-1925,2026-01-01,web,Water Damage,BR-0925,Slow leak under the bath has lifted tiles and stained the ceiling below.,2400,
+HF-1981,01/09/2026,phone,Theft,BR-0981,Break-in through a rear window; tools and electronics taken from the house.,5200,
+HF-2131,2026-03-11,walk-in,TH - Theft,BR-1131,Break-in through a rear window; tools and electronics taken from the house.,7600,
+HF-1360,24/12/2026,email,SD - Storm,BR-0360,Fallen tree crushed the greenhouse and the garden wall.,450,Y
+HF-2030,22/10/2026,phone,Vehicle Collision,BR-1030,Rear-end collision at a junction; bumper and light cluster damaged.,450,
+HF-1924,28/12/2026,email,Storm Damage,BR-0924,Storm brought down a fence and lifted roof tiles on the north side.,450,N
+HF-1298,18/10/2026,web,vehicle_collision,BR-0298,Rear-end collision at a junction; bumper and light cluster damaged.,3800,
+HF-1941,2026-05-17,web,Liability,BR-0941,A delivery driver slipped on an icy path at the property.,2400,
+HF-1204,08/12/2026,phone,SD - Storm,BR-0204,High winds tore felt from the flat roof; water entered the bedroom.,0,
+HF-1564,04/12/2026,phone,SD - Storm,BR-0564,Storm brought down a fence and lifted roof tiles on the north side.,18900,
+HF-1069,13/09/2026,web,TH - Theft,BR-0069,Catalytic converter taken from the car on the drive.,27500,
+HF-1542,2026-02-10,web,fire_damage,BR-0542,Cooker fire in the kitchen; units and extractor destroyed.,1250,
+HF-1432,12/12/2026,web,SD - Storm,BR-0432,Storm brought down a fence and lifted roof tiles on the north side.,3800,
+HF-1815,03/11/2026,email,liability_claim,BR-0815,A visitor tripped on a broken step at the property and was injured.,1250,Y
+HF-2088,2026-08-24,walk-in,FD - Fire,BR-1088,Cooker fire in the kitchen; units and extractor destroyed.,2400,
+HF-1896,2026-08-28,email,FD - Fire,BR-0896,Chimney fire damaged the flue and the roof timbers around it.,450,Y
+HF-1354,2026-06-18,phone,storm_damage,BR-0354,High winds tore felt from the flat roof; water entered the bedroom.,5200,
+HF-1462,2026-06-14,email,storm_damage,BR-0462,High winds tore felt from the flat roof; water entered the bedroom.,900,N
+HF-3014,2026-02-06,email,fire_damage,BR-0314,Small electrical fire in the garage; smoke damage through the ground floor.,5200,Y
+HF-1742,14/10/2026,email,vehicle_collision,BR-0742,Reversed into a gatepost; rear door and sensor array damaged.,450,N
+HF-1794,2026-02-10,phone,FD - Fire,BR-0794,Cooker fire in the kitchen; units and extractor destroyed.,1250,
+HF-1848,2026-08-08,phone,FD - Fire,BR-0848,Chimney fire damaged the flue and the roof timbers around it.,12400,
+HF-2110,2026-06-18,web,SD - Storm,BR-1110,High winds tore felt from the flat roof; water entered the bedroom.,3800,
+HF-2076,2026-08-12,phone,FD - Fire,BR-1076,Cooker fire in the kitchen; units and extractor destroyed.,3800,
+HF-1328,2026-04-20,email,Vehicle Collision,BR-0328,Side impact in a car park; two doors and the sill damaged.,5200,N
+HF-1088,2026-04-04,email,VC - Collision,BR-0088,Rear-end collision at a junction; bumper and light cluster damaged.,3800,Y
+HF-1816,04/12/2026,web,Storm Damage,BR-0816,High winds tore felt from the flat roof; water entered the bedroom.,27500,
+HF-1602,2026-02-14,email,FD - Fire,BR-0602,Cooker fire in the kitchen; units and extractor destroyed.,27500,N
+HF-1935,11/11/2026,walk-in,liability_claim,BR-0935,A fallen branch from the insured tree damaged a neighbour fence.,18900,
+HF-2085,2026-05-21,email,liability_claim,BR-1085,A visitor tripped on a broken step at the property and was injured.,2400,Y
+HF-1789,05/09/2026,web,theft_loss,BR-0789,Shed forced overnight; bikes and power tools stolen.,3800,
+HF-1756,28/12/2026,email,Storm Damage,BR-0756,High winds tore felt from the flat roof; water entered the bedroom.,27500,Y
+HF-2071,2026-03-07,web,TH - Theft,BR-1071,Shed forced overnight; bikes and power tools stolen.,3800,
+HF-1376,2026-04-12,email,VC - Collision,BR-0376,Side impact in a car park; two doors and the sill damaged.,900,Y
+HF-1220,2026-04-24,web,Vehicle Collision,BR-0220,Rear-end collision at a junction; bumper and light cluster damaged.,18900,
+HF-1241,2026-01-17,email,WD - Water,BR-0241,Slow leak under the bath has lifted tiles and stained the ceiling below.,27500,Y
+HF-1382,18/10/2026,walk-in,VC - Collision,BR-0382,Side impact in a car park; two doors and the sill damaged.,27500,
+HF-1209,2026-05-13,phone,Liability,BR-0209,A delivery driver slipped on an icy path at the property.,0,
+HF-1254,2026-02-02,email,FD - Fire,BR-0254,Small electrical fire in the garage; smoke damage through the ground floor.,1250,Y
+HF-1791,07/11/2026,phone,LB - Liability,BR-0791,A delivery driver slipped on an icy path at the property.,450,
+HF-1081,25/09/2026,web,TH - Theft,BR-0081,Shed forced overnight; bikes and power tools stolen.,5200,
+HF-1026,2026-02-26,walk-in,,BR-0026,Cooker fire in the kitchen; units and extractor destroyed.,2400,
+HF-1463,2026-07-15,web,Water Damage,BR-0463,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,900,
+HF-3010,02/10/2026,walk-in,vehicle_collision,BR-0310,Rear-end collision at a junction; bumper and light cluster damaged.,12400,
+HF-2133,2026-05-13,email,Liability,BR-1133,A fallen branch from the insured tree damaged a neighbour fence.,12400,Y
+HF-1740,2026-08-12,email,Fire Damage,BR-0740,Small electrical fire in the garage; smoke damage through the ground floor.,900,N
+HF-1605,2026-05-17,email,liability_claim,BR-0605,A visitor tripped on a broken step at the property and was injured.,450,N
+HF-1722,2026-02-22,phone,Fire Damage,BR-0722,Small electrical fire in the garage; smoke damage through the ground floor.,7600,
+HF-1754,26/10/2026,email,VC - Collision,BR-0754,Side impact in a car park; two doors and the sill damaged.,7600,Y
+HF-1850,10/10/2026,phone,Vehicle Collision,BR-0850,Reversed into a gatepost; rear door and sensor array damaged.,900,
+HF-3017,2026-05-09,email,LB - Liability,BR-0317,A fallen branch from the insured tree damaged a neighbour fence.,1250,Y
+HF-1350,2026-02-14,web,fire_damage,BR-0350,Cooker fire in the kitchen; units and extractor destroyed.,450,
+HF-1467,19/11/2026,walk-in,liability_claim,BR-0467,A delivery driver slipped on an icy path at the property.,27500,
+HF-1818,2026-02-06,email,FD - Fire,BR-0818,Cooker fire in the kitchen; units and extractor destroyed.,450,N
+HF-1030,2026-06-02,walk-in,,BR-0030,Storm brought down a fence and lifted roof tiles on the north side.,5200,
+HF-2058,2026-02-22,email,FD - Fire,BR-1058,Small electrical fire in the garage; smoke damage through the ground floor.,27500,Y
+HF-1381,17/09/2026,phone,Theft,BR-0381,Shed forced overnight; bikes and power tools stolen.,27500,
+HF-1565,2026-01-05,web,water_damage,BR-0565,Washing machine hose split and flooded the utility room.,7600,
+HF-1111,2026-03-27,email,theft_loss,BR-0111,,900,Y
+HF-1894,2026-06-26,web,Storm Damage,BR-0894,Fallen tree crushed the greenhouse and the garden wall.,27500,
+HF-1836,2026-08-24,web,Fire Damage,BR-0836,Cooker fire in the kitchen; units and extractor destroyed.,1250,
+HF-2135,2026-07-15,web,Water Damage,BR-1135,Slow leak under the bath has lifted tiles and stained the ceiling below.,5200,
+HF-1073,2026-01-17,email,Water Damage,BR-0073,Slow leak under the bath has lifted tiles and stained the ceiling below.,7600,Y
+HF-1431,11/11/2026,web,LB - Liability,BR-0431,A visitor tripped on a broken step at the property and was injured.,3800,
+HF-1248,2026-08-24,email,fire_damage,BR-0248,Cooker fire in the kitchen; units and extractor destroyed.,900,Y
+HF-1656,2026-08-12,web,FD - Fire,BR-0656,Chimney fire damaged the flue and the roof timbers around it.,900,
+HF-1918,2026-06-22,phone,SD - Storm,BR-0918,High winds tore felt from the flat roof; water entered the bedroom.,2400,
+HF-2067,03/11/2026,email,LB - Liability,BR-1067,A delivery driver slipped on an icy path at the property.,7600,Y
+HF-1724,2026-04-24,phone,VC - Collision,BR-0724,Reversed into a gatepost; rear door and sensor array damaged.,12400,
+HF-1572,2026-08-12,phone,Fire Damage,BR-0572,Cooker fire in the kitchen; units and extractor destroyed.,900,
+HF-1006,2026-06-06,email,,BR-0006,Storm brought down a fence and lifted roof tiles on the north side.,450,Y
+HF-1349,2026-01-13,web,WD - Water,BR-0349,Washing machine hose split and flooded the utility room.,2400,
+HF-1661,2026-01-17,web,WD - Water,BR-0661,Washing machine hose split and flooded the utility room.,900,
+HF-1622,06/10/2026,phone,vehicle_collision,BR-0622,Side impact in a car park; two doors and the sill damaged.,2400,
+HF-1494,2026-02-18,web,FD - Fire,BR-0494,Chimney fire damaged the flue and the roof timbers around it.,12400,
+HF-1976,2026-04-24,email,vehicle_collision,BR-0976,Reversed into a gatepost; rear door and sensor array damaged.,900,N
+HF-1680,2026-08-08,walk-in,Fire Damage,BR-0680,Small electrical fire in the garage; smoke damage through the ground floor.,18900,
+HF-2159,2026-07-11,email,water_damage,BR-1159,Slow leak under the bath has lifted tiles and stained the ceiling below.,27500,Y
+HF-1746,2026-02-18,email,Fire Damage,BR-0746,Small electrical fire in the garage; smoke damage through the ground floor.,2400,Y
+HF-1670,26/10/2026,phone,vehicle_collision,BR-0670,Rear-end collision at a junction; bumper and light cluster damaged.,27500,
+HF-1775,2026-07-19,walk-in,Water Damage,BR-0775,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,27500,
+HF-1737,2026-05-09,phone,liability_claim,BR-0737,A fallen branch from the insured tree damaged a neighbour fence.,1250,
+HF-1592,2026-04-04,email,vehicle_collision,BR-0592,Reversed into a gatepost; rear door and sensor array damaged.,27500,N
+HF-1422,2026-02-02,phone,Fire Damage,BR-0422,Chimney fire damaged the flue and the roof timbers around it.,27500,
+HF-1603,2026-03-15,web,Theft,BR-0603,Catalytic converter taken from the car on the drive.,900,
+HF-2105,2026-01-13,web,WD - Water,BR-1105,Slow leak under the bath has lifted tiles and stained the ceiling below.,5200,
+HF-1411,2026-03-19,web,Theft,BR-0411,Catalytic converter taken from the car on the drive.,1250,
+HF-1353,2026-05-17,web,Liability,BR-0353,A delivery driver slipped on an icy path at the property.,1250,
+HF-1424,2026-04-04,phone,Vehicle Collision,BR-0424,Rear-end collision at a junction; bumper and light cluster damaged.,900,
+HF-1738,2026-06-10,email,SD - Storm,BR-0738,Storm brought down a fence and lifted roof tiles on the north side.,5200,Y
+HF-2099,2026-07-07,web,WD - Water,BR-1099,Slow leak under the bath has lifted tiles and stained the ceiling below.,18900,
+HF-1535,2026-07-03,walk-in,WD - Water,BR-0535,Washing machine hose split and flooded the utility room.,900,
+HF-1923,27/11/2026,phone,liability_claim,BR-0923,A delivery driver slipped on an icy path at the property.,5200,
+HF-1716,2026-08-16,email,fire_damage,BR-0716,Small electrical fire in the garage; smoke damage through the ground floor.,3800,Y
+HF-1648,04/12/2026,walk-in,SD - Storm,BR-0648,High winds tore felt from the flat roof; water entered the bedroom.,900,
+HF-1131,19/11/2026,web,Liability,BR-0131,A fallen branch from the insured tree damaged a neighbour fence.,7600,
+HF-3028,2026-04-20,email,Vehicle Collision,BR-0328,Side impact in a car park; two doors and the sill damaged.,5200,N
+HF-1523,2026-07-19,email,water_damage,BR-0523,Slow leak under the bath has lifted tiles and stained the ceiling below.,5200,N
+HF-1233,2026-05-09,web,LB - Liability,BR-0233,A delivery driver slipped on an icy path at the property.,450,
+HF-1125,2026-05-13,web,Liability,BR-0125,,2400,
+HF-1810,2026-06-26,email,storm_damage,BR-0810,Fallen tree crushed the greenhouse and the garden wall.,7600,Y
+HF-1878,2026-02-10,walk-in,Fire Damage,BR-0878,Chimney fire damaged the flue and the roof timbers around it.,900,
+HF-1185,2026-05-17,web,liability_claim,BR-0185,A visitor tripped on a broken step at the property and was injured.,450,
+HF-1633,17/09/2026,email,theft_loss,BR-0633,Catalytic converter taken from the car on the drive.,27500,N
+HF-1486,2026-06-10,phone,storm_damage,BR-0486,High winds tore felt from the flat roof; water entered the bedroom.,450,
+HF-1266,2026-02-14,email,FD - Fire,BR-0266,Small electrical fire in the garage; smoke damage through the ground floor.,12400,Y
+HF-1674,2026-02-02,web,fire_damage,BR-0674,Chimney fire damaged the flue and the roof timbers around it.,7600,
+HF-1654,2026-06-10,email,SD - Storm,BR-0654,Fallen tree crushed the greenhouse and the garden wall.,5200,Y
+HF-2025,2026-05-17,web,liability_claim,BR-1025,A fallen branch from the insured tree damaged a neighbour fence.,27500,
+HF-1886,18/10/2026,phone,vehicle_collision,BR-0886,Side impact in a car park; two doors and the sill damaged.,2400,
+HF-2073,2026-05-09,phone,liability_claim,BR-1073,A fallen branch from the insured tree damaged a neighbour fence.,7600,
+HF-1488,2026-08-12,phone,fire_damage,BR-0488,Chimney fire damaged the flue and the roof timbers around it.,450,
+HF-1803,19/11/2026,phone,Liability,BR-0803,A fallen branch from the insured tree damaged a neighbour fence.,1250,
+HF-1996,16/12/2026,email,Storm Damage,BR-0996,Fallen tree crushed the greenhouse and the garden wall.,5200,Y
+HF-1115,2026-07-03,email,water_damage,BR-0115,,7600,Y
+HF-1123,2026-03-11,phone,Theft,BR-0123,,27500,
+HF-1091,2026-07-07,web,water_damage,BR-0091,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,12400,
+HF-2040,2026-08-04,phone,Fire Damage,BR-1040,Small electrical fire in the garage; smoke damage through the ground floor.,12400,
+HF-1249,25/09/2026,phone,TH - Theft,BR-0249,Catalytic converter taken from the car on the drive.,1250,
+HF-1151,2026-07-11,email,WD - Water,BR-0151,Slow leak under the bath has lifted tiles and stained the ceiling below.,27500,N
+HF-1443,23/11/2026,email,LB - Liability,BR-0443,A delivery driver slipped on an icy path at the property.,900,Y
+HF-3001,2026-01-21,web,Water Damage,BR-0301,Washing machine hose split and flooded the utility room.,2400,
+HF-1308,2026-08-28,email,Fire Damage,BR-0308,Small electrical fire in the garage; smoke damage through the ground floor.,7600,N
+HF-1448,2026-04-28,email,Vehicle Collision,BR-0448,Rear-end collision at a junction; bumper and light cluster damaged.,450,Y
+HF-1958,06/10/2026,email,vehicle_collision,BR-0958,Side impact in a car park; two doors and the sill damaged.,2400,Y
+HF-1504,28/12/2026,phone,SD - Storm,BR-0504,Fallen tree crushed the greenhouse and the garden wall.,900,
+HF-1717,17/09/2026,phone,TH - Theft,BR-0717,Break-in through a rear window; tools and electronics taken from the house.,27500,
+HF-1685,2026-01-13,walk-in,water_damage,BR-0685,Washing machine hose split and flooded the utility room.,12400,
+HF-1049,2026-01-21,email,Water Damage,BR-0049,Slow leak under the bath has lifted tiles and stained the ceiling below.,5200,N
+HF-1177,09/09/2026,walk-in,theft_loss,BR-0177,Break-in through a rear window; tools and electronics taken from the house.,7600,
+HF-2041,05/09/2026,email,theft_loss,BR-1041,Break-in through a rear window; tools and electronics taken from the house.,27500,N
+HF-1446,2026-02-26,walk-in,fire_damage,BR-0446,Cooker fire in the kitchen; units and extractor destroyed.,12400,
+HF-3030,2026-06-22,walk-in,SD - Storm,BR-0330,Storm brought down a fence and lifted roof tiles on the north side.,18900,
+HF-1575,15/11/2026,email,LB - Liability,BR-0575,A delivery driver slipped on an icy path at the property.,3800,N
+HF-1990,2026-06-10,walk-in,SD - Storm,BR-0990,Storm brought down a fence and lifted roof tiles on the north side.,12400,
+HF-1766,10/10/2026,web,vehicle_collision,BR-0766,Reversed into a gatepost; rear door and sensor array damaged.,27500,
+HF-1095,11/11/2026,phone,LB - Liability,BR-0095,A visitor tripped on a broken step at the property and was injured.,27500,
+HF-1699,2026-03-27,web,Theft,BR-0699,Break-in through a rear window; tools and electronics taken from the house.,3800,
+HF-1317,2026-05-09,email,LB - Liability,BR-0317,A fallen branch from the insured tree damaged a neighbour fence.,1250,Y
+HF-1550,18/10/2026,phone,vehicle_collision,BR-0550,Side impact in a car park; two doors and the sill damaged.,900,
+HF-2038,2026-06-02,web,storm_damage,BR-1038,High winds tore felt from the flat roof; water entered the bedroom.,2400,
+HF-1986,2026-02-06,email,FD - Fire,BR-0986,Cooker fire in the kitchen; units and extractor destroyed.,900,N
+HF-1297,17/09/2026,web,theft_loss,BR-0297,Shed forced overnight; bikes and power tools stolen.,5200,
+HF-1352,2026-04-16,email,VC - Collision,BR-0352,Side impact in a car park; two doors and the sill damaged.,7600,Y
+HF-2120,2026-04-28,web,VC - Collision,BR-1120,Side impact in a car park; two doors and the sill damaged.,1250,
+HF-1657,13/09/2026,web,Theft,BR-0657,Break-in through a rear window; tools and electronics taken from the house.,27500,
+HF-1569,2026-05-09,email,LB - Liability,BR-0569,A fallen branch from the insured tree damaged a neighbour fence.,27500,N
+HF-3033,25/09/2026,phone,TH - Theft,BR-0333,Break-in through a rear window; tools and electronics taken from the house.,1250,
+HF-1461,2026-05-13,walk-in,Liability,BR-0461,A visitor tripped on a broken step at the property and was injured.,1250,
+HF-1237,13/09/2026,phone,Theft,BR-0237,Shed forced overnight; bikes and power tools stolen.,5200,
+HF-1263,11/11/2026,walk-in,LB - Liability,BR-0263,A visitor tripped on a broken step at the property and was injured.,18900,
+HF-1767,11/11/2026,web,LB - Liability,BR-0767,A delivery driver slipped on an icy path at the property.,5200,
+HF-1005,2026-05-05,email,,BR-0005,A visitor tripped on a broken step at the property and was injured.,5200,N
+HF-1259,2026-07-07,phone,water_damage,BR-0259,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,1250,
+HF-1783,2026-03-27,phone,theft_loss,BR-0783,Shed forced overnight; bikes and power tools stolen.,2400,
+HF-1693,21/09/2026,web,TH - Theft,BR-0693,Catalytic converter taken from the car on the drive.,7600,
+HF-2097,2026-05-05,web,liability_claim,BR-1097,A delivery driver slipped on an icy path at the property.,18900,
+HF-1454,06/10/2026,web,vehicle_collision,BR-0454,Reversed into a gatepost; rear door and sensor array damaged.,3800,
+HF-2132,2026-04-12,email,Vehicle Collision,BR-1132,Rear-end collision at a junction; bumper and light cluster damaged.,450,Y
+HF-1074,2026-02-18,web,FD - Fire,BR-0074,Chimney fire damaged the flue and the roof timbers around it.,12400,
+HF-1531,2026-03-27,web,Theft,BR-0531,Shed forced overnight; bikes and power tools stolen.,450,
+HF-1513,09/09/2026,email,theft_loss,BR-0513,Shed forced overnight; bikes and power tools stolen.,5200,Y
+HF-2121,2026-05-01,email,Liability,BR-1121,A fallen branch from the insured tree damaged a neighbour fence.,900,N
+HF-1913,2026-01-17,email,Water Damage,BR-0913,Slow leak under the bath has lifted tiles and stained the ceiling below.,5200,N
+HF-1419,27/11/2026,email,LB - Liability,BR-0419,A fallen branch from the insured tree damaged a neighbour fence.,3800,N
+HF-1947,23/11/2026,email,liability_claim,BR-0947,A delivery driver slipped on an icy path at the property.,2400,N
+HF-2100,2026-08-08,phone,Fire Damage,BR-1100,Small electrical fire in the garage; smoke damage through the ground floor.,450,
+HF-1802,18/10/2026,phone,Vehicle Collision,BR-0802,Reversed into a gatepost; rear door and sensor array damaged.,5200,
+HF-1358,22/10/2026,web,Vehicle Collision,BR-0358,Side impact in a car park; two doors and the sill damaged.,900,
+HF-1574,14/10/2026,email,vehicle_collision,BR-0574,Side impact in a car park; two doors and the sill damaged.,2400,Y
+HF-1853,2026-01-13,web,WD - Water,BR-0853,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,1250,
+HF-1798,2026-06-14,phone,storm_damage,BR-0798,Storm brought down a fence and lifted roof tiles on the north side.,450,
+HF-1822,2026-06-10,email,Storm Damage,BR-0822,Fallen tree crushed the greenhouse and the garden wall.,2400,Y
+HF-1302,2026-02-22,phone,Fire Damage,BR-0302,Small electrical fire in the garage; smoke damage through the ground floor.,3800,
+HF-1146,2026-02-06,phone,fire_damage,BR-0146,Small electrical fire in the garage; smoke damage through the ground floor.,3800,
+HF-1589,2026-01-01,web,WD - Water,BR-0589,Washing machine hose split and flooded the utility room.,18900,
+HF-1731,03/11/2026,email,liability_claim,BR-0731,A visitor tripped on a broken step at the property and was injured.,2400,N
+HF-1367,2026-07-03,web,WD - Water,BR-0367,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,7600,
+HF-1630,2026-06-14,email,Storm Damage,BR-0630,Storm brought down a fence and lifted roof tiles on the north side.,900,Y
+HF-1001,2026-01-01,phone,,BR-0001,Slow leak under the bath has lifted tiles and stained the ceiling below.,18900,
+HF-1768,12/12/2026,walk-in,SD - Storm,BR-0768,High winds tore felt from the flat roof; water entered the bedroom.,12400,
+HF-1092,2026-08-08,email,fire_damage,BR-0092,Small electrical fire in the garage; smoke damage through the ground floor.,12400,Y
+HF-1390,2026-06-26,email,storm_damage,BR-0390,Storm brought down a fence and lifted roof tiles on the north side.,7600,N
+HF-1975,2026-03-23,email,Theft,BR-0975,Catalytic converter taken from the car on the drive.,12400,Y
+HF-1343,2026-07-07,email,WD - Water,BR-0343,Washing machine hose split and flooded the utility room.,12400,Y
+HF-1629,2026-05-13,walk-in,liability_claim,BR-0629,A fallen branch from the insured tree damaged a neighbour fence.,7600,
+HF-1683,11/11/2026,web,liability_claim,BR-0683,A delivery driver slipped on an icy path at the property.,7600,
+HF-2144,2026-04-24,phone,vehicle_collision,BR-1144,Reversed into a gatepost; rear door and sensor array damaged.,7600,
+HF-1582,2026-06-22,email,Storm Damage,BR-0582,Fallen tree crushed the greenhouse and the garden wall.,1250,N
+HF-1413,2026-05-21,email,LB - Liability,BR-0413,A visitor tripped on a broken step at the property and was injured.,450,Y
+HF-1201,05/09/2026,web,Theft,BR-0201,Break-in through a rear window; tools and electronics taken from the house.,0,
+HF-1039,2026-03-11,web,,BR-0039,Catalytic converter taken from the car on the drive.,900,
+HF-1514,10/10/2026,web,VC - Collision,BR-0514,Side impact in a car park; two doors and the sill damaged.,5200,
+HF-2064,2026-08-28,email,Fire Damage,BR-1064,Small electrical fire in the garage; smoke damage through the ground floor.,3800,N
+HF-2009,2026-01-01,phone,Water Damage,BR-1009,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,5200,
+HF-1857,2026-05-17,web,LB - Liability,BR-0857,A fallen branch from the insured tree damaged a neighbour fence.,7600,
+HF-1581,2026-05-21,email,liability_claim,BR-0581,A fallen branch from the insured tree damaged a neighbour fence.,900,N
+HF-1540,08/12/2026,email,SD - Storm,BR-0540,Fallen tree crushed the greenhouse and the garden wall.,18900,Y
+HF-1284,2026-08-04,phone,FD - Fire,BR-0284,Small electrical fire in the garage; smoke damage through the ground floor.,2400,
+HF-1800,2026-08-16,email,fire_damage,BR-0800,Cooker fire in the kitchen; units and extractor destroyed.,450,N
+HF-2114,22/10/2026,web,VC - Collision,BR-1114,Side impact in a car park; two doors and the sill damaged.,900,
+HF-1342,2026-06-06,walk-in,Storm Damage,BR-0342,Fallen tree crushed the greenhouse and the garden wall.,7600,
+HF-3029,2026-05-21,phone,LB - Liability,BR-0329,A delivery driver slipped on an icy path at the property.,2400,
+HF-1164,2026-08-24,email,Fire Damage,BR-0164,Chimney fire damaged the flue and the roof timbers around it.,5200,Y
+HF-1180,12/12/2026,web,storm_damage,BR-0180,Storm brought down a fence and lifted roof tiles on the north side.,12400,
+HF-1626,2026-02-10,email,fire_damage,BR-0626,Chimney fire damaged the flue and the roof timbers around it.,18900,Y
+HF-1934,10/10/2026,web,vehicle_collision,BR-0934,Side impact in a car park; two doors and the sill damaged.,12400,
+HF-1864,24/12/2026,phone,SD - Storm,BR-0864,Storm brought down a fence and lifted roof tiles on the north side.,5200,
+HF-1877,2026-01-09,web,Water Damage,BR-0877,Washing machine hose split and flooded the utility room.,7600,
+HF-1951,2026-03-27,web,theft_loss,BR-0951,Catalytic converter taken from the car on the drive.,5200,
+HF-1571,2026-07-11,walk-in,water_damage,BR-0571,Washing machine hose split and flooded the utility room.,3800,
+HF-1145,2026-01-05,walk-in,Water Damage,BR-0145,Slow leak under the bath has lifted tiles and stained the ceiling below.,1250,
+HF-2161,13/09/2026,walk-in,theft_loss,BR-1161,Catalytic converter taken from the car on the drive.,900,
+HF-2079,15/11/2026,phone,liability_claim,BR-1079,A visitor tripped on a broken step at the property and was injured.,27500,
+HF-1482,2026-02-06,email,Fire Damage,BR-0482,Chimney fire damaged the flue and the roof timbers around it.,18900,Y
+HF-1868,2026-04-28,web,Vehicle Collision,BR-0868,Rear-end collision at a junction; bumper and light cluster damaged.,450,
+HF-2130,2026-02-10,phone,Fire Damage,BR-1130,Small electrical fire in the garage; smoke damage through the ground floor.,7600,
+HF-1703,2026-07-03,web,water_damage,BR-0703,Washing machine hose split and flooded the utility room.,1250,
+HF-1294,2026-06-14,walk-in,SD - Storm,BR-0294,Fallen tree crushed the greenhouse and the garden wall.,18900,
+HF-2124,2026-08-04,walk-in,fire_damage,BR-1124,Small electrical fire in the garage; smoke damage through the ground floor.,450,
+HF-2117,2026-01-25,phone,WD - Water,BR-1117,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,12400,
+HF-1310,02/10/2026,walk-in,vehicle_collision,BR-0310,Rear-end collision at a junction; bumper and light cluster damaged.,12400,
+HF-1839,27/11/2026,walk-in,liability_claim,BR-0839,A delivery driver slipped on an icy path at the property.,5200,
+HF-1021,21/09/2026,walk-in,,BR-0021,Catalytic converter taken from the car on the drive.,1250,
+HF-1782,2026-02-26,phone,Fire Damage,BR-0782,Cooker fire in the kitchen; units and extractor destroyed.,18900,
+HF-2046,2026-02-10,walk-in,FD - Fire,BR-1046,Chimney fire damaged the flue and the roof timbers around it.,12400,
+HF-1068,2026-08-12,web,FD - Fire,BR-0068,Small electrical fire in the garage; smoke damage through the ground floor.,900,
+HF-1801,17/09/2026,email,TH - Theft,BR-0801,Catalytic converter taken from the car on the drive.,7600,N
+HF-1729,01/09/2026,email,Theft,BR-0729,Catalytic converter taken from the car on the drive.,3800,Y
+HF-1940,2026-04-16,web,vehicle_collision,BR-0940,Side impact in a car park; two doors and the sill damaged.,7600,
+HF-1966,2026-06-14,web,SD - Storm,BR-0966,High winds tore felt from the flat roof; water entered the bedroom.,7600,
+HF-2118,2026-02-26,walk-in,FD - Fire,BR-1118,Small electrical fire in the garage; smoke damage through the ground floor.,12400,
+HF-1253,2026-01-01,web,water_damage,BR-0253,Washing machine hose split and flooded the utility room.,450,
+HF-1267,2026-03-15,web,TH - Theft,BR-0267,Catalytic converter taken from the car on the drive.,450,
+HF-1898,02/10/2026,phone,VC - Collision,BR-0898,Reversed into a gatepost; rear door and sensor array damaged.,3800,
+HF-1573,13/09/2026,email,TH - Theft,BR-0573,Shed forced overnight; bikes and power tools stolen.,450,N
+HF-1772,2026-04-16,web,vehicle_collision,BR-0772,Side impact in a car park; two doors and the sill damaged.,1250,
+HF-1664,2026-04-20,web,Vehicle Collision,BR-0664,Side impact in a car park; two doors and the sill damaged.,27500,
+HF-1278,2026-02-26,phone,fire_damage,BR-0278,Chimney fire damaged the flue and the roof timbers around it.,7600,
+HF-1140,2026-08-28,email,FD - Fire,BR-0140,Small electrical fire in the garage; smoke damage through the ground floor.,12400,Y
+HF-1591,2026-03-03,email,Theft,BR-0591,Shed forced overnight; bikes and power tools stolen.,900,N
+HF-2005,25/09/2026,phone,theft_loss,BR-1005,Shed forced overnight; bikes and power tools stolen.,3800,
+HF-1590,2026-02-02,walk-in,FD - Fire,BR-0590,Chimney fire damaged the flue and the roof timbers around it.,1250,
+HF-1560,2026-08-28,web,FD - Fire,BR-0560,Small electrical fire in the garage; smoke damage through the ground floor.,27500,
+HF-1908,2026-08-12,email,fire_damage,BR-0908,Chimney fire damaged the flue and the roof timbers around it.,7600,N
+HF-2042,06/10/2026,web,vehicle_collision,BR-1042,Reversed into a gatepost; rear door and sensor array damaged.,1250,
+HF-1236,2026-08-12,email,Fire Damage,BR-0236,Chimney fire damaged the flue and the roof timbers around it.,27500,N
+HF-1157,2026-01-17,phone,Water Damage,BR-0157,Washing machine hose split and flooded the utility room.,27500,
+HF-1684,12/12/2026,phone,SD - Storm,BR-0684,High winds tore felt from the flat roof; water entered the bedroom.,3800,
+HF-1276,24/12/2026,walk-in,SD - Storm,BR-0276,High winds tore felt from the flat roof; water entered the bedroom.,27500,
+HF-1858,2026-06-18,web,storm_damage,BR-0858,Fallen tree crushed the greenhouse and the garden wall.,450,
+HF-1046,18/10/2026,email,,BR-0046,Reversed into a gatepost; rear door and sensor array damaged.,27500,N
+HF-1876,08/12/2026,phone,SD - Storm,BR-0876,Storm brought down a fence and lifted roof tiles on the north side.,1250,
+HF-1487,2026-07-11,web,WD - Water,BR-0487,Slow leak under the bath has lifted tiles and stained the ceiling below.,2400,
+HF-1289,2026-01-09,web,Water Damage,BR-0289,Slow leak under the bath has lifted tiles and stained the ceiling below.,450,
+HF-1619,2026-07-03,email,water_damage,BR-0619,Washing machine hose split and flooded the utility room.,2400,Y
+HF-1471,2026-03-23,phone,Theft,BR-0471,Shed forced overnight; bikes and power tools stolen.,12400,
+HF-1538,06/10/2026,web,VC - Collision,BR-0538,Side impact in a car park; two doors and the sill damaged.,450,
+HF-1269,2026-05-17,phone,liability_claim,BR-0269,A visitor tripped on a broken step at the property and was injured.,12400,
+HF-2156,2026-04-08,web,VC - Collision,BR-1156,Reversed into a gatepost; rear door and sensor array damaged.,5200,
+HF-1530,2026-02-26,web,FD - Fire,BR-0530,Chimney fire damaged the flue and the roof timbers around it.,5200,
+HF-1162,2026-06-22,email,Storm Damage,BR-0162,High winds tore felt from the flat roof; water entered the bedroom.,5200,N
+HF-1357,21/09/2026,email,theft_loss,BR-0357,Catalytic converter taken from the car on the drive.,1250,Y
+HF-1324,16/12/2026,walk-in,Storm Damage,BR-0324,Fallen tree crushed the greenhouse and the garden wall.,7600,
+HF-1668,2026-08-24,web,FD - Fire,BR-0668,Small electrical fire in the garage; smoke damage through the ground floor.,18900,
+HF-1189,21/09/2026,web,Theft,BR-0189,Break-in through a rear window; tools and electronics taken from the house.,2400,
+HF-1948,24/12/2026,email,Storm Damage,BR-0948,Storm brought down a fence and lifted roof tiles on the north side.,1250,Y
+HF-1905,2026-05-09,walk-in,LB - Liability,BR-0905,A fallen branch from the insured tree damaged a neighbour fence.,7600,
+HF-1512,2026-08-08,phone,Fire Damage,BR-0512,Cooker fire in the kitchen; units and extractor destroyed.,1250,
+HF-1347,11/11/2026,phone,Liability,BR-0347,A delivery driver slipped on an icy path at the property.,2400,
+HF-1757,2026-01-01,web,water_damage,BR-0757,Slow leak under the bath has lifted tiles and stained the ceiling below.,5200,
+HF-1851,11/11/2026,web,LB - Liability,BR-0851,A fallen branch from the insured tree damaged a neighbour fence.,12400,
+HF-2051,2026-07-15,phone,Water Damage,BR-1051,Slow leak under the bath has lifted tiles and stained the ceiling below.,18900,
+HF-1809,2026-05-25,email,liability_claim,BR-0809,A fallen branch from the insured tree damaged a neighbour fence.,12400,N
+HF-1391,2026-07-27,email,WD - Water,BR-0391,Washing machine hose split and flooded the utility room.,18900,Y
+HF-1955,2026-07-03,web,WD - Water,BR-0955,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,3800,
+HF-1817,2026-01-05,email,water_damage,BR-0817,Washing machine hose split and flooded the utility room.,5200,Y
+HF-2034,2026-02-26,email,Fire Damage,BR-1034,Cooker fire in the kitchen; units and extractor destroyed.,900,Y
+HF-2061,2026-05-25,phone,LB - Liability,BR-1061,A visitor tripped on a broken step at the property and was injured.,900,
+HF-1163,2026-07-23,phone,Water Damage,BR-0163,Washing machine hose split and flooded the utility room.,7600,
+HF-1579,2026-03-19,email,Theft,BR-0579,Break-in through a rear window; tools and electronics taken from the house.,450,N
+HF-1899,03/11/2026,email,Liability,BR-0899,A fallen branch from the insured tree damaged a neighbour fence.,2400,N
+HF-2145,2026-05-25,web,Liability,BR-1145,A fallen branch from the insured tree damaged a neighbour fence.,1250,
+HF-1714,2026-06-14,walk-in,SD - Storm,BR-0714,Fallen tree crushed the greenhouse and the garden wall.,27500,
+HF-2139,19/11/2026,web,liability_claim,BR-1139,A delivery driver slipped on an icy path at the property.,1250,
+HF-1774,2026-06-18,email,Storm Damage,BR-0774,Storm brought down a fence and lifted roof tiles on the north side.,3800,N
+HF-1256,2026-04-04,email,Vehicle Collision,BR-0256,Rear-end collision at a junction; bumper and light cluster damaged.,2400,Y
+HF-1359,23/11/2026,phone,liability_claim,BR-0359,A fallen branch from the insured tree damaged a neighbour fence.,5200,
+HF-1863,23/11/2026,web,Liability,BR-0863,A visitor tripped on a broken step at the property and was injured.,2400,
+HF-1018,2026-06-18,email,,BR-0018,High winds tore felt from the flat roof; water entered the bedroom.,900,N
+HF-1653,2026-05-09,phone,Liability,BR-0653,A visitor tripped on a broken step at the property and was injured.,12400,
+HF-1707,07/11/2026,email,Liability,BR-0707,A delivery driver slipped on an icy path at the property.,5200,Y
+HF-1307,2026-07-27,web,water_damage,BR-0307,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,3800,
+HF-1184,2026-04-16,phone,VC - Collision,BR-0184,Side impact in a car park; two doors and the sill damaged.,5200,
+HF-1264,12/12/2026,email,storm_damage,BR-0264,Fallen tree crushed the greenhouse and the garden wall.,18900,Y
+HF-1362,2026-02-26,email,fire_damage,BR-0362,Chimney fire damaged the flue and the roof timbers around it.,3800,Y
+HF-1847,2026-07-07,walk-in,WD - Water,BR-0847,Slow leak under the bath has lifted tiles and stained the ceiling below.,1250,
+HF-1247,2026-07-23,email,Water Damage,BR-0247,Washing machine hose split and flooded the utility room.,900,Y
+HF-1870,2026-06-02,phone,Storm Damage,BR-0870,High winds tore felt from the flat roof; water entered the bedroom.,450,
+HF-2029,21/09/2026,walk-in,TH - Theft,BR-1029,Catalytic converter taken from the car on the drive.,7600,
+HF-1058,02/10/2026,web,Vehicle Collision,BR-0058,Rear-end collision at a junction; bumper and light cluster damaged.,18900,
+HF-1192,24/12/2026,email,SD - Storm,BR-0192,High winds tore felt from the flat roof; water entered the bedroom.,1250,Y
+HF-1420,28/12/2026,email,SD - Storm,BR-0420,Fallen tree crushed the greenhouse and the garden wall.,900,N
+HF-1313,2026-01-05,web,water_damage,BR-0313,Slow leak under the bath has lifted tiles and stained the ceiling below.,1250,
+HF-1240,16/12/2026,walk-in,storm_damage,BR-0240,Fallen tree crushed the greenhouse and the garden wall.,3800,
+HF-1325,2026-01-17,email,WD - Water,BR-0325,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,27500,Y
+HF-2091,27/11/2026,email,LB - Liability,BR-1091,A delivery driver slipped on an icy path at the property.,900,Y
+HF-1121,2026-01-09,email,Water Damage,BR-0121,,2400,Y
+HF-1771,2026-03-15,email,Theft,BR-0771,Break-in through a rear window; tools and electronics taken from the house.,18900,N
+HF-2158,2026-06-10,phone,storm_damage,BR-1158,Storm brought down a fence and lifted roof tiles on the north side.,450,
+HF-1509,2026-05-05,email,liability_claim,BR-0509,A visitor tripped on a broken step at the property and was injured.,18900,N
+HF-1820,2026-04-08,phone,Vehicle Collision,BR-0820,Reversed into a gatepost; rear door and sensor array damaged.,3800,
+HF-1874,06/10/2026,email,Vehicle Collision,BR-0874,Side impact in a car park; two doors and the sill damaged.,2400,Y
+HF-1929,2026-05-05,walk-in,liability_claim,BR-0929,A fallen branch from the insured tree damaged a neighbour fence.,27500,
+HF-1825,13/09/2026,phone,theft_loss,BR-0825,Shed forced overnight; bikes and power tools stolen.,2400,
+HF-1286,06/10/2026,phone,Vehicle Collision,BR-0286,Reversed into a gatepost; rear door and sensor array damaged.,3800,
+HF-2163,15/11/2026,phone,Liability,BR-1163,A fallen branch from the insured tree damaged a neighbour fence.,900,
+HF-1562,02/10/2026,web,Vehicle Collision,BR-0562,Side impact in a car park; two doors and the sill damaged.,3800,
+HF-1455,07/11/2026,phone,LB - Liability,BR-0455,A fallen branch from the insured tree damaged a neighbour fence.,5200,
+HF-1458,2026-02-10,phone,FD - Fire,BR-0458,Small electrical fire in the garage; smoke damage through the ground floor.,18900,
+HF-1078,2026-06-22,web,SD - Storm,BR-0078,High winds tore felt from the flat roof; water entered the bedroom.,18900,
+HF-1002,2026-02-02,email,,BR-0002,Cooker fire in the kitchen; units and extractor destroyed.,7600,N
+HF-1492,16/12/2026,web,SD - Storm,BR-0492,Storm brought down a fence and lifted roof tiles on the north side.,3800,
+HF-1041,2026-05-13,email,,BR-0041,A delivery driver slipped on an icy path at the property.,3800,Y
+HF-1173,2026-05-05,email,Liability,BR-0173,A fallen branch from the insured tree damaged a neighbour fence.,12400,N
+HF-1225,01/09/2026,email,Theft,BR-0225,Catalytic converter taken from the car on the drive.,3800,N
+HF-1440,2026-08-20,web,fire_damage,BR-0440,Small electrical fire in the garage; smoke damage through the ground floor.,5200,
+HF-1029,2026-05-01,web,,BR-0029,A visitor tripped on a broken step at the property and was injured.,450,
+HF-1491,15/11/2026,phone,liability_claim,BR-0491,A fallen branch from the insured tree damaged a neighbour fence.,3800,
+HF-1640,2026-04-24,web,vehicle_collision,BR-0640,Rear-end collision at a junction; bumper and light cluster damaged.,450,
+HF-1971,19/11/2026,web,LB - Liability,BR-0971,A fallen branch from the insured tree damaged a neighbour fence.,5200,
+HF-1532,2026-04-28,email,Vehicle Collision,BR-0532,Side impact in a car park; two doors and the sill damaged.,3800,N
+HF-1904,2026-04-08,email,Vehicle Collision,BR-0904,Rear-end collision at a junction; bumper and light cluster damaged.,3800,N
+HF-1642,2026-06-26,walk-in,storm_damage,BR-0642,High winds tore felt from the flat roof; water entered the bedroom.,5200,
+HF-1329,2026-05-21,phone,LB - Liability,BR-0329,A delivery driver slipped on an icy path at the property.,2400,
+HF-1600,12/12/2026,web,Storm Damage,BR-0600,High winds tore felt from the flat roof; water entered the bedroom.,27500,
+HF-2027,2026-07-19,web,water_damage,BR-1027,Slow leak under the bath has lifted tiles and stained the ceiling below.,1250,
+HF-1734,2026-02-06,walk-in,FD - Fire,BR-0734,Cooker fire in the kitchen; units and extractor destroyed.,3800,
+HF-1011,11/11/2026,email,,BR-0011,A visitor tripped on a broken step at the property and was injured.,1250,N
+HF-1375,2026-03-11,email,theft_loss,BR-0375,Shed forced overnight; bikes and power tools stolen.,1250,Y
+HF-1293,2026-05-13,email,LB - Liability,BR-0293,A delivery driver slipped on an icy path at the property.,18900,N
+HF-1356,2026-08-20,phone,fire_damage,BR-0356,Small electrical fire in the garage; smoke damage through the ground floor.,2400,
+HF-1388,2026-04-24,email,Vehicle Collision,BR-0388,Rear-end collision at a junction; bumper and light cluster damaged.,3800,Y
+HF-1946,22/10/2026,web,vehicle_collision,BR-0946,Reversed into a gatepost; rear door and sensor array damaged.,12400,
+HF-1895,2026-07-27,phone,water_damage,BR-0895,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,18900,
+HF-1743,15/11/2026,walk-in,Liability,BR-0743,A delivery driver slipped on an icy path at the property.,7600,
+HF-1563,03/11/2026,web,liability_claim,BR-0563,A fallen branch from the insured tree damaged a neighbour fence.,27500,
+HF-1790,06/10/2026,web,vehicle_collision,BR-0790,Rear-end collision at a junction; bumper and light cluster damaged.,2400,
+HF-2143,2026-03-23,email,theft_loss,BR-1143,Catalytic converter taken from the car on the drive.,12400,N
+HF-3026,2026-02-18,phone,FD - Fire,BR-0326,Small electrical fire in the garage; smoke damage through the ground floor.,18900,
+HF-1394,02/10/2026,phone,vehicle_collision,BR-0394,Side impact in a car park; two doors and the sill damaged.,7600,
+HF-2080,16/12/2026,phone,SD - Storm,BR-1080,Storm brought down a fence and lifted roof tiles on the north side.,1250,
+HF-1171,2026-03-03,web,theft_loss,BR-0171,Shed forced overnight; bikes and power tools stolen.,450,
+HF-2092,28/12/2026,phone,Storm Damage,BR-1092,Storm brought down a fence and lifted roof tiles on the north side.,27500,
+HF-1881,2026-05-13,walk-in,Liability,BR-0881,A visitor tripped on a broken step at the property and was injured.,18900,
+HF-1916,2026-04-20,walk-in,vehicle_collision,BR-0916,Rear-end collision at a junction; bumper and light cluster damaged.,2400,
+HF-2112,2026-08-20,web,fire_damage,BR-1112,Chimney fire damaged the flue and the roof timbers around it.,3800,
+HF-1644,2026-08-28,phone,FD - Fire,BR-0644,Chimney fire damaged the flue and the roof timbers around it.,900,
+HF-1846,2026-06-06,email,storm_damage,BR-0846,Fallen tree crushed the greenhouse and the garden wall.,900,N
+HF-1038,2026-02-10,web,,BR-0038,Chimney fire damaged the flue and the roof timbers around it.,5200,
+HF-1178,10/10/2026,web,VC - Collision,BR-0178,Side impact in a car park; two doors and the sill damaged.,900,
+HF-2129,2026-01-09,email,water_damage,BR-1129,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,12400,N
+HF-1194,2026-02-26,email,Fire Damage,BR-0194,Chimney fire damaged the flue and the roof timbers around it.,3800,Y
+HF-1244,2026-04-20,email,vehicle_collision,BR-0244,Reversed into a gatepost; rear door and sensor array damaged.,27500,Y
+HF-1098,2026-02-14,phone,FD - Fire,BR-0098,Cooker fire in the kitchen; units and extractor destroyed.,450,
+HF-1402,2026-06-10,web,Storm Damage,BR-0402,High winds tore felt from the flat roof; water entered the bedroom.,3800,
+HF-2134,2026-06-14,phone,SD - Storm,BR-1134,Storm brought down a fence and lifted roof tiles on the north side.,2400,
+HF-1872,2026-08-04,phone,fire_damage,BR-0872,Small electrical fire in the garage; smoke damage through the ground floor.,18900,
+HF-1845,2026-05-05,email,liability_claim,BR-0845,A fallen branch from the insured tree damaged a neighbour fence.,27500,Y
+HF-1979,2026-07-27,email,water_damage,BR-0979,Slow leak under the bath has lifted tiles and stained the ceiling below.,1250,N
+HF-2102,10/10/2026,web,VC - Collision,BR-1102,Reversed into a gatepost; rear door and sensor array damaged.,5200,
+HF-2162,14/10/2026,web,Vehicle Collision,BR-1162,Rear-end collision at a junction; bumper and light cluster damaged.,5200,
+HF-2153,2026-01-05,web,Water Damage,BR-1153,Washing machine hose split and flooded the utility room.,7600,
+HF-1610,22/10/2026,walk-in,Vehicle Collision,BR-0610,Reversed into a gatepost; rear door and sensor array damaged.,3800,
+HF-2052,2026-08-16,web,fire_damage,BR-1052,Small electrical fire in the garage; smoke damage through the ground floor.,2400,
+HF-1319,2026-07-11,web,water_damage,BR-0319,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,5200,
+HF-1156,16/12/2026,walk-in,SD - Storm,BR-0156,High winds tore felt from the flat roof; water entered the bedroom.,2400,
+HF-1212,2026-08-16,phone,FD - Fire,BR-0212,Cooker fire in the kitchen; units and extractor destroyed.,0,
+HF-2074,2026-06-10,email,SD - Storm,BR-1074,Fallen tree crushed the greenhouse and the garden wall.,1250,N
+HF-1837,25/09/2026,phone,Theft,BR-0837,Break-in through a rear window; tools and electronics taken from the house.,7600,
+HF-1687,2026-03-15,web,Theft,BR-0687,Break-in through a rear window; tools and electronics taken from the house.,18900,
+HF-1713,2026-05-13,email,Liability,BR-0713,A visitor tripped on a broken step at the property and was injured.,450,Y
+HF-1689,2026-05-17,phone,Liability,BR-0689,A delivery driver slipped on an icy path at the property.,18900,
+HF-1704,2026-08-04,email,FD - Fire,BR-0704,Small electrical fire in the garage; smoke damage through the ground floor.,1250,N
+HF-1174,2026-06-06,email,storm_damage,BR-0174,Storm brought down a fence and lifted roof tiles on the north side.,3800,Y
+HF-1745,2026-01-17,phone,WD - Water,BR-0745,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,3800,
+HF-1978,2026-06-26,walk-in,SD - Storm,BR-0978,Fallen tree crushed the greenhouse and the garden wall.,1250,
+HF-3015,2026-03-07,phone,theft_loss,BR-0315,Catalytic converter taken from the car on the drive.,27500,
+HF-1712,2026-04-12,email,VC - Collision,BR-0712,Side impact in a car park; two doors and the sill damaged.,27500,N
+HF-1780,24/12/2026,web,SD - Storm,BR-0780,Fallen tree crushed the greenhouse and the garden wall.,900,
+HF-2152,04/12/2026,walk-in,Storm Damage,BR-1152,High winds tore felt from the flat roof; water entered the bedroom.,7600,
+HF-1117,05/09/2026,email,theft_loss,BR-0117,,900,N
+HF-1224,2026-08-28,email,FD - Fire,BR-0224,Chimney fire damaged the flue and the roof timbers around it.,27500,Y
+HF-1641,2026-05-25,email,liability_claim,BR-0641,A fallen branch from the insured tree damaged a neighbour fence.,2400,N
+HF-1967,2026-07-15,email,water_damage,BR-0967,Washing machine hose split and flooded the utility room.,27500,Y
+HF-1819,2026-03-07,email,theft_loss,BR-0819,Break-in through a rear window; tools and electronics taken from the house.,3800,Y
+HF-1477,01/09/2026,email,TH - Theft,BR-0477,Shed forced overnight; bikes and power tools stolen.,27500,N
+HF-3019,2026-07-11,web,water_damage,BR-0319,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,5200,
+HF-1040,2026-04-12,phone,,BR-0040,Side impact in a car park; two doors and the sill damaged.,2400,
+HF-2047,2026-03-11,web,theft_loss,BR-1047,Shed forced overnight; bikes and power tools stolen.,5200,
+HF-1697,2026-01-25,email,WD - Water,BR-0697,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,900,N
+HF-1252,28/12/2026,web,SD - Storm,BR-0252,Storm brought down a fence and lifted roof tiles on the north side.,1250,
+HF-1148,2026-04-08,phone,vehicle_collision,BR-0148,Reversed into a gatepost; rear door and sensor array damaged.,450,
+HF-1777,21/09/2026,email,TH - Theft,BR-0777,Shed forced overnight; bikes and power tools stolen.,450,N
+HF-1701,2026-05-01,web,Liability,BR-0701,A fallen branch from the insured tree damaged a neighbour fence.,27500,
+HF-1960,08/12/2026,walk-in,SD - Storm,BR-0960,Storm brought down a fence and lifted roof tiles on the north side.,18900,
+HF-1330,2026-06-22,walk-in,SD - Storm,BR-0330,Storm brought down a fence and lifted roof tiles on the north side.,18900,
+HF-1997,2026-01-17,email,Water Damage,BR-0997,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,900,Y
+HF-1890,2026-02-22,email,fire_damage,BR-0890,Small electrical fire in the garage; smoke damage through the ground floor.,18900,Y
+HF-1527,23/11/2026,email,liability_claim,BR-0527,A fallen branch from the insured tree damaged a neighbour fence.,18900,N
+HF-1287,07/11/2026,phone,liability_claim,BR-0287,A fallen branch from the insured tree damaged a neighbour fence.,450,
+HF-1129,17/09/2026,phone,theft_loss,BR-0129,,900,
+HF-1988,2026-04-08,email,VC - Collision,BR-0988,Side impact in a car park; two doors and the sill damaged.,3800,N
+HF-1954,2026-06-02,phone,SD - Storm,BR-0954,High winds tore felt from the flat roof; water entered the bedroom.,450,
+HF-1998,2026-02-18,phone,Fire Damage,BR-0998,Small electrical fire in the garage; smoke damage through the ground floor.,5200,
+HF-1499,2026-07-23,walk-in,WD - Water,BR-0499,Slow leak under the bath has lifted tiles and stained the ceiling below.,7600,
+HF-1086,2026-02-02,email,FD - Fire,BR-0086,Small electrical fire in the garage; smoke damage through the ground floor.,7600,Y
+HF-1379,2026-07-15,email,Water Damage,BR-0379,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,450,N
+HF-1937,2026-01-13,walk-in,water_damage,BR-0937,Slow leak under the bath has lifted tiles and stained the ceiling below.,5200,
+HF-1762,2026-06-06,walk-in,SD - Storm,BR-0762,Storm brought down a fence and lifted roof tiles on the north side.,450,
+HF-1099,2026-03-15,web,Theft,BR-0099,Catalytic converter taken from the car on the drive.,1250,
+HF-1811,2026-07-27,web,Water Damage,BR-0811,Washing machine hose split and flooded the utility room.,5200,
+HF-2013,2026-05-05,email,LB - Liability,BR-1013,A visitor tripped on a broken step at the property and was injured.,1250,N
+HF-1578,2026-02-18,web,FD - Fire,BR-0578,Small electrical fire in the garage; smoke damage through the ground floor.,3800,
+HF-1239,15/11/2026,web,liability_claim,BR-0239,A fallen branch from the insured tree damaged a neighbour fence.,12400,
+HF-1423,2026-03-03,email,Theft,BR-0423,Shed forced overnight; bikes and power tools stolen.,900,N
+HF-1887,19/11/2026,walk-in,LB - Liability,BR-0887,A delivery driver slipped on an icy path at the property.,2400,
+HF-1097,2026-01-13,email,water_damage,BR-0097,Slow leak under the bath has lifted tiles and stained the ceiling below.,18900,N
+HF-2103,11/11/2026,web,Liability,BR-1103,A visitor tripped on a broken step at the property and was injured.,18900,
+HF-1856,2026-04-16,walk-in,vehicle_collision,BR-0856,Reversed into a gatepost; rear door and sensor array damaged.,2400,
+HF-1010,10/10/2026,phone,,BR-0010,Rear-end collision at a junction; bumper and light cluster damaged.,1250,
+HF-1372,08/12/2026,email,Storm Damage,BR-0372,High winds tore felt from the flat roof; water entered the bedroom.,2400,N
+HF-1401,2026-05-09,walk-in,Liability,BR-0401,A visitor tripped on a broken step at the property and was injured.,1250,
+HF-1933,09/09/2026,phone,Theft,BR-0933,Catalytic converter taken from the car on the drive.,27500,
+HF-1613,2026-01-25,email,water_damage,BR-0613,Washing machine hose split and flooded the utility room.,27500,Y
+HF-1721,2026-01-21,email,water_damage,BR-0721,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,450,N
+HF-3035,27/11/2026,email,liability_claim,BR-0335,A fallen branch from the insured tree damaged a neighbour fence.,27500,N
+HF-1991,2026-07-11,phone,water_damage,BR-0991,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,450,
+HF-1355,2026-07-19,email,water_damage,BR-0355,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,5200,Y
+HF-3032,2026-08-24,walk-in,Fire Damage,BR-0332,Small electrical fire in the garage; smoke damage through the ground floor.,1250,
+HF-1052,2026-04-24,web,VC - Collision,BR-0052,Rear-end collision at a junction; bumper and light cluster damaged.,900,
+HF-1054,2026-06-26,phone,storm_damage,BR-0054,Fallen tree crushed the greenhouse and the garden wall.,12400,
+HF-1968,2026-08-16,email,FD - Fire,BR-0968,Cooker fire in the kitchen; units and extractor destroyed.,7600,N
+HF-3031,2026-07-23,phone,Water Damage,BR-0331,Slow leak under the bath has lifted tiles and stained the ceiling below.,450,
+HF-2012,2026-04-04,web,VC - Collision,BR-1012,Side impact in a car park; two doors and the sill damaged.,3800,
+HF-1507,2026-03-03,email,TH - Theft,BR-0507,Break-in through a rear window; tools and electronics taken from the house.,5200,N
+HF-1965,2026-05-13,email,LB - Liability,BR-0965,A fallen branch from the insured tree damaged a neighbour fence.,5200,N
+HF-1032,2026-08-04,phone,,BR-0032,Cooker fire in the kitchen; units and extractor destroyed.,1250,
+HF-1755,27/11/2026,email,LB - Liability,BR-0755,A visitor tripped on a broken step at the property and was injured.,27500,N
+HF-2075,2026-07-11,email,water_damage,BR-1075,Washing machine hose split and flooded the utility room.,3800,N
+HF-1730,02/10/2026,web,VC - Collision,BR-0730,Rear-end collision at a junction; bumper and light cluster damaged.,12400,
+HF-1838,26/10/2026,walk-in,vehicle_collision,BR-0838,Reversed into a gatepost; rear door and sensor array damaged.,5200,
+HF-1134,2026-02-22,web,Fire Damage,BR-0134,Small electrical fire in the garage; smoke damage through the ground floor.,450,
+HF-1407,15/11/2026,email,Liability,BR-0407,A delivery driver slipped on an icy path at the property.,3800,Y
+HF-2126,06/10/2026,phone,vehicle_collision,BR-1126,Side impact in a car park; two doors and the sill damaged.,1250,
+HF-1665,2026-05-21,walk-in,Liability,BR-0665,A fallen branch from the insured tree damaged a neighbour fence.,2400,
+HF-1283,2026-07-03,phone,Water Damage,BR-0283,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,27500,
+HF-1219,2026-03-23,web,theft_loss,BR-0219,Catalytic converter taken from the car on the drive.,12400,
+HF-2043,07/11/2026,email,Liability,BR-1043,A delivery driver slipped on an icy path at the property.,3800,N
+HF-1620,2026-08-04,phone,FD - Fire,BR-0620,Small electrical fire in the garage; smoke damage through the ground floor.,3800,
+HF-1959,07/11/2026,web,liability_claim,BR-0959,A fallen branch from the insured tree damaged a neighbour fence.,7600,
+HF-1299,19/11/2026,web,LB - Liability,BR-0299,A visitor tripped on a broken step at the property and was injured.,7600,
+HF-1696,24/12/2026,walk-in,SD - Storm,BR-0696,High winds tore felt from the flat roof; water entered the bedroom.,27500,
+HF-1300,20/12/2026,phone,storm_damage,BR-0300,Fallen tree crushed the greenhouse and the garden wall.,900,
+HF-2063,2026-07-27,email,Water Damage,BR-1063,Washing machine hose split and flooded the utility room.,5200,N
+HF-1387,2026-03-23,web,theft_loss,BR-0387,Shed forced overnight; bikes and power tools stolen.,900,
+HF-1137,2026-05-25,walk-in,Liability,BR-0137,A delivery driver slipped on an icy path at the property.,900,
+HF-1844,2026-04-04,web,vehicle_collision,BR-0844,Side impact in a car park; two doors and the sill damaged.,18900,
+HF-1938,2026-02-14,email,FD - Fire,BR-0938,Cooker fire in the kitchen; units and extractor destroyed.,5200,N
+HF-1430,10/10/2026,email,Vehicle Collision,BR-0430,Rear-end collision at a junction; bumper and light cluster damaged.,2400,N
+HF-2045,2026-01-09,walk-in,water_damage,BR-1045,Slow leak under the bath has lifted tiles and stained the ceiling below.,2400,
+HF-1637,2026-01-21,phone,Water Damage,BR-0637,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,27500,
+HF-2119,2026-03-27,phone,Theft,BR-1119,Catalytic converter taken from the car on the drive.,7600,
+HF-1662,2026-02-18,phone,FD - Fire,BR-0662,Cooker fire in the kitchen; units and extractor destroyed.,900,
+HF-2083,2026-03-19,phone,TH - Theft,BR-1083,Shed forced overnight; bikes and power tools stolen.,12400,
+HF-1989,2026-05-09,email,liability_claim,BR-0989,A delivery driver slipped on an icy path at the property.,27500,N
+HF-1885,17/09/2026,phone,TH - Theft,BR-0885,Catalytic converter taken from the car on the drive.,18900,
+HF-1473,2026-05-25,phone,LB - Liability,BR-0473,A visitor tripped on a broken step at the property and was injured.,3800,
+HF-1399,2026-03-07,email,Theft,BR-0399,Shed forced overnight; bikes and power tools stolen.,2400,Y
+HF-1008,2026-08-08,walk-in,,BR-0008,Cooker fire in the kitchen; units and extractor destroyed.,450,
+HF-1270,2026-06-18,email,Storm Damage,BR-0270,High winds tore felt from the flat roof; water entered the bedroom.,18900,Y
+HF-1093,09/09/2026,web,Theft,BR-0093,Catalytic converter taken from the car on the drive.,3800,
+HF-1831,2026-03-19,email,Theft,BR-0831,Catalytic converter taken from the car on the drive.,1250,N
+HF-2006,26/10/2026,web,vehicle_collision,BR-1006,Reversed into a gatepost; rear door and sensor array damaged.,18900,
+HF-1261,09/09/2026,email,Theft,BR-0261,Shed forced overnight; bikes and power tools stolen.,2400,Y
+HF-1043,2026-07-15,web,,BR-0043,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,18900,
+HF-1617,2026-05-01,phone,Liability,BR-0617,A visitor tripped on a broken step at the property and was injured.,18900,
+HF-1508,2026-04-04,phone,VC - Collision,BR-0508,Rear-end collision at a junction; bumper and light cluster damaged.,2400,
+HF-3034,26/10/2026,phone,Vehicle Collision,BR-0334,Reversed into a gatepost; rear door and sensor array damaged.,900,
+HF-1475,2026-07-27,phone,water_damage,BR-0475,Slow leak under the bath has lifted tiles and stained the ceiling below.,27500,
+HF-1265,2026-01-13,email,Water Damage,BR-0265,Slow leak under the bath has lifted tiles and stained the ceiling below.,7600,Y
+HF-1786,2026-06-02,phone,storm_damage,BR-0786,Fallen tree crushed the greenhouse and the garden wall.,450,
+HF-1587,27/11/2026,phone,liability_claim,BR-0587,A delivery driver slipped on an icy path at the property.,12400,
+HF-2138,18/10/2026,email,Vehicle Collision,BR-1138,Side impact in a car park; two doors and the sill damaged.,1250,N
+HF-1533,2026-05-01,email,LB - Liability,BR-0533,A fallen branch from the insured tree damaged a neighbour fence.,12400,Y
+HF-1221,2026-05-25,web,Liability,BR-0221,A visitor tripped on a broken step at the property and was injured.,900,
+HF-1727,2026-07-27,web,Water Damage,BR-0727,Slow leak under the bath has lifted tiles and stained the ceiling below.,12400,
+HF-1995,15/11/2026,phone,liability_claim,BR-0995,A delivery driver slipped on an icy path at the property.,450,
+HF-1914,2026-02-18,web,fire_damage,BR-0914,Small electrical fire in the garage; smoke damage through the ground floor.,2400,
+HF-1453,05/09/2026,phone,theft_loss,BR-0453,Catalytic converter taken from the car on the drive.,2400,
+HF-1688,2026-04-16,phone,vehicle_collision,BR-0688,Reversed into a gatepost; rear door and sensor array damaged.,450,
+HF-1076,2026-04-20,email,Vehicle Collision,BR-0076,Side impact in a car park; two doors and the sill damaged.,27500,N
+HF-1025,2026-01-25,phone,,BR-0025,Slow leak under the bath has lifted tiles and stained the ceiling below.,450,
+HF-1518,2026-02-14,email,FD - Fire,BR-0518,Cooker fire in the kitchen; units and extractor destroyed.,2400,Y
+HF-1526,22/10/2026,walk-in,Vehicle Collision,BR-0526,Rear-end collision at a junction; bumper and light cluster damaged.,900,
+HF-1606,2026-06-18,walk-in,SD - Storm,BR-0606,High winds tore felt from the flat roof; water entered the bedroom.,27500,
+HF-1045,17/09/2026,email,,BR-0045,Break-in through a rear window; tools and electronics taken from the house.,450,N
+HF-1386,2026-02-22,phone,fire_damage,BR-0386,Small electrical fire in the garage; smoke damage through the ground floor.,1250,
+HF-1196,2026-04-28,web,Vehicle Collision,BR-0196,Reversed into a gatepost; rear door and sensor array damaged.,2400,
+HF-1497,2026-05-21,web,liability_claim,BR-0497,A delivery driver slipped on an icy path at the property.,5200,
+HF-1625,2026-01-09,web,WD - Water,BR-0625,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,12400,
+HF-1474,2026-06-26,phone,Storm Damage,BR-0474,Storm brought down a fence and lifted roof tiles on the north side.,7600,
+HF-1144,04/12/2026,web,storm_damage,BR-0144,Fallen tree crushed the greenhouse and the garden wall.,3800,
+HF-1835,2026-07-23,email,Water Damage,BR-0835,Slow leak under the bath has lifted tiles and stained the ceiling below.,12400,Y
+HF-1195,2026-03-27,web,theft_loss,BR-0195,Catalytic converter taken from the car on the drive.,450,
+HF-1044,2026-08-16,phone,,BR-0044,Chimney fire damaged the flue and the roof timbers around it.,2400,
+HF-1792,08/12/2026,email,storm_damage,BR-0792,High winds tore felt from the flat roof; water entered the bedroom.,1250,N
+HF-1351,2026-03-15,web,TH - Theft,BR-0351,Catalytic converter taken from the car on the drive.,18900,
+HF-1608,2026-08-20,email,fire_damage,BR-0608,Small electrical fire in the garage; smoke damage through the ground floor.,900,Y
+HF-1711,2026-03-11,walk-in,TH - Theft,BR-0711,Break-in through a rear window; tools and electronics taken from the house.,12400,
+HF-2015,2026-07-07,web,Water Damage,BR-1015,Slow leak under the bath has lifted tiles and stained the ceiling below.,2400,
+HF-1897,01/09/2026,email,Theft,BR-0897,Shed forced overnight; bikes and power tools stolen.,12400,Y
+HF-1669,25/09/2026,phone,theft_loss,BR-0669,Shed forced overnight; bikes and power tools stolen.,27500,
+HF-1861,21/09/2026,web,TH - Theft,BR-0861,Shed forced overnight; bikes and power tools stolen.,2400,
+HF-1744,16/12/2026,email,SD - Storm,BR-0744,High winds tore felt from the flat roof; water entered the bedroom.,2400,Y
+HF-1498,2026-06-22,web,SD - Storm,BR-0498,High winds tore felt from the flat roof; water entered the bedroom.,5200,
+HF-2086,2026-06-22,phone,Storm Damage,BR-1086,Storm brought down a fence and lifted roof tiles on the north side.,3800,
+HF-1956,2026-08-04,email,FD - Fire,BR-0956,Cooker fire in the kitchen; units and extractor destroyed.,3800,Y
+HF-1649,2026-01-05,phone,water_damage,BR-0649,Washing machine hose split and flooded the utility room.,5200,
+HF-2094,2026-02-02,web,FD - Fire,BR-1094,Chimney fire damaged the flue and the roof timbers around it.,900,
+HF-1977,2026-05-25,phone,liability_claim,BR-0977,A visitor tripped on a broken step at the property and was injured.,18900,
+HF-1647,03/11/2026,email,liability_claim,BR-0647,A delivery driver slipped on an icy path at the property.,900,Y
+HF-1635,19/11/2026,web,LB - Liability,BR-0635,A fallen branch from the insured tree damaged a neighbour fence.,12400,
+HF-1880,2026-04-12,web,VC - Collision,BR-0880,Reversed into a gatepost; rear door and sensor array damaged.,450,
+HF-1217,2026-01-21,web,Water Damage,BR-0217,Washing machine hose split and flooded the utility room.,0,
+HF-1759,2026-03-03,email,TH - Theft,BR-0759,Shed forced overnight; bikes and power tools stolen.,3800,Y
+HF-1202,06/10/2026,web,vehicle_collision,BR-0202,Side impact in a car park; two doors and the sill damaged.,0,
+HF-1534,2026-06-02,phone,storm_damage,BR-0534,Storm brought down a fence and lifted roof tiles on the north side.,7600,
+HF-1408,16/12/2026,email,Storm Damage,BR-0408,Storm brought down a fence and lifted roof tiles on the north side.,12400,Y
+HF-1651,2026-03-07,email,Theft,BR-0651,Break-in through a rear window; tools and electronics taken from the house.,12400,Y
+HF-1682,10/10/2026,email,vehicle_collision,BR-0682,Rear-end collision at a junction; bumper and light cluster damaged.,5200,N
+HF-1889,2026-01-21,email,water_damage,BR-0889,Slow leak under the bath has lifted tiles and stained the ceiling below.,2400,Y
+HF-1944,2026-08-20,email,fire_damage,BR-0944,Chimney fire damaged the flue and the roof timbers around it.,3800,N
+HF-1963,2026-03-11,phone,theft_loss,BR-0963,Shed forced overnight; bikes and power tools stolen.,2400,
+HF-1484,2026-04-08,phone,Vehicle Collision,BR-0484,Rear-end collision at a junction; bumper and light cluster damaged.,5200,
+HF-1450,2026-06-02,phone,Storm Damage,BR-0450,Fallen tree crushed the greenhouse and the garden wall.,7600,
+HF-3008,2026-08-28,email,Fire Damage,BR-0308,Small electrical fire in the garage; smoke damage through the ground floor.,7600,N
+HF-1852,12/12/2026,phone,Storm Damage,BR-0852,High winds tore felt from the flat roof; water entered the bedroom.,18900,
+HF-1466,18/10/2026,email,VC - Collision,BR-0466,Rear-end collision at a junction; bumper and light cluster damaged.,1250,N
+HF-1725,2026-05-25,walk-in,liability_claim,BR-0725,A fallen branch from the insured tree damaged a neighbour fence.,12400,
+HF-1102,2026-06-18,email,Storm Damage,BR-0102,,12400,Y
+HF-2001,2026-05-21,email,liability_claim,BR-1001,A delivery driver slipped on an icy path at the property.,7600,N
+HF-2101,09/09/2026,web,theft_loss,BR-1101,Shed forced overnight; bikes and power tools stolen.,2400,
+HF-1646,02/10/2026,phone,Vehicle Collision,BR-0646,Rear-end collision at a junction; bumper and light cluster damaged.,12400,
+HF-1378,2026-06-14,web,storm_damage,BR-0378,Fallen tree crushed the greenhouse and the garden wall.,450,
+HF-1705,05/09/2026,email,TH - Theft,BR-0705,Break-in through a rear window; tools and electronics taken from the house.,2400,Y
+HF-1285,05/09/2026,walk-in,TH - Theft,BR-0285,Break-in through a rear window; tools and electronics taken from the house.,7600,
+HF-1447,2026-03-27,phone,theft_loss,BR-0447,Catalytic converter taken from the car on the drive.,3800,
+HF-2036,2026-04-28,walk-in,Vehicle Collision,BR-1036,Side impact in a car park; two doors and the sill damaged.,1250,
+HF-1023,23/11/2026,web,,BR-0023,A fallen branch from the insured tree damaged a neighbour fence.,900,
+HF-1464,2026-08-16,phone,fire_damage,BR-0464,Chimney fire damaged the flue and the roof timbers around it.,5200,
+HF-1549,17/09/2026,web,theft_loss,BR-0549,Break-in through a rear window; tools and electronics taken from the house.,450,
+HF-1222,2026-06-26,web,SD - Storm,BR-0222,Storm brought down a fence and lifted roof tiles on the north side.,2400,
+HF-1028,2026-04-28,web,,BR-0028,Reversed into a gatepost; rear door and sensor array damaged.,1250,
+HF-1226,02/10/2026,email,VC - Collision,BR-0226,Rear-end collision at a junction; bumper and light cluster damaged.,12400,Y
+HF-1036,08/12/2026,phone,,BR-0036,Fallen tree crushed the greenhouse and the garden wall.,7600,
+HF-2060,2026-04-24,email,VC - Collision,BR-1060,Rear-end collision at a junction; bumper and light cluster damaged.,5200,N
+HF-1057,01/09/2026,email,theft_loss,BR-0057,Shed forced overnight; bikes and power tools stolen.,7600,Y
+HF-1807,2026-03-23,email,TH - Theft,BR-0807,Catalytic converter taken from the car on the drive.,7600,Y
+HF-1776,2026-08-20,phone,FD - Fire,BR-0776,Cooker fire in the kitchen; units and extractor destroyed.,5200,
+HF-1953,2026-05-01,email,Liability,BR-0953,A visitor tripped on a broken step at the property and was injured.,1250,Y
+HF-1667,2026-07-23,phone,Water Damage,BR-0667,Washing machine hose split and flooded the utility room.,7600,
+HF-1279,2026-03-27,email,TH - Theft,BR-0279,Shed forced overnight; bikes and power tools stolen.,12400,N
+HF-2108,2026-04-16,web,VC - Collision,BR-1108,Rear-end collision at a junction; bumper and light cluster damaged.,12400,
+HF-1827,15/11/2026,web,LB - Liability,BR-0827,A visitor tripped on a broken step at the property and was injured.,3800,
+HF-1251,27/11/2026,web,LB - Liability,BR-0251,A delivery driver slipped on an icy path at the property.,18900,
+HF-3007,2026-07-27,web,water_damage,BR-0307,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,3800,
+HF-1945,21/09/2026,email,TH - Theft,BR-0945,Break-in through a rear window; tools and electronics taken from the house.,1250,N
+HF-1643,2026-07-27,email,WD - Water,BR-0643,Slow leak under the bath has lifted tiles and stained the ceiling below.,5200,N
+HF-1406,14/10/2026,email,Vehicle Collision,BR-0406,Rear-end collision at a junction; bumper and light cluster damaged.,7600,Y
+HF-1994,14/10/2026,phone,Vehicle Collision,BR-0994,Reversed into a gatepost; rear door and sensor array damaged.,12400,
+HF-1806,2026-02-22,phone,fire_damage,BR-0806,Small electrical fire in the garage; smoke damage through the ground floor.,18900,
+HF-1736,2026-04-08,web,vehicle_collision,BR-0736,Rear-end collision at a junction; bumper and light cluster damaged.,5200,
+HF-1892,2026-04-24,walk-in,VC - Collision,BR-0892,Rear-end collision at a junction; bumper and light cluster damaged.,3800,
+HF-1939,2026-03-15,email,Theft,BR-0939,Shed forced overnight; bikes and power tools stolen.,5200,N
+HF-1410,2026-02-18,web,FD - Fire,BR-0410,Cooker fire in the kitchen; units and extractor destroyed.,450,
+HF-1972,20/12/2026,web,storm_damage,BR-0972,Storm brought down a fence and lifted roof tiles on the north side.,3800,
+HF-1238,14/10/2026,walk-in,Vehicle Collision,BR-0238,Reversed into a gatepost; rear door and sensor array damaged.,900,
+HF-3004,2026-04-24,phone,Vehicle Collision,BR-0304,Reversed into a gatepost; rear door and sensor array damaged.,1250,
+HF-1314,2026-02-06,email,fire_damage,BR-0314,Small electrical fire in the garage; smoke damage through the ground floor.,5200,Y
+HF-1425,2026-05-05,email,Liability,BR-0425,A visitor tripped on a broken step at the property and was injured.,5200,N
+HF-1116,2026-08-04,email,Fire Damage,BR-0116,,7600,Y
+HF-2069,2026-01-05,email,WD - Water,BR-1069,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,27500,N
+HF-1599,11/11/2026,web,Liability,BR-0599,A visitor tripped on a broken step at the property and was injured.,12400,
+HF-1373,2026-01-09,email,WD - Water,BR-0373,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,450,Y
+HF-1361,2026-01-25,web,water_damage,BR-0361,Washing machine hose split and flooded the utility room.,27500,
+HF-1706,06/10/2026,phone,VC - Collision,BR-0706,Side impact in a car park; two doors and the sill damaged.,3800,
+HF-1631,2026-07-15,web,water_damage,BR-0631,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,1250,
+HF-1621,05/09/2026,phone,TH - Theft,BR-0621,Shed forced overnight; bikes and power tools stolen.,2400,
+HF-1096,12/12/2026,walk-in,storm_damage,BR-0096,High winds tore felt from the flat roof; water entered the bedroom.,3800,
+HF-1760,2026-04-04,email,Vehicle Collision,BR-0760,Reversed into a gatepost; rear door and sensor array damaged.,2400,N
+HF-1198,2026-06-02,phone,SD - Storm,BR-0198,Fallen tree crushed the greenhouse and the garden wall.,5200,
+HF-1828,16/12/2026,walk-in,Storm Damage,BR-0828,Fallen tree crushed the greenhouse and the garden wall.,18900,
+HF-1112,2026-04-28,phone,Vehicle Collision,BR-0112,,12400,
+HF-1132,20/12/2026,email,Storm Damage,BR-0132,High winds tore felt from the flat roof; water entered the bedroom.,450,Y
+HF-1280,2026-04-28,walk-in,vehicle_collision,BR-0280,Reversed into a gatepost; rear door and sensor array damaged.,12400,
+HF-1332,2026-08-24,walk-in,Fire Damage,BR-0332,Small electrical fire in the garage; smoke damage through the ground floor.,1250,
+HF-1257,2026-05-05,walk-in,Liability,BR-0257,A delivery driver slipped on an icy path at the property.,5200,
+HF-2147,2026-07-27,email,water_damage,BR-1147,Slow leak under the bath has lifted tiles and stained the ceiling below.,900,N
+HF-1472,2026-04-24,email,vehicle_collision,BR-0472,Side impact in a car park; two doors and the sill damaged.,900,N
+HF-1197,2026-05-01,email,liability_claim,BR-0197,A visitor tripped on a broken step at the property and was injured.,5200,Y
+HF-1228,04/12/2026,phone,SD - Storm,BR-0228,Fallen tree crushed the greenhouse and the garden wall.,900,
+HF-1906,2026-06-10,walk-in,Storm Damage,BR-0906,High winds tore felt from the flat roof; water entered the bedroom.,18900,
+HF-1159,2026-03-19,web,theft_loss,BR-0159,Shed forced overnight; bikes and power tools stolen.,5200,
+HF-2127,07/11/2026,email,liability_claim,BR-1127,A delivery driver slipped on an icy path at the property.,2400,N
+HF-1480,04/12/2026,email,Storm Damage,BR-0480,High winds tore felt from the flat roof; water entered the bedroom.,3800,N
+HF-1130,18/10/2026,email,vehicle_collision,BR-0130,,2400,N
+HF-1830,2026-02-18,email,FD - Fire,BR-0830,Small electrical fire in the garage; smoke damage through the ground floor.,7600,N
+HF-1595,2026-07-07,phone,water_damage,BR-0595,Washing machine hose split and flooded the utility room.,900,
+HF-1150,2026-06-10,walk-in,Storm Damage,BR-0150,Storm brought down a fence and lifted roof tiles on the north side.,18900,
+HF-1364,2026-04-28,email,Vehicle Collision,BR-0364,Side impact in a car park; two doors and the sill damaged.,7600,N
+HF-2150,02/10/2026,web,Vehicle Collision,BR-1150,Rear-end collision at a junction; bumper and light cluster damaged.,5200,
+HF-1919,2026-07-23,email,water_damage,BR-0919,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,12400,Y
+HF-1921,25/09/2026,email,TH - Theft,BR-0921,Catalytic converter taken from the car on the drive.,900,Y
+HF-1013,2026-01-13,email,,BR-0013,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,3800,N
+HF-1016,2026-04-16,web,,BR-0016,Side impact in a car park; two doors and the sill damaged.,1250,
+HF-2141,2026-01-21,email,water_damage,BR-1141,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,18900,Y
+HF-1305,2026-05-25,walk-in,liability_claim,BR-0305,A delivery driver slipped on an icy path at the property.,3800,
+HF-1983,03/11/2026,web,Liability,BR-0983,A fallen branch from the insured tree damaged a neighbour fence.,7600,
+HF-1920,2026-08-24,email,Fire Damage,BR-0920,Small electrical fire in the garage; smoke damage through the ground floor.,12400,Y
+HF-1551,19/11/2026,web,Liability,BR-0551,A fallen branch from the insured tree damaged a neighbour fence.,2400,
+HF-1769,2026-01-13,web,water_damage,BR-0769,Slow leak under the bath has lifted tiles and stained the ceiling below.,5200,
+HF-1444,24/12/2026,email,storm_damage,BR-0444,High winds tore felt from the flat roof; water entered the bedroom.,12400,N
+HF-1915,2026-03-19,email,theft_loss,BR-0915,Shed forced overnight; bikes and power tools stolen.,7600,Y
+HF-1365,2026-05-01,email,Liability,BR-0365,A fallen branch from the insured tree damaged a neighbour fence.,900,Y
+HF-1797,2026-05-13,email,LB - Liability,BR-0797,A fallen branch from the insured tree damaged a neighbour fence.,12400,N
+HF-1698,2026-02-26,walk-in,FD - Fire,BR-0698,Small electrical fire in the garage; smoke damage through the ground floor.,7600,
+HF-1949,2026-01-25,phone,WD - Water,BR-0949,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,5200,
+HF-1199,2026-07-03,email,Water Damage,BR-0199,Washing machine hose split and flooded the utility room.,3800,Y
+HF-1139,2026-07-27,email,Water Damage,BR-0139,Washing machine hose split and flooded the utility room.,1250,Y
+HF-1612,24/12/2026,web,storm_damage,BR-0612,Fallen tree crushed the greenhouse and the garden wall.,1250,
+HF-1840,28/12/2026,phone,SD - Storm,BR-0840,Storm brought down a fence and lifted roof tiles on the north side.,1250,
+HF-2007,27/11/2026,phone,LB - Liability,BR-1007,A visitor tripped on a broken step at the property and was injured.,2400,
+HF-1208,2026-04-12,web,VC - Collision,BR-0208,Reversed into a gatepost; rear door and sensor array damaged.,0,
+HF-2037,2026-05-01,email,LB - Liability,BR-1037,A delivery driver slipped on an icy path at the property.,3800,N
+HF-1785,2026-05-01,web,liability_claim,BR-0785,A fallen branch from the insured tree damaged a neighbour fence.,5200,
+HF-1748,2026-04-20,web,vehicle_collision,BR-0748,Side impact in a car park; two doors and the sill damaged.,5200,
+HF-1485,2026-05-09,walk-in,liability_claim,BR-0485,A fallen branch from the insured tree damaged a neighbour fence.,27500,
+HF-1063,2026-03-07,email,Theft,BR-0063,Shed forced overnight; bikes and power tools stolen.,12400,N
+HF-1141,01/09/2026,web,TH - Theft,BR-0141,Break-in through a rear window; tools and electronics taken from the house.,450,
+HF-1465,17/09/2026,web,Theft,BR-0465,Catalytic converter taken from the car on the drive.,1250,
+HF-1371,07/11/2026,email,LB - Liability,BR-0371,A delivery driver slipped on an icy path at the property.,900,N
+HF-1544,2026-04-12,phone,Vehicle Collision,BR-0544,Side impact in a car park; two doors and the sill damaged.,450,
+HF-1984,04/12/2026,web,storm_damage,BR-0984,Fallen tree crushed the greenhouse and the garden wall.,18900,
+HF-2096,2026-04-04,phone,VC - Collision,BR-1096,Reversed into a gatepost; rear door and sensor array damaged.,12400,
+HF-1673,2026-01-01,phone,Water Damage,BR-0673,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,27500,
+HF-2146,2026-06-26,email,storm_damage,BR-1146,High winds tore felt from the flat roof; water entered the bedroom.,1250,N
+HF-1051,2026-03-23,email,Theft,BR-0051,Shed forced overnight; bikes and power tools stolen.,1250,Y
+HF-1273,21/09/2026,email,Theft,BR-0273,Shed forced overnight; bikes and power tools stolen.,900,N
+HF-1969,17/09/2026,email,Theft,BR-0969,Catalytic converter taken from the car on the drive.,27500,N
+HF-1336,28/12/2026,email,storm_damage,BR-0336,Storm brought down a fence and lifted roof tiles on the north side.,12400,N
+HF-1663,2026-03-19,walk-in,theft_loss,BR-0663,Shed forced overnight; bikes and power tools stolen.,1250,
+HF-1303,2026-03-23,email,Theft,BR-0303,Shed forced overnight; bikes and power tools stolen.,12400,Y
+HF-1017,2026-05-17,web,,BR-0017,A delivery driver slipped on an icy path at the property.,18900,
+HF-1234,2026-06-10,email,SD - Storm,BR-0234,Fallen tree crushed the greenhouse and the garden wall.,27500,Y
+HF-1155,15/11/2026,web,liability_claim,BR-0155,A delivery driver slipped on an icy path at the property.,5200,
+HF-1436,2026-04-16,web,Vehicle Collision,BR-0436,Side impact in a car park; two doors and the sill damaged.,12400,
+HF-1075,2026-03-19,email,theft_loss,BR-0075,Catalytic converter taken from the car on the drive.,12400,Y
+HF-1812,2026-08-28,email,FD - Fire,BR-0812,Chimney fire damaged the flue and the roof timbers around it.,12400,Y
+HF-1867,2026-03-27,web,Theft,BR-0867,Catalytic converter taken from the car on the drive.,5200,
+HF-1082,26/10/2026,phone,vehicle_collision,BR-0082,Rear-end collision at a junction; bumper and light cluster damaged.,1250,
+HF-1127,2026-07-15,walk-in,WD - Water,BR-0127,,2400,
+HF-2049,2026-05-13,email,liability_claim,BR-1049,A visitor tripped on a broken step at the property and was injured.,3800,Y
+HF-1203,07/11/2026,email,liability_claim,BR-0203,A delivery driver slipped on an icy path at the property.,0,N
+HF-1389,2026-05-25,email,liability_claim,BR-0389,A visitor tripped on a broken step at the property and was injured.,2400,N
+HF-1524,2026-08-20,email,FD - Fire,BR-0524,Small electrical fire in the garage; smoke damage through the ground floor.,27500,N
+HF-1417,25/09/2026,walk-in,TH - Theft,BR-0417,Shed forced overnight; bikes and power tools stolen.,2400,
+HF-1169,2026-01-01,phone,Water Damage,BR-0169,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,900,
+HF-1403,2026-07-11,email,Water Damage,BR-0403,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,5200,N
+HF-1957,05/09/2026,walk-in,theft_loss,BR-0957,Break-in through a rear window; tools and electronics taken from the house.,900,
+HF-1638,2026-02-22,walk-in,fire_damage,BR-0638,Cooker fire in the kitchen; units and extractor destroyed.,450,
+HF-1100,2026-04-16,email,Vehicle Collision,BR-0100,Reversed into a gatepost; rear door and sensor array damaged.,18900,Y
+HF-1536,2026-08-04,email,Fire Damage,BR-0536,Cooker fire in the kitchen; units and extractor destroyed.,27500,N
+HF-1614,2026-02-26,walk-in,Fire Damage,BR-0614,Small electrical fire in the garage; smoke damage through the ground floor.,450,
+HF-1787,2026-07-03,web,water_damage,BR-0787,Slow leak under the bath has lifted tiles and stained the ceiling below.,2400,
+HF-1628,2026-04-12,phone,VC - Collision,BR-0628,Reversed into a gatepost; rear door and sensor array damaged.,5200,
+HF-1558,2026-06-26,web,storm_damage,BR-0558,High winds tore felt from the flat roof; water entered the bedroom.,2400,
+HF-1143,03/11/2026,web,LB - Liability,BR-0143,A fallen branch from the insured tree damaged a neighbour fence.,1250,
+HF-1543,2026-03-11,web,TH - Theft,BR-0543,Catalytic converter taken from the car on the drive.,7600,
+HF-1380,2026-08-16,phone,FD - Fire,BR-0380,Cooker fire in the kitchen; units and extractor destroyed.,7600,
+HF-1541,2026-01-09,email,Water Damage,BR-0541,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,5200,N
+HF-1061,2026-01-05,web,WD - Water,BR-0061,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,3800,
+HF-1120,08/12/2026,web,storm_damage,BR-0120,,12400,
+HF-1451,2026-07-03,email,WD - Water,BR-0451,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,2400,Y
+HF-1433,2026-01-13,email,WD - Water,BR-0433,Slow leak under the bath has lifted tiles and stained the ceiling below.,3800,N
+HF-1618,2026-06-02,web,Storm Damage,BR-0618,Storm brought down a fence and lifted roof tiles on the north side.,450,
+HF-1912,16/12/2026,email,Storm Damage,BR-0912,High winds tore felt from the flat roof; water entered the bedroom.,27500,N
+HF-2033,2026-01-25,walk-in,Water Damage,BR-1033,Slow leak under the bath has lifted tiles and stained the ceiling below.,3800,
+HF-1242,2026-02-18,web,Fire Damage,BR-0242,Small electrical fire in the garage; smoke damage through the ground floor.,450,
+HF-1909,13/09/2026,email,TH - Theft,BR-0909,Shed forced overnight; bikes and power tools stolen.,1250,Y
+HF-1124,2026-04-12,web,VC - Collision,BR-0124,,5200,
+HF-1793,2026-01-09,walk-in,water_damage,BR-0793,Washing machine hose split and flooded the utility room.,18900,
+HF-1048,20/12/2026,email,,BR-0048,Storm brought down a fence and lifted roof tiles on the north side.,450,Y
+HF-1167,27/11/2026,phone,liability_claim,BR-0167,A fallen branch from the insured tree damaged a neighbour fence.,2400,
+HF-1476,2026-08-28,email,fire_damage,BR-0476,Small electrical fire in the garage; smoke damage through the ground floor.,5200,Y
+HF-3002,2026-02-22,phone,Fire Damage,BR-0302,Small electrical fire in the garage; smoke damage through the ground floor.,3800,
+HF-1079,2026-07-23,email,WD - Water,BR-0079,Washing machine hose split and flooded the utility room.,2400,Y
+HF-1931,2026-07-07,phone,WD - Water,BR-0931,Washing machine hose split and flooded the utility room.,7600,
+HF-1397,2026-01-05,web,WD - Water,BR-0397,Washing machine hose split and flooded the utility room.,5200,
+HF-1271,2026-07-19,web,Water Damage,BR-0271,Slow leak under the bath has lifted tiles and stained the ceiling below.,1250,
+HF-1483,2026-03-07,email,Theft,BR-0483,Shed forced overnight; bikes and power tools stolen.,5200,Y
+HF-1003,2026-03-03,email,,BR-0003,Shed forced overnight; bikes and power tools stolen.,900,N
+HF-1515,11/11/2026,web,LB - Liability,BR-0515,A visitor tripped on a broken step at the property and was injured.,12400,
+HF-2018,10/10/2026,phone,vehicle_collision,BR-1018,Rear-end collision at a junction; bumper and light cluster damaged.,3800,
+HF-1193,2026-01-25,phone,WD - Water,BR-0193,Slow leak under the bath has lifted tiles and stained the ceiling below.,450,
+HF-1395,03/11/2026,walk-in,Liability,BR-0395,A fallen branch from the insured tree damaged a neighbour fence.,3800,
+HF-1188,2026-08-20,email,fire_damage,BR-0188,Chimney fire damaged the flue and the roof timbers around it.,7600,N
+HF-1136,2026-04-24,email,vehicle_collision,BR-0136,Side impact in a car park; two doors and the sill damaged.,3800,Y
+HF-1690,2026-06-18,email,storm_damage,BR-0690,Fallen tree crushed the greenhouse and the garden wall.,900,Y
+HF-1179,11/11/2026,walk-in,LB - Liability,BR-0179,A delivery driver slipped on an icy path at the property.,27500,
+HF-1072,16/12/2026,web,SD - Storm,BR-0072,Storm brought down a fence and lifted roof tiles on the north side.,900,
+HF-1428,2026-08-08,phone,FD - Fire,BR-0428,Chimney fire damaged the flue and the roof timbers around it.,1250,
+HF-1031,2026-07-03,email,,BR-0031,Slow leak under the bath has lifted tiles and stained the ceiling below.,1250,N
+HF-1004,2026-04-04,phone,,BR-0004,Side impact in a car park; two doors and the sill damaged.,900,
+HF-1441,21/09/2026,web,TH - Theft,BR-0441,Shed forced overnight; bikes and power tools stolen.,18900,
+HF-1243,2026-03-19,walk-in,Theft,BR-0243,Break-in through a rear window; tools and electronics taken from the house.,7600,
+HF-1166,26/10/2026,phone,Vehicle Collision,BR-0166,Rear-end collision at a junction; bumper and light cluster damaged.,18900,
+HF-1568,2026-04-08,phone,Vehicle Collision,BR-0568,Reversed into a gatepost; rear door and sensor array damaged.,18900,
+HF-1607,2026-07-19,email,Water Damage,BR-0607,Washing machine hose split and flooded the utility room.,450,Y
+HF-2032,24/12/2026,email,SD - Storm,BR-1032,Storm brought down a fence and lifted roof tiles on the north side.,3800,N
+HF-1952,2026-04-28,email,VC - Collision,BR-0952,Reversed into a gatepost; rear door and sensor array damaged.,7600,Y
+HF-1335,27/11/2026,email,liability_claim,BR-0335,A fallen branch from the insured tree damaged a neighbour fence.,27500,N
+HF-1804,20/12/2026,web,SD - Storm,BR-0804,High winds tore felt from the flat roof; water entered the bedroom.,7600,
+HF-1363,2026-03-27,email,TH - Theft,BR-0363,Shed forced overnight; bikes and power tools stolen.,2400,Y
+HF-3009,01/09/2026,email,theft_loss,BR-0309,Catalytic converter taken from the car on the drive.,450,Y
+HF-1732,04/12/2026,web,storm_damage,BR-0732,Storm brought down a fence and lifted roof tiles on the north side.,27500,
+HF-1962,2026-02-10,walk-in,Fire Damage,BR-0962,Small electrical fire in the garage; smoke damage through the ground floor.,7600,
+HF-1764,2026-08-08,email,FD - Fire,BR-0764,Cooker fire in the kitchen; units and extractor destroyed.,18900,Y
+HF-2081,2026-01-17,email,water_damage,BR-1081,Washing machine hose split and flooded the utility room.,1250,Y
+HF-2149,01/09/2026,email,TH - Theft,BR-1149,Break-in through a rear window; tools and electronics taken from the house.,12400,Y
+HF-1708,08/12/2026,email,storm_damage,BR-0708,High winds tore felt from the flat roof; water entered the bedroom.,3800,Y
+HF-1262,10/10/2026,walk-in,vehicle_collision,BR-0262,Side impact in a car park; two doors and the sill damaged.,450,
+HF-2115,23/11/2026,web,LB - Liability,BR-1115,A visitor tripped on a broken step at the property and was injured.,5200,
+HF-1493,2026-01-17,email,WD - Water,BR-0493,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,3800,N
+HF-1437,2026-05-17,email,Liability,BR-0437,A fallen branch from the insured tree damaged a neighbour fence.,12400,Y
+HF-1268,2026-04-16,web,vehicle_collision,BR-0268,Side impact in a car park; two doors and the sill damaged.,5200,
+HF-1749,2026-05-21,email,Liability,BR-0749,A delivery driver slipped on an icy path at the property.,2400,Y
+HF-1999,2026-03-19,walk-in,theft_loss,BR-0999,Shed forced overnight; bikes and power tools stolen.,2400,
+HF-1659,15/11/2026,web,liability_claim,BR-0659,A fallen branch from the insured tree damaged a neighbour fence.,1250,
+HF-1859,2026-07-19,email,Water Damage,BR-0859,Washing machine hose split and flooded the utility room.,18900,Y
+HF-1553,2026-01-21,email,water_damage,BR-0553,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,18900,N
+HF-2113,21/09/2026,web,theft_loss,BR-1113,Shed forced overnight; bikes and power tools stolen.,5200,
+HF-1650,2026-02-06,phone,fire_damage,BR-0650,Cooker fire in the kitchen; units and extractor destroyed.,2400,
+HF-1282,2026-06-02,phone,storm_damage,BR-0282,Storm brought down a fence and lifted roof tiles on the north side.,450,
+HF-1337,2026-01-01,web,WD - Water,BR-0337,Washing machine hose split and flooded the utility room.,3800,
+HF-1928,2026-04-04,web,Vehicle Collision,BR-0928,Reversed into a gatepost; rear door and sensor array damaged.,450,
+HF-1871,2026-07-03,email,water_damage,BR-0871,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,450,N
+HF-1808,2026-04-24,web,VC - Collision,BR-0808,Side impact in a car park; two doors and the sill damaged.,1250,
+HF-1784,2026-04-28,walk-in,Vehicle Collision,BR-0784,Side impact in a car park; two doors and the sill damaged.,1250,
+HF-1503,27/11/2026,email,liability_claim,BR-0503,A fallen branch from the insured tree damaged a neighbour fence.,900,Y
+HF-1692,2026-08-20,email,fire_damage,BR-0692,Chimney fire damaged the flue and the roof timbers around it.,27500,Y
+HF-1773,2026-05-17,web,liability_claim,BR-0773,A visitor tripped on a broken step at the property and was injured.,5200,
+HF-3018,2026-06-10,email,storm_damage,BR-0318,Fallen tree crushed the greenhouse and the garden wall.,18900,Y
+HF-1741,13/09/2026,phone,Theft,BR-0741,Break-in through a rear window; tools and electronics taken from the house.,2400,
+HF-1062,2026-02-06,walk-in,FD - Fire,BR-0062,Chimney fire damaged the flue and the roof timbers around it.,3800,
+HF-1449,2026-05-01,email,Liability,BR-0449,A visitor tripped on a broken step at the property and was injured.,7600,Y
+HF-1108,24/12/2026,phone,SD - Storm,BR-0108,,18900,
+HF-1824,2026-08-12,web,Fire Damage,BR-0824,Chimney fire damaged the flue and the roof timbers around it.,3800,
+HF-1326,2026-02-18,phone,FD - Fire,BR-0326,Small electrical fire in the garage; smoke damage through the ground floor.,18900,
+HF-1056,2026-08-28,walk-in,FD - Fire,BR-0056,Cooker fire in the kitchen; units and extractor destroyed.,5200,
+HF-1520,2026-04-16,phone,Vehicle Collision,BR-0520,Rear-end collision at a junction; bumper and light cluster damaged.,12400,
+HF-1588,28/12/2026,walk-in,storm_damage,BR-0588,High winds tore felt from the flat roof; water entered the bedroom.,5200,
+HF-1528,24/12/2026,web,storm_damage,BR-0528,Storm brought down a fence and lifted roof tiles on the north side.,2400,
+HF-1416,2026-08-24,email,fire_damage,BR-0416,Small electrical fire in the garage; smoke damage through the ground floor.,7600,N
+HF-1882,2026-06-14,phone,SD - Storm,BR-0882,Storm brought down a fence and lifted roof tiles on the north side.,2400,
+HF-1583,2026-07-23,web,water_damage,BR-0583,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,2400,
+HF-1570,2026-06-10,phone,SD - Storm,BR-0570,Fallen tree crushed the greenhouse and the garden wall.,3800,
+HF-1035,07/11/2026,email,,BR-0035,A visitor tripped on a broken step at the property and was injured.,3800,Y
+HF-1459,2026-03-11,web,TH - Theft,BR-0459,Catalytic converter taken from the car on the drive.,3800,
+HF-1404,2026-08-12,phone,FD - Fire,BR-0404,Small electrical fire in the garage; smoke damage through the ground floor.,2400,
+HF-1409,2026-01-17,phone,Water Damage,BR-0409,Slow leak under the bath has lifted tiles and stained the ceiling below.,5200,
+HF-2000,2026-04-20,email,vehicle_collision,BR-1000,Side impact in a car park; two doors and the sill damaged.,27500,N
+HF-1805,2026-01-21,web,Water Damage,BR-0805,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,3800,
+HF-1060,04/12/2026,phone,SD - Storm,BR-0060,High winds tore felt from the flat roof; water entered the bedroom.,18900,
+HF-1855,2026-03-15,phone,TH - Theft,BR-0855,Shed forced overnight; bikes and power tools stolen.,5200,
+HF-1296,2026-08-16,web,fire_damage,BR-0296,Chimney fire damaged the flue and the roof timbers around it.,450,
+HF-1596,2026-08-08,web,fire_damage,BR-0596,Chimney fire damaged the flue and the roof timbers around it.,450,
+HF-1181,2026-01-13,web,water_damage,BR-0181,Washing machine hose split and flooded the utility room.,1250,
+HF-1418,26/10/2026,email,vehicle_collision,BR-0418,Rear-end collision at a junction; bumper and light cluster damaged.,5200,Y
+HF-1677,2026-05-05,web,LB - Liability,BR-0677,A fallen branch from the insured tree damaged a neighbour fence.,450,
+HF-1067,2026-07-11,phone,Water Damage,BR-0067,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,2400,
+HF-2116,24/12/2026,phone,SD - Storm,BR-1116,High winds tore felt from the flat roof; water entered the bedroom.,1250,
+HF-2137,17/09/2026,phone,theft_loss,BR-1137,Catalytic converter taken from the car on the drive.,7600,
+HF-1506,2026-02-02,email,fire_damage,BR-0506,Small electrical fire in the garage; smoke damage through the ground floor.,900,Y
+HF-1645,01/09/2026,web,theft_loss,BR-0645,Break-in through a rear window; tools and electronics taken from the house.,27500,
+HF-2160,2026-08-12,phone,fire_damage,BR-1160,Chimney fire damaged the flue and the roof timbers around it.,3800,
+HF-2136,2026-08-16,phone,Fire Damage,BR-1136,Chimney fire damaged the flue and the roof timbers around it.,7600,
+HF-3023,15/11/2026,web,liability_claim,BR-0323,A delivery driver slipped on an icy path at the property.,2400,
+HF-1525,21/09/2026,email,TH - Theft,BR-0525,Shed forced overnight; bikes and power tools stolen.,27500,Y
+HF-1214,18/10/2026,phone,VC - Collision,BR-0214,Rear-end collision at a junction; bumper and light cluster damaged.,0,
+HF-1190,22/10/2026,email,Vehicle Collision,BR-0190,Reversed into a gatepost; rear door and sensor array damaged.,2400,N
+HF-1758,2026-02-02,email,FD - Fire,BR-0758,Cooker fire in the kitchen; units and extractor destroyed.,27500,N
+HF-1537,05/09/2026,email,TH - Theft,BR-0537,Shed forced overnight; bikes and power tools stolen.,450,N
+HF-1050,2026-02-22,phone,Fire Damage,BR-0050,Cooker fire in the kitchen; units and extractor destroyed.,7600,
+HF-1566,2026-02-06,walk-in,FD - Fire,BR-0566,Cooker fire in the kitchen; units and extractor destroyed.,450,
+HF-2157,2026-05-09,email,liability_claim,BR-1157,A visitor tripped on a broken step at the property and was injured.,18900,N
+HF-2093,2026-01-01,web,WD - Water,BR-1093,Washing machine hose split and flooded the utility room.,3800,
+HF-1158,2026-02-18,phone,FD - Fire,BR-0158,Small electrical fire in the garage; smoke damage through the ground floor.,450,
+HF-2024,2026-04-16,web,vehicle_collision,BR-1024,Side impact in a car park; two doors and the sill damaged.,12400,
+HF-2140,20/12/2026,web,SD - Storm,BR-1140,Storm brought down a fence and lifted roof tiles on the north side.,3800,
+HF-1055,2026-07-27,phone,WD - Water,BR-0055,Washing machine hose split and flooded the utility room.,2400,
+HF-2016,2026-08-08,email,FD - Fire,BR-1016,Cooker fire in the kitchen; units and extractor destroyed.,12400,Y
+HF-2011,2026-03-03,web,TH - Theft,BR-1011,Catalytic converter taken from the car on the drive.,900,
+HF-1761,2026-05-05,email,Liability,BR-0761,A visitor tripped on a broken step at the property and was injured.,1250,N
+HF-1385,2026-01-21,web,WD - Water,BR-0385,Washing machine hose split and flooded the utility room.,3800,
+HF-1327,2026-03-19,email,theft_loss,BR-0327,Shed forced overnight; bikes and power tools stolen.,18900,Y
+HF-2084,2026-04-20,web,Vehicle Collision,BR-1084,Side impact in a car park; two doors and the sill damaged.,3800,
+HF-1970,18/10/2026,email,vehicle_collision,BR-0970,Side impact in a car park; two doors and the sill damaged.,3800,Y
+HF-1580,2026-04-20,email,Vehicle Collision,BR-0580,Rear-end collision at a junction; bumper and light cluster damaged.,7600,N
+HF-1101,2026-05-17,web,Liability,BR-0101,,18900,
+HF-1396,04/12/2026,phone,Storm Damage,BR-0396,Fallen tree crushed the greenhouse and the garden wall.,3800,
+HF-2021,2026-01-13,walk-in,WD - Water,BR-1021,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,3800,
+HF-1288,08/12/2026,email,Storm Damage,BR-0288,Storm brought down a fence and lifted roof tiles on the north side.,1250,Y
+HF-1104,2026-08-20,phone,Fire Damage,BR-0104,,2400,
+HF-2087,2026-07-23,email,water_damage,BR-1087,Washing machine hose split and flooded the utility room.,5200,N
+HF-2095,2026-03-03,phone,theft_loss,BR-1095,Shed forced overnight; bikes and power tools stolen.,450,
+HF-1301,2026-01-21,web,Water Damage,BR-0301,Washing machine hose split and flooded the utility room.,2400,
+HF-1652,2026-04-08,walk-in,Vehicle Collision,BR-0652,Reversed into a gatepost; rear door and sensor array damaged.,7600,
+HF-2053,17/09/2026,web,Theft,BR-1053,Break-in through a rear window; tools and electronics taken from the house.,450,
+HF-3013,2026-01-05,web,water_damage,BR-0313,Slow leak under the bath has lifted tiles and stained the ceiling below.,1250,
+HF-2072,2026-04-08,phone,vehicle_collision,BR-1072,Side impact in a car park; two doors and the sill damaged.,3800,
+HF-3012,04/12/2026,walk-in,storm_damage,BR-0312,Fallen tree crushed the greenhouse and the garden wall.,18900,
+HF-1781,2026-01-25,phone,WD - Water,BR-0781,Washing machine hose split and flooded the utility room.,2400,
+HF-1926,2026-02-02,phone,FD - Fire,BR-0926,Small electrical fire in the garage; smoke damage through the ground floor.,7600,
+HF-1660,16/12/2026,walk-in,Storm Damage,BR-0660,Fallen tree crushed the greenhouse and the garden wall.,900,
+HF-1795,2026-03-11,phone,Theft,BR-0795,Break-in through a rear window; tools and electronics taken from the house.,5200,
+HF-1457,2026-01-09,web,water_damage,BR-0457,Slow leak under the bath has lifted tiles and stained the ceiling below.,5200,
+HF-2164,16/12/2026,email,SD - Storm,BR-1164,High winds tore felt from the flat roof; water entered the bedroom.,1250,N
+HF-2014,2026-06-06,phone,Storm Damage,BR-1014,High winds tore felt from the flat roof; water entered the bedroom.,7600,
+HF-1875,07/11/2026,email,LB - Liability,BR-0875,A visitor tripped on a broken step at the property and was injured.,7600,N
+HF-1917,2026-05-21,web,Liability,BR-0917,A visitor tripped on a broken step at the property and was injured.,5200,
+HF-1516,12/12/2026,email,SD - Storm,BR-0516,High winds tore felt from the flat roof; water entered the bedroom.,1250,N
+HF-1679,2026-07-07,phone,Water Damage,BR-0679,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,2400,
+HF-1400,2026-04-08,email,VC - Collision,BR-0400,Side impact in a car park; two doors and the sill damaged.,27500,N
+HF-1033,05/09/2026,walk-in,,BR-0033,Shed forced overnight; bikes and power tools stolen.,18900,
+HF-1728,2026-08-28,phone,Fire Damage,BR-0728,Cooker fire in the kitchen; units and extractor destroyed.,12400,
+HF-1521,2026-05-17,phone,liability_claim,BR-0521,A delivery driver slipped on an icy path at the property.,7600,
+HF-1338,2026-02-02,email,FD - Fire,BR-0338,Chimney fire damaged the flue and the roof timbers around it.,5200,N
+HF-1318,2026-06-10,email,storm_damage,BR-0318,Fallen tree crushed the greenhouse and the garden wall.,18900,Y
+HF-1623,07/11/2026,phone,liability_claim,BR-0623,A visitor tripped on a broken step at the property and was injured.,12400,
+HF-1884,2026-08-16,web,FD - Fire,BR-0884,Chimney fire damaged the flue and the roof timbers around it.,5200,
+HF-3022,14/10/2026,phone,vehicle_collision,BR-0322,Rear-end collision at a junction; bumper and light cluster damaged.,5200,
+HF-1114,2026-06-02,web,Storm Damage,BR-0114,,450,
+HF-2125,05/09/2026,email,Theft,BR-1125,Break-in through a rear window; tools and electronics taken from the house.,3800,N
+HF-1826,14/10/2026,web,VC - Collision,BR-0826,Rear-end collision at a junction; bumper and light cluster damaged.,18900,
+HF-1405,13/09/2026,phone,theft_loss,BR-0405,Shed forced overnight; bikes and power tools stolen.,1250,
+HF-1577,2026-01-17,web,water_damage,BR-0577,Slow leak under the bath has lifted tiles and stained the ceiling below.,3800,
+HF-3006,2026-06-26,phone,Storm Damage,BR-0306,High winds tore felt from the flat roof; water entered the bedroom.,450,
+HF-1229,2026-01-05,email,WD - Water,BR-0229,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,3800,Y
+HF-1070,14/10/2026,walk-in,vehicle_collision,BR-0070,Side impact in a car park; two doors and the sill damaged.,7600,
+HF-2070,2026-02-06,email,FD - Fire,BR-1070,Chimney fire damaged the flue and the roof timbers around it.,2400,N
+HF-2003,2026-07-23,web,water_damage,BR-1003,Washing machine hose split and flooded the utility room.,5200,
+HF-1027,2026-03-27,web,,BR-0027,Break-in through a rear window; tools and electronics taken from the house.,5200,
+HF-1230,2026-02-06,email,Fire Damage,BR-0230,Chimney fire damaged the flue and the roof timbers around it.,12400,N
+HF-1126,2026-06-14,web,storm_damage,BR-0126,,5200,
+HF-1421,2026-01-01,email,Water Damage,BR-0421,Slow leak under the bath has lifted tiles and stained the ceiling below.,3800,N
+HF-1982,02/10/2026,email,VC - Collision,BR-0982,Rear-end collision at a junction; bumper and light cluster damaged.,12400,N
+HF-1429,09/09/2026,walk-in,theft_loss,BR-0429,Break-in through a rear window; tools and electronics taken from the house.,18900,
+HF-1059,03/11/2026,web,Liability,BR-0059,A delivery driver slipped on an icy path at the property.,18900,
+HF-1888,20/12/2026,web,storm_damage,BR-0888,High winds tore felt from the flat roof; water entered the bedroom.,5200,
+HF-3011,03/11/2026,phone,liability_claim,BR-0311,A delivery driver slipped on an icy path at the property.,3800,
+HF-1366,2026-06-02,web,storm_damage,BR-0366,Storm brought down a fence and lifted roof tiles on the north side.,18900,
+HF-1434,2026-02-14,web,FD - Fire,BR-0434,Cooker fire in the kitchen; units and extractor destroyed.,12400,
+HF-2050,2026-06-14,web,SD - Storm,BR-1050,Storm brought down a fence and lifted roof tiles on the north side.,1250,
+HF-1009,09/09/2026,email,,BR-0009,Catalytic converter taken from the car on the drive.,12400,N
+HF-1415,2026-07-23,email,water_damage,BR-0415,Slow leak under the bath has lifted tiles and stained the ceiling below.,1250,N
+HF-1616,2026-04-28,web,Vehicle Collision,BR-0616,Reversed into a gatepost; rear door and sensor array damaged.,7600,
+HF-1414,2026-06-22,phone,SD - Storm,BR-0414,Storm brought down a fence and lifted roof tiles on the north side.,3800,
+HF-1814,02/10/2026,web,vehicle_collision,BR-0814,Rear-end collision at a junction; bumper and light cluster damaged.,5200,
+HF-1678,2026-06-06,email,SD - Storm,BR-0678,Storm brought down a fence and lifted roof tiles on the north side.,900,N
+HF-1438,2026-06-18,walk-in,SD - Storm,BR-0438,High winds tore felt from the flat roof; water entered the bedroom.,27500,
+HF-1128,2026-08-16,phone,fire_damage,BR-0128,,900,
+HF-1245,2026-05-21,phone,Liability,BR-0245,A delivery driver slipped on an icy path at the property.,5200,
+HF-1311,03/11/2026,phone,liability_claim,BR-0311,A delivery driver slipped on an icy path at the property.,3800,
+HF-2065,01/09/2026,web,theft_loss,BR-1065,Catalytic converter taken from the car on the drive.,450,
+HF-1779,23/11/2026,email,Liability,BR-0779,A delivery driver slipped on an icy path at the property.,5200,N
+HF-1936,12/12/2026,email,Storm Damage,BR-0936,Fallen tree crushed the greenhouse and the garden wall.,3800,Y
+HF-1823,2026-07-11,phone,WD - Water,BR-0823,Slow leak under the bath has lifted tiles and stained the ceiling below.,3800,
+HF-1539,07/11/2026,phone,LB - Liability,BR-0539,A visitor tripped on a broken step at the property and was injured.,450,
+HF-1726,2026-06-26,phone,storm_damage,BR-0726,Storm brought down a fence and lifted roof tiles on the north side.,27500,
+HF-2004,2026-08-24,web,FD - Fire,BR-1004,Small electrical fire in the garage; smoke damage through the ground floor.,5200,
+HF-1586,26/10/2026,email,VC - Collision,BR-0586,Side impact in a car park; two doors and the sill damaged.,450,Y
+HF-1555,2026-03-23,email,Theft,BR-0555,Catalytic converter taken from the car on the drive.,7600,N
+HF-1694,22/10/2026,web,VC - Collision,BR-0694,Side impact in a car park; two doors and the sill damaged.,3800,
+HF-1312,04/12/2026,walk-in,storm_damage,BR-0312,Fallen tree crushed the greenhouse and the garden wall.,18900,
+HF-1191,23/11/2026,walk-in,Liability,BR-0191,A visitor tripped on a broken step at the property and was injured.,7600,
+HF-1519,2026-03-15,email,Theft,BR-0519,Shed forced overnight; bikes and power tools stolen.,7600,Y
+HF-1019,2026-07-19,phone,,BR-0019,Washing machine hose split and flooded the utility room.,1250,
+HF-1666,2026-06-22,web,storm_damage,BR-0666,High winds tore felt from the flat roof; water entered the bedroom.,5200,
+HF-3024,16/12/2026,walk-in,Storm Damage,BR-0324,Fallen tree crushed the greenhouse and the garden wall.,7600,
+HF-1691,2026-07-19,email,WD - Water,BR-0691,Slow leak under the bath has lifted tiles and stained the ceiling below.,3800,N
+HF-1751,2026-07-23,walk-in,Water Damage,BR-0751,Slow leak under the bath has lifted tiles and stained the ceiling below.,27500,
+HF-2155,2026-03-07,email,TH - Theft,BR-1155,Shed forced overnight; bikes and power tools stolen.,27500,Y
+HF-1545,2026-05-13,web,Liability,BR-0545,A visitor tripped on a broken step at the property and was injured.,18900,
+HF-3003,2026-03-23,email,Theft,BR-0303,Shed forced overnight; bikes and power tools stolen.,12400,Y
+HF-1841,2026-01-01,email,Water Damage,BR-0841,Slow leak under the bath has lifted tiles and stained the ceiling below.,2400,N
+HF-2148,2026-08-28,web,FD - Fire,BR-1148,Cooker fire in the kitchen; units and extractor destroyed.,900,
+HF-1672,28/12/2026,phone,Storm Damage,BR-0672,Fallen tree crushed the greenhouse and the garden wall.,12400,
+HF-1634,18/10/2026,web,VC - Collision,BR-0634,Rear-end collision at a junction; bumper and light cluster damaged.,1250,
+HF-2106,2026-02-14,email,Fire Damage,BR-1106,Chimney fire damaged the flue and the roof timbers around it.,2400,Y
+HF-1849,09/09/2026,web,Theft,BR-0849,Break-in through a rear window; tools and electronics taken from the house.,450,
+HF-2022,2026-02-14,phone,fire_damage,BR-1022,Small electrical fire in the garage; smoke damage through the ground floor.,900,
+HF-1505,2026-01-01,email,Water Damage,BR-0505,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,3800,N
+HF-1932,2026-08-08,phone,Fire Damage,BR-0932,Chimney fire damaged the flue and the roof timbers around it.,12400,
+HF-2048,2026-04-12,phone,Vehicle Collision,BR-1048,Rear-end collision at a junction; bumper and light cluster damaged.,5200,
+HF-1763,2026-07-07,email,Water Damage,BR-0763,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,7600,N
+HF-1842,2026-02-02,walk-in,fire_damage,BR-0842,Small electrical fire in the garage; smoke damage through the ground floor.,5200,
+HF-1246,2026-06-22,walk-in,Storm Damage,BR-0246,Storm brought down a fence and lifted roof tiles on the north side.,1250,
+HF-1658,14/10/2026,walk-in,Vehicle Collision,BR-0658,Reversed into a gatepost; rear door and sensor array damaged.,3800,
+HF-1274,22/10/2026,email,VC - Collision,BR-0274,Reversed into a gatepost; rear door and sensor array damaged.,27500,N
+HF-1292,2026-04-12,phone,Vehicle Collision,BR-0292,Side impact in a car park; two doors and the sill damaged.,1250,
+HF-1255,2026-03-03,walk-in,TH - Theft,BR-0255,Break-in through a rear window; tools and electronics taken from the house.,3800,
+HF-1346,10/10/2026,walk-in,VC - Collision,BR-0346,Reversed into a gatepost; rear door and sensor array damaged.,18900,
+HF-1227,03/11/2026,walk-in,Liability,BR-0227,A delivery driver slipped on an icy path at the property.,1250,
+HF-2107,2026-03-15,web,theft_loss,BR-1107,Break-in through a rear window; tools and electronics taken from the house.,900,
+HF-1341,2026-05-05,phone,LB - Liability,BR-0341,A fallen branch from the insured tree damaged a neighbour fence.,12400,
+HF-1478,02/10/2026,email,Vehicle Collision,BR-0478,Reversed into a gatepost; rear door and sensor array damaged.,27500,Y
+HF-1024,24/12/2026,web,,BR-0024,Fallen tree crushed the greenhouse and the garden wall.,12400,
+HF-1559,2026-07-27,walk-in,Water Damage,BR-0559,Washing machine hose split and flooded the utility room.,3800,
+HF-1186,2026-06-18,walk-in,Storm Damage,BR-0186,Storm brought down a fence and lifted roof tiles on the north side.,18900,
+HF-1377,2026-05-13,walk-in,Liability,BR-0377,A visitor tripped on a broken step at the property and was injured.,2400,
+HF-2026,2026-06-18,email,SD - Storm,BR-1026,Storm brought down a fence and lifted roof tiles on the north side.,18900,N
+HF-1291,2026-03-11,email,Theft,BR-0291,Break-in through a rear window; tools and electronics taken from the house.,7600,N
+HF-1235,2026-07-11,email,WD - Water,BR-0235,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,3800,Y
+HF-1547,2026-07-15,web,Water Damage,BR-0547,Washing machine hose split and flooded the utility room.,900,
+HF-1695,23/11/2026,web,Liability,BR-0695,A fallen branch from the insured tree damaged a neighbour fence.,900,
+HF-1469,2026-01-21,email,water_damage,BR-0469,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,27500,N
+HF-1348,12/12/2026,email,storm_damage,BR-0348,High winds tore felt from the flat roof; water entered the bedroom.,18900,N
+HF-1384,20/12/2026,email,storm_damage,BR-0384,High winds tore felt from the flat roof; water entered the bedroom.,450,N
+HF-2010,2026-02-02,email,Fire Damage,BR-1010,Small electrical fire in the garage; smoke damage through the ground floor.,27500,Y
+HF-1122,2026-02-10,web,fire_damage,BR-0122,,900,
+HF-1322,14/10/2026,phone,vehicle_collision,BR-0322,Rear-end collision at a junction; bumper and light cluster damaged.,5200,
+HF-1295,2026-07-15,web,Water Damage,BR-0295,Slow leak under the bath has lifted tiles and stained the ceiling below.,450,
+HF-1604,2026-04-16,phone,Vehicle Collision,BR-0604,Side impact in a car park; two doors and the sill damaged.,1250,
+HF-2039,2026-07-03,web,Water Damage,BR-1039,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,5200,
+HF-1964,2026-04-12,phone,Vehicle Collision,BR-0964,Reversed into a gatepost; rear door and sensor array damaged.,12400,
+HF-1490,14/10/2026,phone,Vehicle Collision,BR-0490,Reversed into a gatepost; rear door and sensor array damaged.,27500,
+HF-1007,2026-07-07,web,,BR-0007,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,2400,
+HF-1374,2026-02-10,phone,FD - Fire,BR-0374,Small electrical fire in the garage; smoke damage through the ground floor.,2400,
+HF-1211,2026-07-15,web,water_damage,BR-0211,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,0,
+HF-1557,2026-05-25,phone,Liability,BR-0557,A fallen branch from the insured tree damaged a neighbour fence.,1250,
+HF-1042,2026-06-14,phone,,BR-0042,High winds tore felt from the flat roof; water entered the bedroom.,12400,
+HF-1627,2026-03-11,walk-in,Theft,BR-0627,Break-in through a rear window; tools and electronics taken from the house.,18900,
+HF-2044,08/12/2026,web,storm_damage,BR-1044,Fallen tree crushed the greenhouse and the garden wall.,450,
+HF-2111,2026-07-19,web,WD - Water,BR-1111,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,18900,
+HF-1593,2026-05-05,web,Liability,BR-0593,A fallen branch from the insured tree damaged a neighbour fence.,5200,
+HF-2031,23/11/2026,email,LB - Liability,BR-1031,A fallen branch from the insured tree damaged a neighbour fence.,1250,N
+HF-2068,04/12/2026,phone,Storm Damage,BR-1068,High winds tore felt from the flat roof; water entered the bedroom.,12400,
+HF-1065,2026-05-09,walk-in,Liability,BR-0065,A fallen branch from the insured tree damaged a neighbour fence.,450,
+HF-1215,19/11/2026,phone,Liability,BR-0215,A visitor tripped on a broken step at the property and was injured.,0,
+HF-1392,2026-08-28,web,Fire Damage,BR-0392,Cooker fire in the kitchen; units and extractor destroyed.,12400,
+HF-1813,01/09/2026,phone,TH - Theft,BR-0813,Break-in through a rear window; tools and electronics taken from the house.,900,
+HF-1676,2026-04-04,email,VC - Collision,BR-0676,Reversed into a gatepost; rear door and sensor array damaged.,18900,N
+HF-1576,16/12/2026,phone,Storm Damage,BR-0576,Fallen tree crushed the greenhouse and the garden wall.,1250,
+HF-1118,06/10/2026,walk-in,vehicle_collision,BR-0118,,900,
+HF-1869,2026-05-01,walk-in,liability_claim,BR-0869,A delivery driver slipped on an icy path at the property.,1250,
+HF-1427,2026-07-07,phone,Water Damage,BR-0427,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,7600,
+HF-1489,13/09/2026,email,TH - Theft,BR-0489,Catalytic converter taken from the car on the drive.,12400,Y
+HF-1334,26/10/2026,phone,Vehicle Collision,BR-0334,Reversed into a gatepost; rear door and sensor array damaged.,900,
+HF-1624,08/12/2026,phone,storm_damage,BR-0624,Storm brought down a fence and lifted roof tiles on the north side.,2400,
+HF-1567,2026-03-07,phone,Theft,BR-0567,Break-in through a rear window; tools and electronics taken from the house.,900,
+HF-1210,2026-06-14,web,SD - Storm,BR-0210,High winds tore felt from the flat roof; water entered the bedroom.,0,
+HF-1974,2026-02-22,phone,fire_damage,BR-0974,Small electrical fire in the garage; smoke damage through the ground floor.,1250,
+HF-3025,2026-01-17,email,WD - Water,BR-0325,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,27500,Y
+HF-1753,25/09/2026,email,theft_loss,BR-0753,Break-in through a rear window; tools and electronics taken from the house.,3800,Y
+HF-1272,2026-08-20,email,Fire Damage,BR-0272,Cooker fire in the kitchen; units and extractor destroyed.,27500,N
+HF-1718,18/10/2026,phone,vehicle_collision,BR-0718,Rear-end collision at a junction; bumper and light cluster damaged.,18900,
+HF-1012,12/12/2026,web,,BR-0012,High winds tore felt from the flat roof; water entered the bedroom.,3800,
+HF-1481,2026-01-05,phone,water_damage,BR-0481,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,1250,
+HF-1911,15/11/2026,email,liability_claim,BR-0911,A fallen branch from the insured tree damaged a neighbour fence.,1250,Y
+HF-3027,2026-03-19,email,theft_loss,BR-0327,Shed forced overnight; bikes and power tools stolen.,18900,Y
+HF-1066,2026-06-10,walk-in,storm_damage,BR-0066,High winds tore felt from the flat roof; water entered the bedroom.,18900,
+HF-1216,20/12/2026,email,storm_damage,BR-0216,Storm brought down a fence and lifted roof tiles on the north side.,0,Y
+HF-1168,28/12/2026,phone,storm_damage,BR-0168,High winds tore felt from the flat roof; water entered the bedroom.,900,
+HF-1470,2026-02-22,walk-in,FD - Fire,BR-0470,Small electrical fire in the garage; smoke damage through the ground floor.,7600,
+HF-1445,2026-01-25,email,Water Damage,BR-0445,Slow leak under the bath has lifted tiles and stained the ceiling below.,7600,Y
+HF-1304,2026-04-24,phone,Vehicle Collision,BR-0304,Reversed into a gatepost; rear door and sensor array damaged.,1250,
+HF-1133,2026-01-21,phone,water_damage,BR-0133,Slow leak under the bath has lifted tiles and stained the ceiling below.,7600,
+HF-2122,2026-06-02,web,storm_damage,BR-1122,High winds tore felt from the flat roof; water entered the bedroom.,5200,
+HF-1232,2026-04-08,walk-in,Vehicle Collision,BR-0232,Rear-end collision at a junction; bumper and light cluster damaged.,450,
+HF-1973,2026-01-21,walk-in,water_damage,BR-0973,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,5200,
+HF-1089,2026-05-05,phone,LB - Liability,BR-0089,A delivery driver slipped on an icy path at the property.,18900,
+HF-1556,2026-04-24,phone,Vehicle Collision,BR-0556,Reversed into a gatepost; rear door and sensor array damaged.,7600,
+HF-1702,2026-06-02,email,storm_damage,BR-0702,Fallen tree crushed the greenhouse and the garden wall.,2400,Y
+HF-1601,2026-01-13,email,WD - Water,BR-0601,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,12400,N
+HF-1922,26/10/2026,walk-in,Vehicle Collision,BR-0922,Side impact in a car park; two doors and the sill damaged.,2400,
+HF-1456,08/12/2026,phone,storm_damage,BR-0456,Storm brought down a fence and lifted roof tiles on the north side.,1250,
+HF-1720,20/12/2026,web,Storm Damage,BR-0720,High winds tore felt from the flat roof; water entered the bedroom.,5200,
+HF-1893,2026-05-25,phone,Liability,BR-0893,A fallen branch from the insured tree damaged a neighbour fence.,2400,
+HF-1502,26/10/2026,web,VC - Collision,BR-0502,Rear-end collision at a junction; bumper and light cluster damaged.,450,
+HF-1739,2026-07-11,web,Water Damage,BR-0739,Washing machine hose split and flooded the utility room.,1250,
+HF-1370,06/10/2026,email,VC - Collision,BR-0370,Rear-end collision at a junction; bumper and light cluster damaged.,1250,N
+HF-1047,19/11/2026,walk-in,,BR-0047,A delivery driver slipped on an icy path at the property.,900,
+HF-1529,2026-01-25,phone,water_damage,BR-0529,Slow leak under the bath has lifted tiles and stained the ceiling below.,1250,
+HF-1992,2026-08-12,email,Fire Damage,BR-0992,Small electrical fire in the garage; smoke damage through the ground floor.,450,Y
+HF-1765,09/09/2026,web,theft_loss,BR-0765,Shed forced overnight; bikes and power tools stolen.,900,
+HF-3020,2026-08-12,email,fire_damage,BR-0320,Chimney fire damaged the flue and the roof timbers around it.,900,N
+HF-1862,22/10/2026,email,Vehicle Collision,BR-0862,Side impact in a car park; two doors and the sill damaged.,2400,Y
+HF-1084,28/12/2026,email,SD - Storm,BR-0084,High winds tore felt from the flat roof; water entered the bedroom.,27500,N
+HF-1796,2026-04-12,phone,Vehicle Collision,BR-0796,Side impact in a car park; two doors and the sill damaged.,900,
+HF-2002,2026-06-22,email,SD - Storm,BR-1002,High winds tore felt from the flat roof; water entered the bedroom.,27500,N
+HF-2028,2026-08-20,web,fire_damage,BR-1028,Chimney fire damaged the flue and the roof timbers around it.,27500,
+HF-1902,2026-02-06,phone,Fire Damage,BR-0902,Chimney fire damaged the flue and the roof timbers around it.,5200,
+HF-1135,2026-03-23,web,Theft,BR-0135,Break-in through a rear window; tools and electronics taken from the house.,3800,
+HF-1675,2026-03-03,email,Theft,BR-0675,Catalytic converter taken from the car on the drive.,450,N
+HF-1119,07/11/2026,phone,LB - Liability,BR-0119,,900,
+HF-1344,2026-08-08,web,FD - Fire,BR-0344,Cooker fire in the kitchen; units and extractor destroyed.,12400,
+HF-1709,2026-01-09,phone,WD - Water,BR-0709,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,18900,
+HF-1113,2026-05-01,email,liability_claim,BR-0113,,18900,N
+HF-1834,2026-06-22,web,storm_damage,BR-0834,High winds tore felt from the flat roof; water entered the bedroom.,3800,
+HF-2056,20/12/2026,web,storm_damage,BR-1056,Fallen tree crushed the greenhouse and the garden wall.,27500,
+HF-1832,2026-04-20,web,Vehicle Collision,BR-0832,Rear-end collision at a junction; bumper and light cluster damaged.,7600,
+HF-1686,2026-02-14,walk-in,Fire Damage,BR-0686,Small electrical fire in the garage; smoke damage through the ground floor.,2400,
+HF-1522,2026-06-18,phone,storm_damage,BR-0522,Storm brought down a fence and lifted roof tiles on the north side.,18900,
+HF-1942,2026-06-18,email,SD - Storm,BR-0942,High winds tore felt from the flat roof; water entered the bedroom.,1250,Y
+HF-1510,2026-06-06,phone,Storm Damage,BR-0510,High winds tore felt from the flat roof; water entered the bedroom.,450,
+HF-2142,2026-02-22,email,Fire Damage,BR-1142,Cooker fire in the kitchen; units and extractor destroyed.,3800,Y
+HF-1511,2026-07-07,email,Water Damage,BR-0511,Slow leak under the bath has lifted tiles and stained the ceiling below.,27500,Y
+HF-1149,2026-05-09,email,Liability,BR-0149,A visitor tripped on a broken step at the property and was injured.,900,N
+HF-1205,2026-01-09,phone,WD - Water,BR-0205,Slow leak under the bath has lifted tiles and stained the ceiling below.,0,
+HF-1340,2026-04-04,web,VC - Collision,BR-0340,Side impact in a car park; two doors and the sill damaged.,1250,
+HF-1891,2026-03-23,phone,theft_loss,BR-0891,Shed forced overnight; bikes and power tools stolen.,27500,
+HF-1223,2026-07-27,web,Water Damage,BR-0223,Washing machine hose split and flooded the utility room.,5200,
+HF-1277,2026-01-25,phone,WD - Water,BR-0277,Washing machine hose split and flooded the utility room.,27500,
+HF-2055,19/11/2026,web,liability_claim,BR-1055,A delivery driver slipped on an icy path at the property.,2400,
+HF-1153,13/09/2026,web,TH - Theft,BR-0153,Shed forced overnight; bikes and power tools stolen.,2400,
+HF-1071,15/11/2026,email,LB - Liability,BR-0071,A delivery driver slipped on an icy path at the property.,450,Y
+HF-1034,06/10/2026,web,,BR-0034,Side impact in a car park; two doors and the sill damaged.,900,
+HF-3036,28/12/2026,email,storm_damage,BR-0336,Storm brought down a fence and lifted roof tiles on the north side.,12400,N
+HF-1323,15/11/2026,web,liability_claim,BR-0323,A delivery driver slipped on an icy path at the property.,2400,
+HF-1496,2026-04-20,phone,vehicle_collision,BR-0496,Rear-end collision at a junction; bumper and light cluster damaged.,900,
+HF-2066,02/10/2026,web,VC - Collision,BR-1066,Side impact in a car park; two doors and the sill damaged.,450,
+HF-1594,2026-06-06,web,SD - Storm,BR-0594,Storm brought down a fence and lifted roof tiles on the north side.,18900,
+HF-1109,2026-01-25,email,water_damage,BR-0109,,18900,N
+HF-1611,23/11/2026,email,liability_claim,BR-0611,A visitor tripped on a broken step at the property and was injured.,7600,Y
+HF-1103,2026-07-19,walk-in,WD - Water,BR-0103,,900,
+HF-1306,2026-06-26,phone,Storm Damage,BR-0306,High winds tore felt from the flat roof; water entered the bedroom.,450,
+HF-1182,2026-02-14,web,FD - Fire,BR-0182,Chimney fire damaged the flue and the roof timbers around it.,2400,
+HF-2098,2026-06-06,walk-in,storm_damage,BR-1098,High winds tore felt from the flat roof; water entered the bedroom.,900,
+HF-1710,2026-02-10,phone,Fire Damage,BR-0710,Small electrical fire in the garage; smoke damage through the ground floor.,5200,
+HF-1700,2026-04-28,email,Vehicle Collision,BR-0700,Rear-end collision at a junction; bumper and light cluster damaged.,1250,Y
+HF-1094,10/10/2026,web,Vehicle Collision,BR-0094,Rear-end collision at a junction; bumper and light cluster damaged.,7600,
+HF-1435,2026-03-15,phone,theft_loss,BR-0435,Shed forced overnight; bikes and power tools stolen.,5200,
+HF-1495,2026-03-19,phone,Theft,BR-0495,Catalytic converter taken from the car on the drive.,1250,
+HF-2151,03/11/2026,email,LB - Liability,BR-1151,A delivery driver slipped on an icy path at the property.,5200,Y
+HF-1943,2026-07-19,email,WD - Water,BR-0943,Slow leak under the bath has lifted tiles and stained the ceiling below.,450,Y
+HF-1452,2026-08-04,email,fire_damage,BR-0452,Chimney fire damaged the flue and the roof timbers around it.,12400,Y
+HF-1147,2026-03-07,email,theft_loss,BR-0147,Catalytic converter taken from the car on the drive.,900,Y
+HF-1213,17/09/2026,phone,theft_loss,BR-0213,Break-in through a rear window; tools and electronics taken from the house.,0,
+HF-1165,25/09/2026,phone,TH - Theft,BR-0165,Break-in through a rear window; tools and electronics taken from the house.,3800,
+HF-1752,2026-08-24,web,FD - Fire,BR-0752,Chimney fire damaged the flue and the roof timbers around it.,7600,
+HF-1154,14/10/2026,phone,VC - Collision,BR-0154,Side impact in a car park; two doors and the sill damaged.,900,
+HF-2090,26/10/2026,web,vehicle_collision,BR-1090,Rear-end collision at a junction; bumper and light cluster damaged.,5200,
+HF-1022,22/10/2026,email,,BR-0022,Rear-end collision at a junction; bumper and light cluster damaged.,18900,N
+HF-1439,2026-07-19,web,WD - Water,BR-0439,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,7600,
+HF-1903,2026-03-07,email,theft_loss,BR-0903,Shed forced overnight; bikes and power tools stolen.,18900,N
+HF-2078,14/10/2026,phone,vehicle_collision,BR-1078,Rear-end collision at a junction; bumper and light cluster damaged.,450,
+HF-3016,2026-04-08,phone,vehicle_collision,BR-0316,Side impact in a car park; two doors and the sill damaged.,18900,
+HF-1020,2026-08-20,phone,,BR-0020,Cooker fire in the kitchen; units and extractor destroyed.,900,
+HF-1015,2026-03-15,web,,BR-0015,Shed forced overnight; bikes and power tools stolen.,450,
+HF-1993,13/09/2026,web,Theft,BR-0993,Catalytic converter taken from the car on the drive.,5200,
+HF-1770,2026-02-14,web,fire_damage,BR-0770,Cooker fire in the kitchen; units and extractor destroyed.,27500,
+HF-1315,2026-03-07,phone,theft_loss,BR-0315,Catalytic converter taken from the car on the drive.,27500,
+HF-1546,2026-06-14,phone,storm_damage,BR-0546,Storm brought down a fence and lifted roof tiles on the north side.,5200,
+HF-1083,27/11/2026,walk-in,liability_claim,BR-0083,A delivery driver slipped on an icy path at the property.,1250,
+HF-1080,2026-08-24,web,FD - Fire,BR-0080,Small electrical fire in the garage; smoke damage through the ground floor.,450,
+HF-1901,2026-01-05,email,water_damage,BR-0901,Burst pipe flooded the kitchen overnight; flooring and cabinets damaged.,450,N
+HF-2109,2026-05-17,web,liability_claim,BR-1109,A delivery driver slipped on an icy path at the property.,7600,
+HF-1632,2026-08-16,phone,fire_damage,BR-0632,Small electrical fire in the garage; smoke damage through the ground floor.,3800,
+HF-2154,2026-02-06,walk-in,Fire Damage,BR-1154,Small electrical fire in the garage; smoke damage through the ground floor.,7600,
+HF-1014,2026-02-14,web,,BR-0014,Small electrical fire in the garage; smoke damage through the ground floor.,2400,
+HF-1829,2026-01-17,web,water_damage,BR-0829,Slow leak under the bath has lifted tiles and stained the ceiling below.,3800,
+HF-1609,21/09/2026,web,Theft,BR-0609,Catalytic converter taken from the car on the drive.,27500,
+HF-1854,2026-02-14,web,FD - Fire,BR-0854,Small electrical fire in the garage; smoke damage through the ground floor.,5200,
+HF-2020,12/12/2026,email,storm_damage,BR-1020,Fallen tree crushed the greenhouse and the garden wall.,7600,N
+HF-1333,25/09/2026,phone,TH - Theft,BR-0333,Break-in through a rear window; tools and electronics taken from the house.,1250,
+HF-1501,25/09/2026,email,Theft,BR-0501,Catalytic converter taken from the car on the drive.,450,N
+HF-1860,2026-08-20,web,FD - Fire,BR-0860,Small electrical fire in the garage; smoke damage through the ground floor.,1250,
+HF-1369,05/09/2026,phone,TH - Theft,BR-0369,Shed forced overnight; bikes and power tools stolen.,900,
+HF-1747,2026-03-19,phone,Theft,BR-0747,Catalytic converter taken from the car on the drive.,900,
+HF-1260,2026-08-08,email,fire_damage,BR-0260,Cooker fire in the kitchen; units and extractor destroyed.,450,Y
+HF-1500,2026-08-24,phone,FD - Fire,BR-0500,Chimney fire damaged the flue and the roof timbers around it.,12400,
+HF-1218,2026-02-22,walk-in,FD - Fire,BR-0218,Cooker fire in the kitchen; units and extractor destroyed.,0,
+HF-1636,20/12/2026,email,SD - Storm,BR-0636,High winds tore felt from the flat roof; water entered the bedroom.,450,Y
+HF-2017,09/09/2026,web,theft_loss,BR-1017,Catalytic converter taken from the car on the drive.,3800,
+HF-1517,2026-01-13,email,water_damage,BR-0517,Slow leak under the bath has lifted tiles and stained the ceiling below.,900,N
+HF-2035,2026-03-27,email,Theft,BR-1035,Break-in through a rear window; tools and electronics taken from the house.,27500,N
+HF-1183,2026-03-15,web,Theft,BR-0183,Catalytic converter taken from the car on the drive.,450,
+HF-1152,2026-08-12,email,Fire Damage,BR-0152,Small electrical fire in the garage; smoke damage through the ground floor.,27500,Y
+HF-1468,20/12/2026,email,SD - Storm,BR-0468,Fallen tree crushed the greenhouse and the garden wall.,5200,Y
+HF-1309,01/09/2026,email,theft_loss,BR-0309,Catalytic converter taken from the car on the drive.,450,Y
+HF-2128,08/12/2026,email,Storm Damage,BR-1128,High winds tore felt from the flat roof; water entered the bedroom.,5200,Y
+HF-1639,2026-03-23,email,Theft,BR-0639,Break-in through a rear window; tools and electronics taken from the house.,2400,N
+HF-1987,2026-03-07,walk-in,Theft,BR-0987,Break-in through a rear window; tools and electronics taken from the house.,450,
+HF-1172,2026-04-04,web,VC - Collision,BR-0172,Reversed into a gatepost; rear door and sensor array damaged.,3800,
+HF-3005,2026-05-25,walk-in,liability_claim,BR-0305,A delivery driver slipped on an icy path at the property.,3800,
+HF-1883,2026-07-15,email,WD - Water,BR-0883,Washing machine hose split and flooded the utility room.,18900,Y
+HF-1258,2026-06-06,phone,Storm Damage,BR-0258,High winds tore felt from the flat roof; water entered the bedroom.,1250,
+HF-1930,2026-06-06,walk-in,Storm Damage,BR-0930,Fallen tree crushed the greenhouse and the garden wall.,2400,
+HF-1733,2026-01-05,phone,water_damage,BR-0733,Slow leak under the bath has lifted tiles and stained the ceiling below.,7600,
+HF-2059,2026-03-23,web,theft_loss,BR-1059,Catalytic converter taken from the car on the drive.,7600,
+HF-1479,03/11/2026,web,Liability,BR-0479,A fallen branch from the insured tree damaged a neighbour fence.,7600,
+HF-1345,09/09/2026,email,TH - Theft,BR-0345,Break-in through a rear window; tools and electronics taken from the house.,12400,Y
+HF-2089,25/09/2026,web,Theft,BR-1089,Shed forced overnight; bikes and power tools stolen.,7600,
+HF-1107,23/11/2026,web,Liability,BR-0107,,900,
+HF-1552,20/12/2026,web,SD - Storm,BR-0552,High winds tore felt from the flat roof; water entered the bedroom.,900,
+HF-1879,2026-03-11,phone,TH - Theft,BR-0879,Catalytic converter taken from the car on the drive.,5200,
+HF-1821,2026-05-09,walk-in,LB - Liability,BR-0821,A fallen branch from the insured tree damaged a neighbour fence.,12400,
+HF-1281,2026-05-01,phone,liability_claim,BR-0281,A fallen branch from the insured tree damaged a neighbour fence.,1250,
+HF-1980,2026-08-28,email,fire_damage,BR-0980,Chimney fire damaged the flue and the roof timbers around it.,450,Y
+HF-2123,2026-07-03,phone,water_damage,BR-1123,Slow leak under the bath has lifted tiles and stained the ceiling below.,7600,
+HF-1799,2026-07-15,email,Water Damage,BR-0799,Slow leak under the bath has lifted tiles and stained the ceiling below.,450,N
+HF-1331,2026-07-23,phone,Water Damage,BR-0331,Slow leak under the bath has lifted tiles and stained the ceiling below.,450,
+HF-1207,2026-03-11,email,theft_loss,BR-0207,Break-in through a rear window; tools and electronics taken from the house.,0,Y
+HF-1985,2026-01-05,web,WD - Water,BR-0985,Slow leak under the bath has lifted tiles and stained the ceiling below.,3800,
+HF-1142,02/10/2026,web,vehicle_collision,BR-0142,Rear-end collision at a junction; bumper and light cluster damaged.,3800,
+HF-1735,2026-03-07,email,Theft,BR-0735,Shed forced overnight; bikes and power tools stolen.,2400,Y
+HF-1106,22/10/2026,email,VC - Collision,BR-0106,,3800,N
