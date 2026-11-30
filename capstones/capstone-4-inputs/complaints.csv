@@ -1,0 +1,37 @@
+complaint_id,week_filed,claimed_category,summary
+C-022,3,wrong_answer,Assistant gave an incorrect specification value
+C-009,4,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-031,4,slow_response,Assistant took too long to answer during a line stoppage
+C-018,5,wrong_answer,Assistant gave an incorrect specification value
+C-005,6,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-027,6,missing_manual,Assistant could not find the manual section for a current machine
+C-014,7,wrong_answer,Assistant gave an incorrect specification value
+C-036,7,other,"General complaint, no specific failure described"
+C-001,8,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-023,8,missing_manual,Assistant could not find the manual section for a current machine
+C-010,9,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-032,9,slow_response,Assistant took too long to answer during a line stoppage
+C-019,10,wrong_answer,Assistant gave an incorrect specification value
+C-006,11,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-028,11,missing_manual,Assistant could not find the manual section for a current machine
+C-015,12,wrong_answer,Assistant gave an incorrect specification value
+C-002,13,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-024,13,missing_manual,Assistant could not find the manual section for a current machine
+C-011,14,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-033,14,format_or_tone,Answer format unusable on the shop-floor terminal
+C-020,15,wrong_answer,Assistant gave an incorrect specification value
+C-007,16,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-029,16,slow_response,Assistant took too long to answer during a line stoppage
+C-016,17,wrong_answer,Assistant gave an incorrect specification value
+C-003,18,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-025,18,missing_manual,Assistant could not find the manual section for a current machine
+C-012,19,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-034,19,format_or_tone,Answer format unusable on the shop-floor terminal
+C-021,20,wrong_answer,Assistant gave an incorrect specification value
+C-008,21,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-030,21,slow_response,Assistant took too long to answer during a line stoppage
+C-017,22,wrong_answer,Assistant gave an incorrect specification value
+C-004,23,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-026,23,missing_manual,Assistant could not find the manual section for a current machine
+C-013,24,outdated_procedure,Assistant quoted a superseded procedure step for a press line task
+C-035,24,format_or_tone,Answer format unusable on the shop-floor terminal
