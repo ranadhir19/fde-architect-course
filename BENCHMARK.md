@@ -29,7 +29,7 @@ phase publishes. Scores are published here, including the misses.**
 
 | Phase | Score | Essentials | Reviewer notes |
 |---|---|---|---|
-| Phase 1 | Pre-score 2026-11-24: 79/90 scorable points (87.8%); dimension 4 unscored pre-publish | Not yet at full marks — see pre-scoring notes | Pre-scored before the first Phase 1 lesson publishes, per the rule above; final scoring at phase completion |
+| Phase 1 | Final 2026-12-03: 86/90 scorable points (95.6%); dimension 4 unscored — no retention data in the records | Not met — dimension 9 (Transfer) at 9/10, see final scoring notes | Final scoring at phase completion (all 38 playlist videos published); the ≥85% line is met, the Essentials bar is not — Transfer is not at full marks |
 | Phase 2 | Pre-score 2026-11-27: 78/90 scorable points (86.7%); dimension 4 unscored pre-publish | Not yet at full marks — see pre-scoring notes | Pre-scored before the first Phase 2 lesson publishes, per the rule above; final scoring at phase completion |
 | Phase 3 | Pre-score 2026-11-30: 78/90 scorable points (86.7%); dimension 4 unscored pre-publish | Not yet at full marks — see pre-scoring notes | Pre-scored before the first Phase 3 lesson publishes, per the rule above; final scoring at phase completion |
 
@@ -135,3 +135,42 @@ demonstrated walkthrough transfer (9), and engagement
 data (4). This is a pre-score, published with its misses
 as the scorecard promises; it is not a pass, and no
 Phase 3 lesson may cite it as one.
+
+## Phase 1 final scoring (2026-12-03, fresh-eyes)
+
+Scored against the completed Phase 1: the trailer (certified
+97/100), the introduction (96/100), all 32 topic lessons
+(FDE 1.01–1.08, Parts 1–4, certified 95–98/100) and the
+Capstone 1 series Parts 1–4 (96/100, 96/100, 95/100, 96/100)
+— 38 videos published in playlist PLNUg5Nda3X3c, position 38
+of 38 being Capstone 1 Part 4 (certified 96/100, published
+2026-12-03). Mean certification across all 38 records is
+96.5/100; the minimum is 95/100, at the bar. The eight Phase 1
+exercise packs, eight worked examples and the Capstone 1
+input pack (2,000-ticket synthetic dataset) are as pre-scored.
+
+| # | Dimension | Final score | Evidence |
+|---|---|---|---|
+| 1 | Quality / Accuracy *(Essential)* | 10/10 | Every Phase 1 lesson now certifies: all 38 certification records at 95/100 or better, each with heard-audio verification on the delivered upload copy and every spoken gate number probed exact (Capstone 1 Part 4: "ALL SPOKEN GATE NUMBERS HEARD (25, 20, 10, 50, 45, 7, 30, 40, 80)"; Introduction: every named market figure heard and traced to the research report). Exercise graders verified at pre-scoring (1.01: 3/3, 1.07: 5/5). No accuracy failure appears in any Phase 1 record. The pre-scoring gap — lesson accuracy unscored until lessons certify — is closed. |
+| 2 | Depth | 9/10 | Layers 0–2 are taught at advanced level in the delivered lessons, not only in the packs: 32 topic lessons plus the 4-part capstone, each certified with full storyboard coverage (content completeness 19/20 in the capstone records). Not full marks at phase level: the dimension measures all nine layers, and layers 3–8 are the subject of Phases 2–3, so full depth is a whole-course property Phase 1 alone cannot demonstrate. |
+| 3 | Explanation | 10/10 | The pre-scoring gap — whiteboard delivery unscored — is closed: every topic's Part 2 is a published whiteboard derivation (1.01–1.08 Part 2, certified 96–97/100; Capstone 1 Part 2, "The Attempt, Derived", 96/100), and a worked example on a different fictional customer from its exercise exists in the repo for every Phase 1 topic. Worked example before theory, and a derivation per topic, are now delivered artefacts, not pack specifications. |
+| 4 | Engagement | — unscored | No retention, completion or watch-time data for Phase 1 lessons exists in the certification, publish or production records searched for this scoring. Playlist position and publish verification are not engagement data, and no channel baseline comparison can be made from the records. Scored when real retention/completion data is recorded; not estimated here. |
+| 5 | First-principles fundamentality | 10/10 | Unchanged from pre-scoring, now confirmed in delivery: every Phase 1 topic maps to exactly one taxonomy layer in CURRICULUM.md (1.01–1.04 layer 1; 1.05, 1.06, 1.08 layer 2; 1.07 layer 0; Capstone 1 layers 1–2) and the certified lessons derive each topic from the role's primitives, not from tools. |
+| 6 | Problem complexity | 9/10 | As pre-scored, and now exercised end to end in the published capstone: exercises carry ambiguity, an authority trap and a recorded reversal (1.08); Capstone 1 Part 3 audits the messy merged-taxonomy dataset in code (2,000 tickets, three legacy systems, duplicates, silent empties) and Part 4 grades an attempt that absorbed the week-2 policy-change injection (furniture 45 days; carrier damage 7 days; product defect 30 days). Held at 9/10: Capstone 1 is by design the bounded entry engagement; the course's harder failure and rescue complexity sits in later capstones. |
+| 7 | Ease of learning | 9/10 | Dependency order is confirmed in the published order: each pack consumes the previous pack's output (1.03 brief → 1.04 hypothesis → 1.05 scope → 1.06 plan → 1.08 log), every exercise README states its prerequisites, and the capstone series itself enforces attempt-before-walkthrough (Capstone 1 Part 4: "you attempt the exercise before you watch its walkthrough"). Held at 9/10 on the pre-scoring basis; no record in the phase demonstrates a zero-forward-reference audit across all 36 delivered lessons. |
+| 8 | Practice & Assessment *(Essential)* | 10/10 | The pre-scoring gap is closed: assessment is now demonstrated end to end. An exercise with a published rubric and a reference solution exists for every topic, with automated graders where the artefact is code; Capstone 1 Part 4, "The Graded Attempt" (96/100, published 2026-12-03), walks a complete attempt through in public against the published rubric (framing 25, scope 20, system 25, eval 20, decision log 10) including its four automatic fails, and Part 3 checks the dataset audit in code against verified counts. |
+| 9 | Transfer to the job *(Essential)* | 9/10 | Capstone 1's delivered artefacts are the real FDE artefacts, as pre-scored: discovery notes, falsifiable value hypothesis, scoped v1 with written cuts, running triage system, 50-case eval set, rollout plan (shadow → canary → scale) and decision log. Not full marks, for the same reason named at pre-scoring and still true at phase completion: the recorded-walkthrough deliverable — a universal capstone deliverable in capstones/README.md — is not among Capstone 1's listed deliverables in capstones/01-retail-support.md; it is exercised in later capstones, not this one. Phase 1 therefore does not demonstrate every artefact the dimension names. |
+| 10 | Production & packaging | 10/10 | The pre-scoring gap is closed: every Phase 1 lesson has passed certification. All 38 videos certified at 95/100 or better (mean 96.5/100) and published in curriculum order, playlist PLNUg5Nda3X3c positions 1–38; the publish records on file (1.08 Parts 1–4, Capstone 1 Parts 1–4) each record the agent-output eval gate CLEARED exit 0, with title, description, thumbnail, subtitles, end screen and pinned comment verified live. |
+
+**Final verdict:** 86 of 90 scorable points (95.6%) — above
+the 85% line. The Essentials bar is **not met**: dimensions
+1 (Accuracy) and 8 (Practice & Assessment) are at full marks,
+but dimension 9 (Transfer) is at 9/10, because the
+recorded-walkthrough artefact is not a Capstone 1 deliverable
+and so is not demonstrated in Phase 1. Dimension 4
+(Engagement) remains unscored — no retention or completion
+data exists in the records — so the total is out of the 90
+scorable points, as at pre-scoring. This final score is
+published with its miss, as the scorecard promises: Phase 1
+is complete and certified lesson by lesson, but it does not
+claim the course bar.
