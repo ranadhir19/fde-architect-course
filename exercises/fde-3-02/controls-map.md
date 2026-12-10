@@ -4,7 +4,7 @@ Fictional composite, returning from Phase 2. Alder Creek's
 discharge-guidance build — retrieval over ward guidance
 (FDE 2.03), permission-scoped tools (2.04), a customer eval
 set and gate (2.05, 2.06), production traces (2.07) and a
-threat model with its top findings fixed (2.09) — is ready
+threat model with its top findings fixed (2.10) — is ready
 to land in the topology FDE 3.01's rules chose for it.
 Alder Creek is a health network: the build touches
 discharge guidance and restricted worked examples carrying

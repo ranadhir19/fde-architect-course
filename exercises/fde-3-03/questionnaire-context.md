@@ -5,7 +5,7 @@ FDE 3.01–3.02. The discharge-guidance build — retrieval
 over ward guidance (FDE 2.03), permission-scoped tools
 (2.04), a customer eval set and gate (2.05, 2.06),
 production traces (2.07), a threat model with its top
-findings fixed (2.09), and an evidence map that closed
+findings fixed (2.10), and an evidence map that closed
 its two gate gaps after FDE 3.02's not-ready verdict —
 now faces the step that decides whether the landing
 proceeds: the customer's security review.

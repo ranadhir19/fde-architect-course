@@ -93,7 +93,7 @@ file as delivered and are reproduced by the reference
   obtained or the question stays qualified.
 - **Q08, logs free of identifiers — partial.** The
   scrubbing check covers retrieval traces; eval-service
-  logs have not been re-checked since the FDE 2.09
+  logs have not been re-checked since the FDE 2.10
   F03 fix. A fresh check is days of work, and until it
   lands the answer covers one service, not the build.
 - **Q13, third-party contracts — partial**, for the
@@ -115,7 +115,7 @@ file as delivered and are reproduced by the reference
   earlier topics and closed properly: the re-run
   access review (Q02, closing FDE 3.02's stale K05)
   and the region export showing the out-of-zone eval
-  copy moved (Q14, closing FDE 2.09's F04). A review
+  copy moved (Q14, closing FDE 2.10's F04). A review
   pack that shows its closed gaps beside its open
   ones gives the reviewer a reason to believe the
   open ones will close too. That belief, earned with

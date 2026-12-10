@@ -1,75 +1,70 @@
-# FDE 2.09 Exercise — Security & privacy while building: threat-model the running build
+# FDE 2.09 Exercise — Prototype at deployment speed: the 48-hour handoff brief
 
-**Topic:** Security & privacy while building (Layer 6).
+**Topic:** Prototyping at deployment speed (Layer 4).
 **Part (d) of FDE 2.09.**
 Attempt this before watching the tutorial half of the lesson.
-**Prerequisite:** FDE 2.08 — the prototype sprint ended
-demo-ready. This exercise reviews the whole running
-build the sprint left behind, at the same customer.
+**Prerequisite:** FDE 2.07 — the first production week
+ended in an alert. This exercise is the prototype sprint
+that follows it, at the same customer.
 
 ## The task
 
-Read `threat-model.md` first. It describes the fourteen
-findings the security review produced, the sixteen-hour
-hardening window, and the fix rules the ward lead and
-the customer's security reviewer agreed before the
-ranking was computed: blocked findings are deferred,
-the rest are ranked by risk, the top three are fixed —
-and a tie at the cut line is fixed, not split.
+Read `prototype-design.md` first. It describes the twelve
+features the room asked for, the sixteen prototype hours
+available inside the 48-hour window, and the selection
+rules the ward lead agreed before the sprint started:
+defer what is blocked or un-fakeable safety work, fake
+what is safety-critical and fakeable, build the rest for
+real in value-per-hour order while the hours last.
 
-Then build the hardening plan the customer can check
+Then build the sprint plan the customer can check
 without you:
 
-1. `security.py`, built from `security_starter.py`:
-   read the fourteen findings in `findings.json`, apply
-   the fix rules exactly as written, and fill the
+1. `prototype.py`, built from `prototype_starter.py`:
+   read the twelve requests in `requests.json`, apply
+   the selection rules exactly as written, and fill the
    `RESULT` dictionary the grader checks. Every value
    must be computed from the file at run time.
-2. `HARDENING.md` from `report-template.md`: the plan
-   you would hand the security reviewer — what is fixed
-   and how, what is deferred and whose action unblocks
-   it, what sits in the backlog with its risk, and the
-   residual risk the pilot decision is being made under.
+2. `DEMO.md` from `report-template.md`: the demo plan you
+   would hand the ward lead — what is built, what is
+   faked and labelled faked, what is deferred or cut and
+   why, the hours against the timebox, and the harden
+   list the prototype leaves behind.
 
 The design rules, agreed with the customer before you build:
 
-- **Risk is a product, not an adjective.** Severity
-  times likelihood, computed the same way for every
-  finding, frozen when the finding was filed.
-- **Blocked means deferred, not worked around.** A fix
-  that needs a customer signature or a customer system
-  waits for it, named and owned. Building a substitute
-  in the meantime is how a prototype's stand-in screen
-  becomes a production control nobody reviewed.
-- **A tie at the cut line is fixed, not split.** The
-  ranking's tie-break orders the work; it does not
-  declare one equally-scored finding safe to leave.
+- **Speed is a selection problem, not a typing problem.**
+  The sprint is won by what the rules leave out, in the
+  open, before the clock starts — not by working the
+  timebox's edges.
+- **Safety is never prototyped for real.** A
+  safety-critical feature is faked with a label, or it
+  waits for production time and its proper review.
+- **Throwaway is declared, not discovered later.** The
+  prototype's code answers the demo question only. The
+  harden list — not the code — is what carries forward.
 
 ## Done means
 
-- Every RESULT value is computed from `findings.json` at
-  run time — counts and ids for deferred, fixed and
-  backlog findings, the risk in each partition, the fix
-  hours against the budget and the slack, the risk
-  reduction, the residual and maximum residual risks,
-  the category counts, and the verdict.
-- The partitions hold: deferred plus fixed plus backlog
-  is the fourteen findings; fixed risk plus deferred
-  risk plus backlog risk is the total risk; fix hours
-  plus slack is the sixteen-hour budget.
-- The hardening plan names, for every deferred finding,
-  the customer action and owner that unblocks it, and
-  prints the residual risk beside the verdict.
+- Every RESULT value is computed from `requests.json` at
+  run time — counts and ids for deferred, faked, built
+  and cut requests, the hours and the slack, the demo
+  value carried and its coverage, the harden list, and
+  the demo-ready verdict.
+- The partitions hold: deferred plus faked plus built
+  plus cut is the twelve requests; prototype hours plus
+  slack is the sixteen-hour timebox.
+- The demo plan labels every shown feature built or
+  faked, and names every absent feature deferred or cut
+  with its rule.
 - Graded with `RUBRIC.md`. `SOLUTION.md` is the reference
   answer, released after the attempt window.
 
 ## The habit this exercise is really testing
 
-- A threat model is a ranking with owners, not a list of
-  worries. The findings you defer with a named blocker,
-  and the residual risk you print next to your own
-  verdict, are the evidence the review was real.
-- The most dangerous finding in a customer build is
-  rarely exotic. It is the ordinary one — a key in a
-  repo, identifiers in a log — that everyone walked past
-  because the demo worked.
+- A prototype is a question with a deadline. Building the
+  most impressive thing in 48 hours and learning nothing
+  decidable from the demo is the expensive failure.
+- The features you refuse, fake honestly, or defer with a
+  named reason are the evidence that the speed was
+  judgement, not panic.

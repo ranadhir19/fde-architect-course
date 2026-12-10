@@ -2,116 +2,117 @@
 
 Released after the attempt window. All counts are of the
 file as delivered and are reproduced by the reference
-`security.py`, built exactly to the starter's specification.
+`prototype.py`, built exactly to the starter's specification.
 
 ## The counts
 
 | Finding | Value |
 |---|---|
-| findings_total | 14 |
-| risk_total | 196 |
+| requests_total | 12 |
+| value_total | 41 |
 | blocked_count | 2 |
-| deferred_count | 2 |
-| deferred_ids | F05, F06 |
-| deferred_risk | 28 |
-| fixed_count | 4 |
-| fixed_ids | F01, F02, F03, F12 |
-| fixed_hours | 14 |
-| fix_budget_hours | 16 |
-| slack_hours | 2 |
-| fixed_risk | 85 |
-| risk_reduction | 0.4337 |
-| backlog_count | 8 |
-| backlog_ids | F04, F07, F08, F09, F10, F11, F13, F14 |
-| backlog_risk | 83 |
-| residual_risk | 111 |
-| max_residual_unblocked_risk | 16 |
-| pii_count | 3 |
-| secrets_count | 3 |
-| injection_count | 3 |
-| residency_count | 2 |
-| hardened | True |
-| verdict | hardened_for_pilot |
+| deferred_count | 3 |
+| deferred_ids | R03, R06, R12 |
+| fake_count | 3 |
+| fake_ids | R02, R05, R10 |
+| fake_hours | 3 |
+| real_count | 4 |
+| real_ids | R01, R04, R07, R09 |
+| real_hours | 10 |
+| cut_count | 2 |
+| cut_ids | R08, R11 |
+| prototype_items | 7 |
+| prototype_hours | 13 |
+| timebox_hours | 16 |
+| slack_hours | 3 |
+| prototype_value | 24 |
+| value_coverage | 0.5854 |
+| harden_count | 5 |
+| harden_ids | R01, R02, R05, R09, R10 |
+| demo_ready | True |
+| verdict | demo_ready |
 
-## The ranking, read through its rules
+## The sprint, read through its rules
 
-- Fourteen findings carry 196 points of risk between
-  them: three each in pii, secrets and injection, two
-  in residency, two in access, one in logging.
-- Ranked by risk, the unblocked findings run: the
-  identifier-logging traces (F03, risk 25) first, then
-  a three-way tie at 20 — the committed API key (F01),
-  the pasted-note injection (F02), and the
-  unauthenticated prototype endpoints (F12).
+- The room asked for twelve features worth 41 demo
+  points. The prototype carries seven of them, worth
+  24 points — a coverage of 0.5854 — in
+  13 of the sixteen hours, with
+  3 hours of slack held for rehearsal
+  and one failure.
+- Ranked for real building, the queue ran: feedback
+  thumbs (R07, value 2 in 1 hour), PDF export (R04,
+  3 in 2), the night-shift handoff summary (R09, 4 in
+  3), and the discharge brief itself (R01, 5 in 4) —
+  10 hours in total. The multilingual brief
+  (R11, 5 hours) and voice input (R08, 4 hours) were
+  each tried in their turn and neither fit the 13
+  hours left after faking; both are cut, by the rule,
+  not by preference.
 
-## The tie is the exercise
+## Deferred is a decision, not a delay tactic
 
-- The fix rule names the top three — and the third seat
-  sits inside the tie at 20. Splitting the tie by id
-  would have fixed F01 and F02 and left F12, the
-  finding with the joint-highest likelihood in the
-  file, open on a sort order. The tie rule fixes all
-  four findings: 85 points of risk, a reduction of
-  0.4337, in 14 of the 16 hours.
-- Each fix is its note in full: the key is rotated and
-  purged from the repo history; pasted text is demoted
-  to data with injection cases added to the FDE 2.05
-  gate; identifiers are redacted before the trace write
-  and the stored traces purged; every prototype
-  endpoint goes behind the interim per-user token check
-  — which is a bridge to F06's real fix, not a
-  substitute for it, and the plan says so.
+- The live bed-board integration (R03) and offline
+  ward mode (R12) are blocked — 2 requests
+  whose dependencies sit outside the sprint. Their
+  combined 9 demo points are the price of honesty
+  about what a weekend cannot move.
+- The patient reference redaction check (R06) is the
+  sprint's sharpest call: worth 5 points, the joint
+  highest score in the file, and deferred anyway —
+  safety-critical, not fakeable, and therefore not
+  buildable for real inside a demo timebox. A sprint
+  that rushes exactly this feature has misunderstood
+  what the timebox is for.
 
-## Deferred is a customer action, not a shrug
+## Faked, labelled, and worth less than they look
 
-- Two findings are blocked, carrying 28 points of risk:
-  the sub-processor's ninety-day prompt retention
-  (F05), which waits on a contract amendment the
-  customer's procurement team owns, and the shared ward
-  login (F06), which waits on the customer's identity
-  team issuing the IdP registration. F06 is the
-  FDE 2.08 faked single sign-on, still unfaked — the
-  prototype's label said the real thing was owed, and
-  this review is where the debt comes due.
-- Neither is fixed by working around it. The interim
-  token check under F12 narrows F06's exposure; it does
-  not close the finding, and F06 stays deferred in the
-  record until the IdP lands.
+- Three safety-critical features are faked at one hour
+  each: the medication guardrail banner (R02), single
+  sign-on (R05), and the audit log viewer (R10). The
+  demo shows their placement and shape; it proves
+  nothing about their behaviour under real data, real
+  credentials, or a real audit — and the demo script
+  says so while they are on screen.
+- Their 10 demo points count toward demo-readiness
+  because the ward lead's question — is a brief worth
+  attention at handover — can be judged with the
+  safety surfaces visible but stubbed. They would not
+  count toward a production decision, and the plan
+  does not ask them to.
 
-## The backlog, and the number beside the verdict
+## The harden list is the real deliverable
 
-- Eight findings remain in the backlog with 83 points
-  of risk: the out-of-zone eval copy (F04, 16) heads
-  it, then the cross-patient retrieval injection
-  (F07, 15), the laptop env file and the unreviewed
-  feedback text (F08 and F11, 12 each), the editable
-  audit log and the unvalidated tool arguments (F09
-  and F13, 9 each), the cross-region backups (F10, 6)
-  and the copied fixtures (F14, 4). The highest backlog
-  risk is 16 — below the verdict's line of 20, and
-  printed, not buried.
-- Total residual risk is 111 of the original 196. The
-  verdict below is a statement about the top of the
-  ranking, made with that 111 on the page.
+- Five of the seven prototype items leave named
+  production work behind: R01, R02, R05, R09, R10.
+  The faked three carry the heaviest notes — real
+  banner logic with its eval, real authentication,
+  a tamper-evident audit trail — and the built brief
+  and handoff summary carry their corpus and wording
+  reviews.
+- The prototype code itself is throwaway by
+  declaration. If the Monday verdict is to proceed,
+  production starts from the harden list and the
+  FDE 2.03 to 2.07 artefacts, not from the sprint's
+  shortcuts.
 
 ## The verdict, rule by rule
 
-- Fix hours: 14, inside the sixteen-hour budget,
-  with 2 hours of slack held for the pilot.
-- Highest backlog risk: 16, below 20.
-- **Verdict: hardened_for_pilot.** Hardened for the
-  pilot as scoped — not secure in general, and the
-  plan never confuses the two. The deferred pair and
-  the 83-point backlog are the price of the pilot,
-  named in advance, with owners.
+- Value carried: 24, at or above the
+  pre-agreed line of 20.
+- Hours used: 13, inside the sixteen-hour
+  timebox.
+- **Verdict: demo_ready.** Ready means the demo can
+  answer its stated question on Monday — not that the
+  system is ready, and the plan never confuses the two.
 
 ## Certification
 
-- Certified: the hardening plan as a runnable artefact
-  (the selection reproduces from the findings without
-  a human re-arguing the ranking), and the
-  hardened-for-pilot verdict under the rules as written.
-- Refused: splitting the tie at the cut line, fixing a
-  blocked finding by substitution, re-scoring any
-  finding after the ranking was known, and any claim
-  that the verdict retires the residual 111 points.
+- Certified: the sprint plan as a runnable artefact
+  (the selection reproduces from the requests without
+  a human re-arguing it), and the demo-ready verdict
+  under the rules as written.
+- Refused: building the redaction check to chase its
+  five points, presenting any fake without its label,
+  and any claim that demo-ready shortens the production
+  work named on the harden list.

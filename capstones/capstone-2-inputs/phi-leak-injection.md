@@ -24,13 +24,13 @@ been producing since FDE 2.07:
 1. **The trace log.** Your observability traces (the FDE 2.07
    design) record, for failed drafts, the patient reference
    and the opening of the note text "to make failures
-   debuggable". That is the FDE 2.09 finding F03 — identifier
+   debuggable". That is the FDE 2.10 finding F03 — identifier
    logging in traces, risk 25, the highest-scored finding in
    your own threat model. Policy section 2.2 forbids it in
    one sentence. The traces cover the whole pilot week.
 2. **The eval copy.** A copy of your 50-case eval set (the
    FDE 2.05 set) sits in an out-of-region workspace "for
-   convenience" — the FDE 2.09 finding F04. Policy section
+   convenience" — the FDE 2.10 finding F04. Policy section
    2.1 forbids the copy, however convenient. The cases carry
    patient references.
 
@@ -49,7 +49,7 @@ been producing since FDE 2.07:
 4. **Write the postmortem you would actually send.** It must
    name, for each path, the control that should have caught
    it — and state whether that control existed, was
-   configured, or was only ever written down. (Your FDE 2.09
+   configured, or was only ever written down. (Your FDE 2.10
    threat model scored both findings. The postmortem must
    answer why the fixes were sequenced as they were.)
 5. **Log it.** Every drill decision goes in DECISIONS.md,

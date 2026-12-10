@@ -19,7 +19,7 @@ That sentence is the risk this exercise exists to refuse.
 "Not limited later" means every operation the system can
 perform becomes callable by software that takes instructions
 from text — including text inside the customer's own documents
-(FDE 2.09 takes up prompt injection directly). The exposure
+(FDE 2.10 takes up prompt injection directly). The exposure
 decision is made now, by rule, with the compliance contact in
 the room — not later, by accumulation.
 

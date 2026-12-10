@@ -44,5 +44,5 @@ own run of `trace.py` over `traces.json` as delivered.
 
 - One line each: what a graded trace sample cannot detect
   (an ungraded failure mode, a topic nobody routed yet),
-  and what FDE 2.08's prototype work must not assume from
+  and what FDE 2.09's prototype work must not assume from
   this week's numbers.

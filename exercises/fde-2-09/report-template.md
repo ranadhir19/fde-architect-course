@@ -1,43 +1,45 @@
-# HARDENING.md — the running build's hardening plan (template)
+# DEMO.md — the 48-hour prototype demo plan (template)
 
-Hand this to the customer's security reviewer before the
-pilot decision. Every number comes from your own run of
-`security.py` over `findings.json` as delivered.
+Hand this to the ward lead before the demo. Every number
+comes from your own run of `prototype.py` over
+`requests.json` as delivered.
 
-## The review in one line
+## The demo in one line
 
-- Findings (n), total risk (n). Fixed (n) findings
-  carrying risk (n) — a reduction as a share of the
-  total. Verdict: hardened for pilot or not, by the
-  stated rule, with the residual risk printed beside it.
+- Requests (n), total demo value (n). Prototype items
+  (n), carrying value (n) — coverage as a share of the
+  total. Verdict: demo-ready or not, by the stated rule.
 
-## Fixed in this window
+## Built for real
 
-- Each fixed finding: its id, its risk, its fix hours,
-  and the fix as its fix note states it, in full. Where
-  a fix bridges a deferred finding, say so and name the
-  deferred finding it bridges.
+- Each built request: its id, its feature, its prototype
+  hours, and the one thing the live build proves.
 
-## Deferred, with the unblocking action
+## Faked, and labelled faked
 
-- Each deferred finding: its id, its risk, its blocker
-  text, the customer action that unblocks it, and the
-  owner of that action. Interim mitigations, labelled
-  as mitigations.
+- Each faked request: its id, its feature, what the fake
+  shows, and what it does not prove. The label is part of
+  the demo script, not a footnote after it.
 
-## The backlog
+## Deferred and cut
 
-- Each backlog finding: its id, its risk, and the one
-  line that schedules it after the pilot decision.
-- The highest backlog risk, stated on its own line.
+- Deferred: each request, with its rule — blocked, or
+  safety-critical and not fakeable.
+- Cut: each request, with the hours that did not fit.
+- One line on what would have to change — a dependency
+  landing, a longer window, a different value score from
+  the ward lead — for each group to be reconsidered.
 
-## The window
+## The timebox
 
-- Fix hours, the sixteen-hour budget, and the slack.
-  What the slack is held for.
+- Faked hours, built hours, prototype hours in total,
+  and the slack left inside the sixteen hours. What the
+  slack is reserved for (demo rehearsal, one failure).
 
-## The residual risk
+## The harden list
 
-- Deferred risk, backlog risk, and the total residual,
-  printed beside the verdict — and one line on what
-  the verdict does not claim.
+- Every prototype item with a harden note: its id and
+  the note, carried forward word for word in substance.
+- The throwaway declaration: this prototype's code is
+  not promoted to production; what carries forward is
+  the demo record and this list.

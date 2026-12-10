@@ -29,8 +29,9 @@ taught in four parts: (a) learning session, (b) whiteboard explanation,
 | FDE 2.05 | Evals I — customer-specific eval design | 5 |
 | FDE 2.06 | Evals II — gates and regression | 5 |
 | FDE 2.07 | Observability in production | 5 |
-| FDE 2.08 | Prototyping at deployment speed | 4 |
-| FDE 2.09 | Security & privacy while building | 6 |
+| FDE 2.08 | Microsoft Agent Framework on Azure | 4 |
+| FDE 2.09 | Prototyping at deployment speed | 4 |
+| FDE 2.10 | Security & privacy while building | 6 |
 | Capstone 2 | Regulated deployment | 3–6 |
 
 ## Phase 3 — DEPLOY & LAND: harden, roll out, prove the value

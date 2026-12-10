@@ -2,14 +2,13 @@
 
 | Section | Points | What earns them |
 |---|---|---|
-| Computed plan | 8 | All twenty-four RESULT values computed from `findings.json` and matching SOLUTION.md exactly (counts and sorted ids for deferred, fixed and backlog findings, the risk in each partition, hours, slack, reduction, residual risks, category counts, verdict). Hand-typed numbers score zero here even if correct — the program is the artefact. |
-| Selection by the rules | 5 | The hardening plan applies the rules in their stated order — deferral of blocked findings before ranking, ranking by risk with the id tie-break, the tie at the cut line fixed whole — and can show, for any finding, which rule placed it where it is. |
-| Privacy and secrets substance | 4 | Each fixed finding's fix is its fix note in full (rotation and purge, redaction and purge, demotion of pasted text to data, authentication on every endpoint) — a half-fix recorded as fixed earns nothing here. |
-| Deferral honesty | 4 | Every deferred finding leaves with its blocker text, the customer action that unblocks it, and its owner named; no blocked finding is fixed by substitution, and interim mitigations are labelled as mitigations, not closures. |
-| Residual risk reporting | 3 | The plan prints the residual risk and the highest backlog risk beside the verdict, and states what hardened-for-pilot does and does not claim. |
+| Computed plan | 8 | All twenty-four RESULT values computed from `requests.json` and matching SOLUTION.md exactly (counts and sorted ids for deferred, faked, built and cut requests, hours, slack, value carried and coverage, harden list, verdict). Hand-typed numbers score zero here even if correct — the program is the artefact. |
+| Selection by the rules | 5 | The demo plan applies the rules in their stated order — deferral before faking, faking before building, value-per-hour ranking with the id tie-break — and can show, for any request, which rule placed it where it is. |
+| Safety and honesty of fakes | 4 | No safety-critical feature is built for real; every faked feature is labelled faked in the demo plan, with what the fake does and does not prove stated beside it. |
+| Timebox discipline | 4 | The plan fits the sixteen hours with its slack named, and no request is re-scored, re-estimated, or quietly dropped mid-sprint to make the plan fit after the fact. |
+| Harden list and throwaway call | 3 | Every prototype item with a harden note appears on the harden list with its note carried forward, and the plan declares the prototype throwaway — what carries forward is the learning and the list, not the code. |
 
-**Automatic fails:** splitting the tie at the cut line
-by id; fixing a blocked finding by building a substitute;
-editing `findings.json` or its severity, likelihood or
-risk scores; claiming the build is secure in general on
-the strength of the pilot verdict.
+**Automatic fails:** building a safety-critical feature
+for real inside the timebox; showing a faked feature
+without its label; editing `requests.json` or its value
+scores; claiming the prototype code is production-ready.

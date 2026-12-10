@@ -29,7 +29,7 @@ for name in ["README.md", "LICENSE", "CURRICULUM.md", "BENCHMARK.md"]:
 
 curr = (ROOT / "CURRICULUM.md").read_text(encoding="utf-8")
 topics = re.findall(r"FDE (\d\.\d\d)", curr)
-check(len(topics) == 26, f"expected 26 topics in CURRICULUM.md, found {len(topics)}")
+check(len(topics) == 27, f"expected 27 topics in CURRICULUM.md, found {len(topics)}")
 check(topics == sorted(topics), "topics out of order in CURRICULUM.md")
 check(len(set(topics)) == len(topics), "duplicate topics in CURRICULUM.md")
 
